@@ -1,5 +1,5 @@
 [book]
-title = "The PHP dictionary - 1.1.42"
+title = "The PHP dictionary - 1.1.43"
 authors = ["Damien Seguy"]
 language = "en"
 
@@ -2049,6 +2049,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/zts.ini.html" = "/en/latest/index/zts.html"
 "/dictionary/zval.ini.html" = "/en/latest/index/zval.html"
 #[output.html.redirect]
+
 
 
 

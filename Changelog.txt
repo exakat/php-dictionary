@@ -1,20 +1,9 @@
 2026-12-17
-New words (12):
-  __compiler_halt_offset__
-  __namespace__
-  local-first
-  nts
-  pam
-  poison
-  pqc
-  scandir
-  soft-dependency
-  soft-error
-  soft-link
-  zts
+New words (0):
+  (none)
 Removed words (0):
   (none)
-Updated words (2025):
+Updated words (2037):
   $_cookie
   $_env
   $_FILES
@@ -34,6 +23,7 @@ Updated words (2025):
   __callstatic
   __class__
   __clone
+  __compiler_halt_offset__
   __debuginfo
   __dir__
   __file__
@@ -44,6 +34,7 @@ Updated words (2025):
   __isset
   __line__
   __method__
+  __namespace__
   __serialize
   __set
   __set_state
@@ -1050,6 +1041,7 @@ Updated words (2025):
   load-balancer
   local
   local-file-inclusion
+  local-first
   local-variable
   locale
   lock
@@ -1217,6 +1209,7 @@ Updated words (2025):
   not
   notice
   nowdoc
+  nts
   null
   null-byte
   nullable
@@ -1303,6 +1296,7 @@ Updated words (2025):
   packagist
   pagination
   pair
+  pam
   paradigm
   parallel
   parameter
@@ -1394,6 +1388,7 @@ Updated words (2025):
   plus
   png
   pointer
+  poison
   poisoned-pipeline-execution
   poll-api
   polling
@@ -1410,6 +1405,7 @@ Updated words (2025):
   posix
   post-increment
   pound
+  pqc
   pr
   pre-increment
   precedence
@@ -1583,6 +1579,7 @@ Updated words (2025):
   scaffolding
   scalar-type
   scaling
+  scandir
   schema
   scheme
   scope
@@ -1682,6 +1679,9 @@ Updated words (2025):
   socket
   socket-ext
   soft-delete
+  soft-dependency
+  soft-error
+  soft-link
   software-transactional-memory
   solid
   sort
@@ -2039,6 +2039,7 @@ Updated words (2025):
   zip
   zlib
   zombie-code
+  zts
   zval
 
 2026-11-10
