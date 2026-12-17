@@ -1256,7 +1256,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "__invoke",
@@ -1892,41 +1892,30 @@
     },
     {
         "id": "abi",
-        "name": "ABI",
+        "name": "ABI (Application Binary Interface)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/abi.html",
         "aliases": [
             "application-binary-interface"
         ],
-        "description": "An ABI, or Application Binary Interface, is the contract at the compiled level: how functions are called, how data is laid out in memory, and how structures are sized. Two pieces of compiled code can work together only if they agree on the ABI. This is different from an API, which is the contract at the source level.\n\nThe ABI is the Zend engine interface that compiled extensions, ``.so`` or ``.dll`` files, link against. A PHP extension built for one PHP version, or one build configuration, cannot be loaded by another. PHP exposes a number for this, ``PHP_API_VERSION``, and an extension checks it at load time. The check is also the reason why a PECL extension must be recompiled after a PHP upgrade.\n\nBuild options change the ABI as well. Thread-safe ZTS and non-thread-safe NTS builds have different layouts, so an extension compiled for one will not load into the other. Mixing them usually produces an error such as 'undefined symbol' or a crash at startup.\n\nCode itself is not affected: a script runs on any PHP version that supports its syntax. The ABI only matters for native code that is loaded into the interpreter.",
-        "code": "<?php\n\n    // The ABI version of the running PHP build\n    echo PHP_API_VERSION, PHP_EOL;     // e.g. 20230831\n\n    // Whether this build is thread-safe (ZTS) or not (NTS)\n    echo ZEND_THREAD_SAFE ? 'ZTS' : 'NTS', PHP_EOL;\n\n    // A native extension must match this ABI.\n    // Loading one compiled for another version fails with an error such as:\n    // PHP Warning: PHP Startup: xdebug: Unable to initialize module\n    // Module compiled with module API=..., PHP compiled with module API=...\n\n?>",
+        "description": "An ABI, or application binary interface, is the low-level contract between compiled pieces of code. It defines calling conventions, data layout and struct sizes, exported symbol names, and how values are passed between a caller and a callee. Code compiled against one ABI cannot be loaded safely against another.\n\nFor PHP extensions, the ABI depends on the PHP version, the build (thread-safe ZTS or non-thread-safe NTS, debug or release) and the platform. A compiled extension, such as one installed through PIE, must match the PHP build it loads into, or PHP will refuse to load it or crash.\n\nAn API, by contrast, is the source-level contract. Source code can keep compiling against an unchanged API while the ABI breaks, which is why extensions are rebuilt for each PHP version.",
+        "code": "",
         "documentation": "https://en.wikipedia.org/wiki/Application_binary_interface",
         "related": [
-            "api",
+            "zts",
+            "nts",
             "extension",
-            "zend-engine",
-            "thread",
-            "stubs"
+            "pie"
         ],
         "citations": [
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
                 "url": "https://en.wikipedia.org/wiki/Application_binary_interface"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "Application binary interface - Wikipedia",
-                "url": "https://en.wikipedia.org/wiki/Application_binary_interface"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "PHP Internals: Extension API",
-                "url": "https://www.php.net/manual/en/internals2.php"
             }
         ],
         "tags": [
-            "concept",
-            "internals"
+            "architecture",
+            "build"
         ],
         "packagist": [],
         "extensions": [],
@@ -1943,7 +1932,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:07:23 +0000"
+        "modified": "Sat, 21 Nov 2026 15:03:11 +0000"
     },
     {
         "id": "abs",
@@ -2209,7 +2198,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "abstract-class",
@@ -3811,7 +3800,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "anemic-domain-model",
@@ -4021,7 +4010,7 @@
         "aliases": [],
         "description": "Traditionally, the catch statement requires specifying both an Exception class and an identifier variable to hold the caught exception.\n\nPHP 8.0 introduced a new language construct that makes the identifier variable optional, allowing for a fully anonymous catch statement. This means there is no need to specify a variable to hold the caught exception.\n\nThe motivation behind this proposal is to simplify exception handling code, especially in cases where there is no need to use the caught exception object. It leads to cleaner and more concise code, especially when the specific details of the exception are not interesting and can be handled generically.",
         "code": "<?php\n\n    try {\n        $a / 0;\n    } catch (DivisionByZero) {\n    \n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/class.exception.php",
+        "documentation": "https://www.php.net/manual/en/language.exception.php",
         "related": [
             "catch",
             "exception",
@@ -4033,7 +4022,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             },
             {
                 "@type": "CreativeWork",
@@ -4058,7 +4047,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:36:50 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:34 +0000"
     },
     {
         "id": "anonymous-class",
@@ -4367,7 +4356,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "apcu",
@@ -4492,7 +4481,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "api-gateway",
@@ -5091,7 +5080,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "argument",
@@ -5450,7 +5439,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "array-callable",
@@ -5542,62 +5531,6 @@
         "brand": "",
         "popularity": "",
         "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
-    },
-    {
-        "id": "array-compaction",
-        "name": "Array Compaction",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/array-compaction.html",
-        "aliases": [
-            "array-reindexing"
-        ],
-        "description": "Array compaction is removing the gaps from an array's keys, so that the remaining elements are numbered again from 0 without holes. An array with holes, such as ``[0 => 'a', 2 => 'c']``, becomes ``[0 => 'a', 1 => 'c']``.\n\nGaps appear after removing elements, for instance with ``unset()``, or with ``array_filter()``, which keeps the original keys of the elements it retains. ``array_values()`` compacts the array: it returns the values only, with new sequential keys. ``array_splice()`` also renumbers the elements it keeps.\n\nCompaction changes the keys, so it is not always what is wanted. A map keyed by ID would lose its meaning, and ``array_values()`` should only be used when the position of each element is what matters. When the keys must stay, the array is left as it is.\n\nA compacted array is also a packed array internally, which lets PHP store it more efficiently. See the entry on compact arrays for that aspect.",
-        "code": "<?php\n\n    $items = ['a', 'b', 'c', 'd'];\n    unset($items[1]);\n    // [0 => 'a', 2 => 'c', 3 => 'd'] : there is a gap at key 1\n\n    $compacted = array_values($items);\n    // [0 => 'a', 1 => 'c', 2 => 'd'] : keys renumbered\n\n    // array_filter keeps the original keys, so it leaves gaps too\n    $filtered = array_filter([1, 0, 2, 0, 3]);\n    // [0 => 1, 2 => 2, 4 => 3]\n    $compactFiltered = array_values($filtered);\n    // [0 => 1, 1 => 2, 2 => 3]\n\n?>",
-        "documentation": "https://www.php.net/manual/en/function.array-values.php",
-        "related": [
-            "compact-array",
-            "array_values",
-            "array_filter",
-            "array_splice",
-            "unset",
-            "array"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://www.php.net/manual/en/function.array-values.php"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "array_values()",
-                "url": "https://www.php.net/manual/en/function.array-values.php"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "array_filter()",
-                "url": "https://www.php.net/manual/en/function.array-filter.php"
-            }
-        ],
-        "tags": [
-            "array",
-            "concept"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:02:05 +0000"
     },
     {
         "id": "array-curly-braces",
@@ -6010,7 +5943,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "array_column",
@@ -6332,11 +6265,7 @@
             "array",
             "array_map",
             "array_walk",
-            "closure",
-            "array-compaction",
-            "array_change_key_case",
-            "array_find",
-            "clamp"
+            "closure"
         ],
         "citations": [
             {
@@ -6368,7 +6297,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "array_find",
@@ -7599,7 +7528,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "artifact",
@@ -7646,7 +7575,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "as",
@@ -7693,7 +7622,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "ascii",
@@ -8257,11 +8186,6 @@
                 "@type": "CreativeWork",
                 "name": "ext/sodium",
                 "url": "https://www.php.net/manual/en/book.sodium.php"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "Securing PHP Data Transmission with HTTPS, Symmetric and Asymmetric Encryption",
-                "url": "https://www.besthub.dev/articles/securing-php-data-transmission-with-https-symmetric-and-asymmetric-encryption-357cad70e3c0"
             }
         ],
         "tags": [
@@ -8285,7 +8209,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:45:54 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "asymmetric-property",
@@ -9039,7 +8963,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:32:58 +0000"
     },
     {
         "id": "authorize",
@@ -9251,7 +9175,7 @@
             "Intelephense": "https://intelephense.com/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:43:42 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "autoload",
@@ -10431,7 +10355,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "base64",
@@ -10674,7 +10598,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "behavior",
@@ -11691,7 +11615,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Bloom Filter in PHP",
-                "url": "https://ssojet.com/dev-guides/implement-bloom-filter-in-php"
+                "url": "https://www.dailycomputerscience.com/post/bloom-filter-in-php"
             }
         ],
         "tags": [
@@ -11714,7 +11638,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:38:02 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "body",
@@ -11863,7 +11787,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "boolean",
@@ -12376,7 +12300,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "broken-access-control",
@@ -12427,7 +12351,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 10 Aug 2026 15:39:27 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "brownfield",
@@ -13587,7 +13511,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "callback",
@@ -13805,7 +13729,7 @@
         ],
         "description": "A canary test is a deliberately trivial test that is expected to pass. Its only job is to show that the test harness itself works: the autoloader loads, the database connects, the environment variables are set, and PHPUnit runs the suite. If the canary fails, the problem lies in the setup, not in the feature under test.\n\nWithout a canary, a broken setup can look like a broken feature. A suite that fails on every test for a missing configuration file gives the same red result as a real regression, and the team loses time looking for a bug in the code. A canary separates the two cases at a glance.\n\nA canary test should stay simple and fast, and it should exercise exactly the parts the other tests depend on. It is not a substitute for unit or integration tests, and it should not check business logic.",
         "code": "<?php\n\n    use PHPUnit\\Framework\\TestCase;\n\n    class CanaryTest extends TestCase\n    {\n        // If this fails, the harness is broken, not the feature under test\n        public function testHarnessIsWorking(): void\n        {\n            $this->assertTrue(class_exists(\\App\\Kernel::class));\n            $this->assertNotFalse(getenv('APP_ENV'));\n        }\n    }\n\n?>",
-        "documentation": "https://docs.phpunit.de/en/13.4/",
+        "documentation": "https://docs.phpunit.de/en/stable/",
         "related": [
             "phpunit",
             "test",
@@ -13818,12 +13742,12 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://docs.phpunit.de/en/13.4/"
+                "url": "https://docs.phpunit.de/en/stable/"
             },
             {
                 "@type": "CreativeWork",
                 "name": "PHPUnit documentation",
-                "url": "https://docs.phpunit.de/en/13.4/"
+                "url": "https://docs.phpunit.de/en/stable/"
             }
         ],
         "tags": [
@@ -13846,7 +13770,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:38:48 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "canary-token",
@@ -13904,7 +13828,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "cancellation",
@@ -14013,7 +13937,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "canonical",
@@ -14389,7 +14313,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "case-sensitivity",
@@ -14517,7 +14441,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "catch",
@@ -14526,7 +14450,7 @@
         "aliases": [],
         "description": "``catch`` is the complement clause of try. It defines which exception is caught. Optionally, it defines which variable holds the exception when it happens, since PHP 8.0.\n\nMultiple catches may be used. They are applied in the order of writing, and the first clause which succeed is the last. \n\nIt is possible to catch multiple exceptions at the same time: in that case, the second exception is chained.",
         "code": "<?php\n\n    try {\n        callSomeMethod();\n    } catch (\\SomeException $e) {\n        display(\"Warning\");\n    } catch (\\SomeSeriousException $e) {\n        display(\"Alert\");\n    } catch (\\Exception) {\n        // process the error here\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/class.exception.php",
+        "documentation": "https://www.php.net/manual/en/language.exception.php",
         "related": [
             "try-catch",
             "finally",
@@ -14538,7 +14462,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             },
             {
                 "@type": "CreativeWork",
@@ -14563,7 +14487,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:39:09 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "catchable-fatal-error",
@@ -14611,7 +14535,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "cd",
@@ -14993,7 +14917,7 @@
     },
     {
         "id": "change-data-capture",
-        "name": "Change Data Capture",
+        "name": "Change Data Capture (CDC)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html",
         "aliases": [
             "CDC"
@@ -15048,7 +14972,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 26 Aug 2026 04:23:49 +0000"
+        "modified": "Tue, 17 Nov 2026 20:57:51 +0000"
     },
     {
         "id": "channel",
@@ -15280,62 +15204,6 @@
         "brand": "",
         "popularity": "",
         "modified": "Wed, 02 Sep 2026 15:03:03 +0000"
-    },
-    {
-        "id": "checked-by-existence",
-        "name": "Checked by Existence",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/checked-by-existence.html",
-        "aliases": [
-            "existence-check"
-        ],
-        "description": "Checked by existence describes a test that only asks whether something is present, without looking at its value. The result is a yes or no: the variable, key, constant, file, class or function exists or it does not. Whatever it holds is ignored.\n\nThis is what ``isset()``, ``array_key_exists()``, ``defined()``, ``file_exists()``, ``class_exists()`` and ``function_exists()`` do. Each one answers 'is it there?', which is different from 'is it the right value?'. A value check such as ``if ($x === 'yes')`` is also safe for a missing variable, but it reads the value and so says nothing about presence.\n\nThe distinction matters because ``isset()`` returns false both when a key is missing and when its value is ``null``. When ``null`` is a valid value, ``array_key_exists()`` is the check that is checked by existence only, and it gives the right answer.\n\nChecking by existence before using something is the basis of feature detection. It avoids warnings on undefined keys and calls to missing functions, and it lets code run on builds that do not provide an optional part.",
-        "code": "<?php\n\n    $config = ['timeout' => null];\n\n    // checked by existence: the key is there, even though its value is null\n    var_dump(array_key_exists('timeout', $config)); // bool(true)\n\n    // isset() also says false for a null value, so it cannot tell them apart\n    var_dump(isset($config['timeout']));           // bool(false)\n\n    // checked by existence for an optional function\n    if (function_exists('mb_strlen')) {\n        $length = mb_strlen($text);\n    } else {\n        $length = strlen($text);\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/function.array-key-exists.php",
-        "related": [
-            "existence",
-            "isset",
-            "defined",
-            "feature-detection",
-            "undefined",
-            "null"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://www.php.net/manual/en/function.array-key-exists.php"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "array_key_exists()",
-                "url": "https://www.php.net/manual/en/function.array-key-exists.php"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "function_exists()",
-                "url": "https://www.php.net/manual/en/function.function-exists.php"
-            }
-        ],
-        "tags": [
-            "concept",
-            "native function"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:01:47 +0000"
     },
     {
         "id": "checksum",
@@ -15641,20 +15509,19 @@
     },
     {
         "id": "cisa",
-        "name": "Cybersecurity and Infrastructure Security Agency (CISA)",
+        "name": "CISA",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/cisa.html",
         "aliases": [
-            "cybersecurity-and-infrastructure-security-agency"
+            "cybersecurity-and-infrastructure-security-agency",
+            "kev"
         ],
-        "description": "CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency that works on the security and resilience of critical infrastructure. For PHP developers, its most useful output is the Known Exploited Vulnerabilities, aka KEV, catalog, a list of CVEs that attackers are known to use in real intrusions. A CVE on that list is a higher priority than one that is only theoretical, so it should be patched first.\n\nCISA also publishes security advisories and secure-coding guidance. Some of that guidance names memory-safety and injection problems that PHP applications share with other languages, such as SQL injection, unsafe deserialisation and unrestricted file upload.\n\nThe agency is a government body. Its catalog is public and can be read without an account, and it is often used to decide which dependency or server upgrade is urgent.",
-        "code": "<?php\n\n    // Before deploying, check whether a known exploited CVE affects your PHP version or a dependency.\n    // The KEV catalog is published by CISA as a JSON feed at:\n    // https://www.cisa.gov/known-exploited-vulnerabilities-catalog\n\n    $advisory = [\n        'cve'        => 'CVE-XXXX-YYYY',   // placeholder identifier\n        'product'    => 'PHP',\n        'listedInKev' => true,\n    ];\n\n    if ($advisory['listedInKev']) {\n        // treat as urgent: upgrade or apply the vendor patch now\n    }\n\n?>",
+        "description": "CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency responsible for cybersecurity and critical infrastructure protection. It publishes security advisories and guidance, and it runs the Known Exploited Vulnerabilities (KEV) catalogue, a list of CVEs confirmed to be actively exploited in the wild.\n\nA CVE added to the KEV catalogue is a signal that it should be patched first. US federal agencies are required to remediate KEV entries within set deadlines.",
+        "code": "",
         "documentation": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
         "related": [
             "cve",
             "vulnerability",
-            "security",
-            "sql-injection",
-            "unserialize"
+            "security"
         ],
         "citations": [
             {
@@ -15664,19 +15531,12 @@
             },
             {
                 "@type": "CreativeWork",
-                "name": "Cybersecurity and Infrastructure Security Agency - Wikipedia",
-                "url": "https://en.wikipedia.org/wiki/Cybersecurity_and_Infrastructure_Security_Agency"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "CISA Known Exploited Vulnerabilities Catalog",
-                "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+                "name": "CISA",
+                "url": "https://www.cisa.gov/"
             }
         ],
         "tags": [
-            "security",
-            "organisation",
-            "acronym"
+            "security"
         ],
         "packagist": [],
         "extensions": [],
@@ -15693,7 +15553,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:15:39 +0000"
+        "modified": "Sat, 21 Nov 2026 10:09:46 +0000"
     },
     {
         "id": "cite",
@@ -15795,7 +15655,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "class",
@@ -15879,7 +15739,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "class-alias",
@@ -16759,7 +16619,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "close-naming",
@@ -17472,7 +17332,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "code-formatter",
@@ -18574,7 +18434,7 @@
             "Apache Parquet": "https://parquet.apache.org/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:45:12 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "comma",
@@ -19455,7 +19315,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "complexity",
@@ -20800,7 +20660,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "constant",
@@ -21335,7 +21195,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "container",
@@ -21501,7 +21361,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "continuation",
@@ -21612,7 +21472,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "contract",
@@ -21734,7 +21594,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "contribution",
@@ -23479,7 +23339,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "ctype",
@@ -24311,7 +24171,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "data-lakehouse",
@@ -24374,7 +24234,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "data-leak",
@@ -24478,7 +24338,7 @@
             "Cycle ORM": "https://github.com/cycle/orm"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "data-warehouse",
@@ -24531,7 +24391,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "database",
@@ -24612,7 +24472,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
     },
     {
         "id": "database-commit",
@@ -25944,7 +25804,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "declare-encoding",
@@ -26100,7 +25960,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "decoupling",
@@ -26205,7 +26065,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "decrypt",
@@ -26422,7 +26282,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "default-parameter",
@@ -26721,7 +26581,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "defined",
@@ -28267,7 +28127,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "directory_separator",
@@ -28370,7 +28230,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "dirname",
@@ -28619,7 +28479,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "display_errors",
@@ -28882,7 +28742,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "distributed-tracing",
@@ -29270,7 +29130,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "docblock",
@@ -30710,7 +30570,7 @@
         "name": "Data Structure",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/ds.html",
         "aliases": [],
-        "description": "Data Structures, is a PHP extension which provides efficient data structures, provided as an alternative to the array. It is available since PHP 7.\n\nIn particular, it provides the following structures: \n\n+ Collection\n+ Sequence\n+ Vector\n+ Deque\n+ Map\n+ Pair\n+ Set\n+ Stack\n+ Queue\n+ PriorityQueue.",
+        "description": "Data Structures, is a PHP extension which provides efficient data structures, provided as an alternative to the array. It is available since PHP 7.\n\nIn particular, it provides the following structures: \n\n+ Collection\n+ Sequence\n+ Vector\n+ Deque\n+ Map\n+ Pair\n+ Set\n+ Stack\n+ Queue\n+ ``PriorityQueue``.",
         "code": "<?php\n\n    $stack = [];\n    $stack[] = first;\n    $stack[] = second;\n    // same as array_push($stack, second);\n    \n    echo array_pop($stack); // Outputs: second\n\n?>",
         "documentation": "https://medium.com/@rtheunissen/efficient-data-structures-for-php-7-9dda7af674cd",
         "related": [
@@ -30756,14 +30616,14 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 19 Aug 2026 08:26:02 +0000"
+        "modified": "Tue, 17 Nov 2026 21:08:31 +0000"
     },
     {
         "id": "dsn",
         "name": "Data Source Name (DSN)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/dsn.html",
         "aliases": [],
-        "description": "A DSN is a string that describes a database location and access. \n\nThe format of a DSN is usually specified by the target database. For example: \n\n+ MySQL: 'mysql:host=localhost;dbname=test'\n+ Oracle: 'oci:dbname=//localhost:1521/mydb'\n+ PostgreSQL: 'pgsql:host=localhost;port=5432;dbname=testdb;user=bruce;password=mypass'\n+ SQLite: 'sqlite:/opt/databases/mydb.sq3'\n\nDSN is closely related to the PDO extension.",
+        "description": "A ``DSN`` is a string that describes a database location and access. \n\nThe format of a DSN is usually specified by the target database. For example: \n\n+ MySQL: ``mysql:host=localhost;dbname=test``\n+ Oracle: ``oci:dbname=//localhost:1521/mydb``\n+ PostgreSQL: ``pgsql:host=localhost;port=5432;dbname=testdb;user=yes;password=mypass``\n+ SQLite: ``sqlite:/opt/databases/mydb.sq3``\n\nDSN is closely related to the PDO extension.",
         "code": "<?php\n\n    $dbh = new PDO('mysql:host=localhost;dbname=test', $user, $pass);\n\n?>",
         "documentation": "https://www.php.net/manual/en/pdo.connections.php",
         "related": [
@@ -30811,7 +30671,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 14:31:02 +0000"
+        "modified": "Tue, 17 Nov 2026 21:09:24 +0000"
     },
     {
         "id": "dto",
@@ -31022,7 +30882,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "dynamic",
@@ -31518,7 +31378,7 @@
             "m_e",
             "euler"
         ],
-        "description": "The letter ``e``, or ``E``, plays several distinct roles:\n\n+ Floating number format: ``e`` is used as part of a float literal to denote a power of 10. ``1.5e3`` means ``1.5 \u00d7 10\u00b3 = 1500``, and ``7E-10`` means ``7 \u00d7 10\u207b\u00b9\u2070``. The letter is case-insensitive in this context. It is not an operator; it is part of the numeric syntax\n+ Exponential constant: ``M_E`` is a PHP predefined math constant equal to Euler's number ``e \u2248 2.718281828459045``. It is the base of the natural logarithm, and satisfies ``log(M_E) === 1``. The function ``exp(1)`` also returns this value, although floating-point rounding means ``exp(1) === M_E`` may evaluate to ``false``\n+ Euler constant: ``M_EULER`` is a distinct PHP constant, equal to the Euler constant ``\u03b3 \u2248 0.5772156649015329``. It is also called Euler-Mascheroni, or gamma. It should not be confused with ``M_E``\n+ Error constant prefix: all PHP error level constants start with ``E_``: ``E_ERROR``, ``E_WARNING``, ``E_NOTICE``, ``E_DEPRECATED``, ``E_ALL``, and others. They are used with ``error_reporting()`` and combined with bitwise operators\n+ Escape sequence for escape character: in double-quoted strings and heredocs, ``\\e`` is the escape sequence for the ESC character, ASCII 27, ``0x1B``. It is used in ANSI terminal escape codes.\n",
+        "description": "The letter ``e``, or ``E``, plays several distinct roles:\n\n+ Floating number format: ``e`` is used as part of a float literal to denote a power of 10. ``1.5e3`` means ``1.5 \u00d7 10\u00b3 = 1500``, and ``7E-10`` means ``7 \u00d7 10\u207b\u00b9\u2070``. The letter is case-insensitive in this context. It is not an operator; it is part of the numeric syntax\n+ Exponential constant: ``M_E`` is a PHP predefined math constant equal to Euler's number ``e \u2248 2.718281828459045``. It is the base of the natural logarithm, and satisfies ``log(M_E) === 1``. The function ``exp(1)`` also returns this value, although floating-point rounding means ``exp(1) === M_E`` may evaluate to ``false``\n+ Euler constant: ``M_EULER`` is a distinct PHP constant, equal to the Euler constant ``\u03b3 \u2248 0.5772156649015329``. It is also called ``Euler``-``Mascheroni``, or gamma. It should not be confused with ``M_E``\n+ Error constant prefix: all PHP error level constants start with ``E_``: ``E_ERROR``, ``E_WARNING``, ``E_NOTICE``, ``E_DEPRECATED``, ``E_ALL``, and others. They are used with ``error_reporting()`` and combined with bitwise operators\n+ Escape sequence for escape character: in double-quoted strings and heredocs, ``\\e`` is the escape sequence for the ESC character, ASCII 27, ``0x1B``. It is used in ANSI terminal escape codes.\n",
         "code": "<?php\n\n    // e in float scientific notation\n    $a = 1.5e3;   // 1500.0\n    $b = 7E-10;   // 0.0000000007\n    $c = 1e308;   // close to PHP_FLOAT_MAX\n\n    // M_E : Euler's number\n    echo M_E;             // 2.718281828459\n    echo exp(1);          // 2.718281828459\n    echo log(M_E);        // 1\n\n    // M_EULER : Euler-Mascheroni constant (different from M_E)\n    echo M_EULER;         // 0.57721566490153\n\n    // E_ error level constants\n    error_reporting(E_ALL);\n    error_reporting(E_ERROR | E_WARNING);\n\n    // \\e escape sequence : ESC character for ANSI terminal codes\n    echo \"\\e[31mRed text\\e[0m\\n\";\n\n?>",
         "documentation": "https://www.php.net/manual/en/language.types.float.php",
         "related": [
@@ -31563,7 +31423,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 17 Jul 2026 08:37:53 +0000"
+        "modified": "Tue, 17 Nov 2026 21:09:48 +0000"
     },
     {
         "id": "each",
@@ -31710,7 +31570,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "echo-tag",
@@ -31870,7 +31730,7 @@
             "edge",
             "compute-at-the-edge"
         ],
-        "description": "Edge computing, also called compute at the edge, is a distributed computing paradigm that processes data at or near the source: at the network edge, close to the user or device, rather than routing all computation to a centralised data centre. The goal is to reduce latency, bandwidth consumption, and round-trip time.\n\nIn web development, the edge typically refers to CDN Points of Presence, PoPs, distributed globally. Logic executed at the edge runs within milliseconds of the end user, avoiding the latency of a transatlantic round trip to an origin server.\n\nPHP at the edge is an emerging area. Cloudflare Workers do not natively support PHP, but experimental projects explore WebAssembly-compiled PHP. FrankenPHP supports edge-style persistent workers. AWS Lambda@Edge runs serverless functions at CloudFront PoPs, and Bref enables PHP on Lambda.\n\nCommon edge use cases: ``A/B testing``, personalisation headers, authentication token validation, geo-routing, bot detection, and serving cached responses without hitting the origin.",
+        "description": "Edge computing, also called compute at the edge, is a distributed computing paradigm that processes data at or near the source: at the network edge, close to the user or device, rather than routing all computation to a centralised data centre. The goal is to reduce latency, bandwidth consumption, and round-trip time.\n\nIn web development, the edge typically refers to CDN Points of Presence, ``PoPs``, distributed globally. Logic executed at the edge runs within milliseconds of the end user, avoiding the latency of a transatlantic round trip to an origin server.\n\nPHP at the edge is an emerging area. Cloudflare Workers do not natively support PHP, but experimental projects explore WebAssembly-compiled PHP. FrankenPHP supports edge-style persistent workers. ``AWS Lambda@Edge`` runs serverless functions at ``CloudFront PoPs``, and ``Bref`` enables PHP on Lambda.\n\nCommon edge use cases: ``A/B testing``, personalisation headers, authentication token validation, geo-routing, bot detection, and serving cached responses without hitting the origin.",
         "code": "<?php\n\n    // PHP on the edge via AWS Lambda@Edge (using Bref)\n    // Triggered at CloudFront request/response lifecycle\n    \n    return function (array $event): array {\n        $request = $event['Records'][0]['cf']['request'];\n        $headers = $request['headers'];\n    \n        // Geo-routing: redirect based on CloudFront-provided country header\n        $country = $headers['cloudfront-viewer-country'][0]['value'] ?? 'US';\n    \n        if ($country === 'DE') {\n            return [\n                'status'      => '302',\n                'statusDescription' => 'Found',\n                'headers'     => [\n                    'location' => [['key' => 'Location', 'value' => 'https://de.example.com' . $request['uri']]],\n                ],\n            ];\n        }\n    \n        return $request; // pass through to origin\n    };\n\n?>",
         "documentation": "https://en.wikipedia.org/wiki/Edge_computing",
         "related": [
@@ -31908,7 +31768,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sun, 30 Aug 2026 10:14:00 +0000"
+        "modified": "Tue, 17 Nov 2026 21:10:32 +0000"
     },
     {
         "id": "edge-triggered",
@@ -31917,7 +31777,7 @@
         "aliases": [
             "EPOLLET"
         ],
-        "description": "Edge-triggered is an I/O notification mode where the system notifies a watcher only when the stream transitions from not-ready to ready, rather than continuously while the condition holds.\n\nThis is the opposite of level-triggered mode: a level-triggered watcher fires on every poll cycle as long as data is available, while an edge-triggered watcher fires exactly once per new arrival. As a consequence, edge-triggered handlers must drain the buffer completely on each notification, or they risk never being notified about the remaining data.\n\nEdge-triggered mode reduces spurious wake-ups and is more efficient under high throughput, but it demands careful implementation. It maps to ``EPOLLET`` in the Linux epoll API and to ``EV_CLEAR`` in BSD kqueue.\n\nIn the future version 8.6, the ``Io\\Poll`` API exposes edge-triggered behaviour through the ``Event::EdgeTriggered`` enum case, which can be combined with ``Event::Read`` or ``Event::Write`` when adding a watcher to a ``Context``.",
+        "description": "Edge-triggered is an I/O notification mode where the system notifies a watcher only when the stream transitions from not-ready to ready, rather than continuously while the condition holds.\n\nThis is the opposite of level-triggered mode: a level-triggered watcher fires on every poll cycle as long as data is available, while an edge-triggered watcher fires exactly once per new arrival. As a consequence, edge-triggered handlers must drain the buffer completely on each notification, or they risk never being notified about the remaining data.\n\nEdge-triggered mode reduces spurious wake-ups and is more efficient under high throughput, but it demands careful implementation. It maps to ``EPOLLET`` in the Linux ``epoll`` API and to ``EV_CLEAR`` in BSD ``kqueue``.\n\nIn the future version 8.6, the ``Io\\Poll`` API exposes edge-triggered behaviour through the ``Event::EdgeTriggered`` enum case, which can be combined with ``Event::Read`` or ``Event::Write`` when adding a watcher to a ``Context``.",
         "code": "<?php\n\nuse Io\\Poll\\Context;\nuse Io\\Poll\\Event;\n\n$context = new Context();\n\n// Notify only on state transition, not continuously\n$context->add($stream, Event::Read | Event::EdgeTriggered, function ($handle) {\n    // Must read until fread() returns false or empty string\n    while ($chunk = fread($handle->stream, 8192)) {\n        echo $chunk;\n    }\n});\n\n$context->run();\n\n?>",
         "documentation": "https://man7.org/linux/man-pages/man7/epoll.7.html",
         "related": [
@@ -31956,7 +31816,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 16 Jul 2026 14:33:28 +0000"
+        "modified": "Tue, 17 Nov 2026 21:11:00 +0000"
     },
     {
         "id": "effect-system",
@@ -32081,7 +31941,7 @@
         "name": "Elephpant",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/elephpant.html",
         "aliases": [],
-        "description": "The elephpant is the generic name for the unofficial logo of PHP. It was designed by Vincent Pontier. \n\nLater, it was transformed into a cute plush toy by Damien Seguy.\n\nThe name elePHPant is a neologism, and is characteristic of the PHP community. The extra P in the word elephant makes the name of PHP appear, while turning the word into a tongue-twister.",
+        "description": "The elephpant is the generic name for the unofficial logo of PHP. It was designed by ``Vincent Pontier``. \n\nLater, it was transformed into a cute plush toy by ``Damien Seguy``.\n\nThe name elePHPant is a neologism, and is characteristic of the PHP community. The extra P in the word elephant makes the name of PHP appear, while turning the word into a tongue-twister.",
         "code": "",
         "documentation": "https://www.elephpant.com/",
         "related": [
@@ -32145,7 +32005,7 @@
         },
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:49:48 +0000"
+        "modified": "Tue, 17 Nov 2026 21:11:38 +0000"
     },
     {
         "id": "ellipsis",
@@ -32453,7 +32313,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "empty-string",
@@ -32666,7 +32526,7 @@
         "name": "Encoding",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/encoding.html",
         "aliases": [],
-        "description": "Encoding is a generic term, and is used in different places:\n\n+ Text encoding, for manipulations with iconv or mbstring\n+ Declare encoding, with the declare keyword\n+ HTTP encoding, for input and output operations\n\nText encoding is the process of converting characters into a specific format that can be stored, processed, or transmitted by computers. Different encodings represent characters as a series of bytes. The default encoding for text is UTF-8, which as the most general usage. Many other encoding exist.",
+        "description": "Encoding is a generic term, and is used in different places:\n\n+ Text encoding, for manipulations with ``iconv`` or ``mbstring``\n+ Declare encoding, with the declare keyword\n+ HTTP encoding, for input and output operations\n\nText encoding is the process of converting characters into a specific format that can be stored, processed, or transmitted by computers. Different encodings represent characters as a series of bytes. The default encoding for text is UTF-8, which as the most general usage. Many other encoding exist.",
         "code": "",
         "documentation": "https://en.wikipedia.org/wiki/Character_encoding",
         "related": [
@@ -32698,7 +32558,10 @@
             "portability"
         ],
         "packagist": [],
-        "extensions": [],
+        "extensions": [
+            "iconv",
+            "mbstring"
+        ],
         "analyzers": [],
         "cobblers": [],
         "rule": "",
@@ -32710,7 +32573,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 05:31:03 +0000"
+        "modified": "Tue, 17 Nov 2026 21:11:58 +0000"
     },
     {
         "id": "encoding-text",
@@ -32775,7 +32638,7 @@
         "aliases": [
             "e2e"
         ],
-        "description": "End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective. End to end testing is simulating real user interactions through the actual UI, hitting real servers and databases.\n\nEnd to end tests are critical to ensure a smooth experience for the user. They also require a duplication of the server environment, and they include the user's scope, that may have high variability. E2E tests should be covering the most critical paths, not hundreds, as they're slow and fragile.\n",
+        "description": "End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective. End to end testing is simulating real user interactions through the actual user interface, hitting real servers and databases.\n\nEnd to end tests are critical to ensure a smooth experience for the user. They also require a duplication of the server environment, and they include the user's scope, that may have high variability. End to end tests should be covering the most critical paths, not hundreds, as they're slow and fragile.",
         "code": "",
         "documentation": "https://en.wikipedia.org/wiki/Integration_testing",
         "related": [
@@ -32811,7 +32674,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 14:31:44 +0000"
+        "modified": "Tue, 17 Nov 2026 21:12:26 +0000"
     },
     {
         "id": "engine",
@@ -33025,7 +32888,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "enum-case",
@@ -33140,7 +33003,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sun, 30 Aug 2026 10:14:13 +0000"
+        "modified": "Tue, 17 Nov 2026 21:12:34 +0000"
     },
     {
         "id": "environment",
@@ -33389,7 +33252,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:26 +0000"
+        "modified": "Tue, 17 Nov 2026 21:04:06 +0000"
     },
     {
         "id": "error",
@@ -33448,7 +33311,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "error-handler",
@@ -34162,7 +34025,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
     },
     {
         "id": "eval",
@@ -34221,7 +34084,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "event-driven",
@@ -34338,7 +34201,7 @@
             "Revolt": "https://revolt.run/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 05:06:57 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "event-replay",
@@ -34501,7 +34364,7 @@
             "EventStoreDB": "https://www.eventstore.com/"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "event-storming",
@@ -34663,7 +34526,7 @@
         "aliases": [],
         "description": "Exceptions are a mechanism for handling errors and exceptional situations in a more structured and controlled way compared to traditional error handling methods like using error codes or ``die()`` statements. Exceptions provide a way to separate the normal flow of code from error-handling code, making it easier to manage errors and maintain clean and readable code.\n\nExceptions are thrown at the point of detection of the issue, and processed somewhere else in the code, when they are caught by a try-catch statement. Ultimately, exceptions block the execution of the application when they are not caught.",
         "code": "<?php\n\n    class Elephpant {\n        final const HABITAT = 1;\n\n        final function method() { }\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/class.exception.php",
+        "documentation": "https://www.php.net/manual/en/language.exception.php",
         "related": [
             "throw",
             "try-catch",
@@ -34704,7 +34567,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             },
             {
                 "@type": "CreativeWork",
@@ -34750,7 +34613,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:39:54 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "exception-chain",
@@ -34820,7 +34683,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Exceptions",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             },
             {
                 "@type": "CreativeWork",
@@ -34847,7 +34710,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:39:38 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "excimer",
@@ -35446,7 +35309,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "explanation",
@@ -35939,7 +35802,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "extension",
@@ -36010,7 +35873,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
     },
     {
         "id": "extension-method",
@@ -36868,7 +36731,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "fault-isolation",
@@ -37082,7 +36945,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "feature-flag",
@@ -37228,7 +37091,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "ffi",
@@ -37300,7 +37163,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "fgetc",
@@ -37769,7 +37632,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "file_put_contents",
@@ -38112,7 +37975,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "final-class-constant",
@@ -38172,7 +38035,7 @@
         "aliases": [],
         "description": "Finally is the default clause of a try-catch expression. It is run after all the catch clauses have been called.\n\nFinally is run every time after a try, with or without any catch clause. It is also run before the return expression, if any.",
         "code": "<?php\n\n    try {\n        doSomething();\n    } catch (\\Exception $e) {\n        print \"An exception was raised and caught\";\n    } finally {\n        print \"Finally\\n\";\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/control-structures.finally.php",
+        "documentation": "https://www.php.net/manual/en/language.exception.php#language.exceptions.finally",
         "related": [
             "try-catch",
             "catch",
@@ -38183,7 +38046,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/control-structures.finally.php"
+                "url": "https://www.php.net/manual/en/language.exception.php#language.exceptions.finally"
             },
             {
                 "@type": "CreativeWork",
@@ -38212,7 +38075,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:41:51 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "finfo",
@@ -38634,7 +38497,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "flag",
@@ -38832,7 +38695,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "flexibility",
@@ -39083,13 +38946,11 @@
         "code": "",
         "documentation": "https://en.wikipedia.org/wiki/Folklore",
         "related": [
+            "community",
+            "quine",
             "elephpant",
             "footgun",
-            "vanilla",
-            "community",
-            "dog-food",
-            "gif",
-            "quine"
+            "vanilla"
         ],
         "citations": [
             {
@@ -39106,11 +38967,6 @@
                 "@type": "CreativeWork",
                 "name": "Wikipedia: PHP",
                 "url": "https://en.wikipedia.org/wiki/PHP"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "The PHP singularity",
-                "url": "https://blog.codinghorror.com/the-php-singularity"
             }
         ],
         "tags": [
@@ -39132,7 +38988,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:17:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "footgun",
@@ -39313,7 +39169,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "foreach",
@@ -39382,7 +39238,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "foreign-key",
@@ -40380,7 +40236,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "function-subscripting",
@@ -41170,7 +41026,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "geoip",
@@ -41471,7 +41327,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "get_object_vars",
@@ -42079,7 +41935,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "global-code",
@@ -42536,7 +42392,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "gradual-type-checking",
@@ -43057,7 +42913,7 @@
             "AMPHP": "https://amphp.org/"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "grpc",
@@ -44433,7 +44289,7 @@
     },
     {
         "id": "hmac",
-        "name": "HMAC",
+        "name": "Hash-based Message Autentication Code (HMAC)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/hmac.html",
         "aliases": [
             "hash-based-message-authentication-code"
@@ -44484,7 +44340,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 03 Jul 2026 07:52:54 +0000"
+        "modified": "Tue, 17 Nov 2026 21:00:33 +0000"
     },
     {
         "id": "hoisting",
@@ -44760,7 +44616,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "hosting",
@@ -45533,7 +45389,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "http-encoding",
@@ -45653,7 +45509,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "http-headers",
@@ -46295,7 +46151,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "identical",
@@ -46671,7 +46527,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "if-then",
@@ -46725,7 +46581,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "iffectation",
@@ -46783,7 +46639,7 @@
         "aliases": [],
         "description": "``catch`` does not check that the caught exception exists. It simply checks that the raised exception match the class name, its parent or its interface. When a typo happens in the class name or the class does not exists, the clause fails every time. ",
         "code": "<?php\n\n    try {\n        callSomeMethod();\n    } catch (\\UndefinedException $e) {\n        die('This never happens');\n    } catch (\\Exception) {\n        // process the error here\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/class.exception.php",
+        "documentation": "https://www.php.net/manual/en/language.exception.php",
         "related": [
             "try-catch",
             "catch"
@@ -46792,7 +46648,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             }
         ],
         "tags": [
@@ -46812,7 +46668,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:42:12 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "image",
@@ -47084,7 +46940,7 @@
     },
     {
         "id": "imap",
-        "name": "IMAP",
+        "name": "Internet Message Access Protocol (IMAP)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/imap.html",
         "aliases": [],
         "description": "``IMAP``, for Internet Message Access Protocol, is a PHP extension that provides functions to connect to mail servers over IMAP, POP3, and NNTP, list and search mailboxes, fetch message headers and bodies, and manage flags such as read, deleted, or flagged.\n\nThe extension is built on the c-client library. A connection is opened with ``imap_open()`` against a mailbox specification that includes the server, port, and protocol, for example ``{imap.example.com:993/imap/ssl}INBOX``. Once connected, functions such as ``imap_search()``, ``imap_fetchbody()``, and ``imap_headerinfo()`` are used to read mail, while ``imap_mail_move()`` and ``imap_delete()`` manage messages.\n\nThe IMAP extension has been removed from the PHP core distribution as of PHP 8.4 and moved to PECL, reflecting both its declining use, most projects now talk to mail providers over an HTTP API, and the fact that the underlying c-client library is largely unmaintained. Projects that still need IMAP access on PHP 8.4+ must install the PECL package explicitly or switch to a pure-PHP IMAP client library.",
@@ -47129,7 +46985,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 05 Aug 2026 15:03:56 +0000"
+        "modified": "Tue, 17 Nov 2026 21:00:48 +0000"
     },
     {
         "id": "immutable",
@@ -47339,7 +47195,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "implicit",
@@ -47708,7 +47564,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "include_path",
@@ -48040,7 +47896,7 @@
             },
             {
                 "@type": "CreativeWork",
-                "name": "array_key_exists()",
+                "name": "array_key_exists",
                 "url": "https://www.php.net/manual/en/function.array-key-exists.php"
             }
         ],
@@ -48061,7 +47917,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:04:05 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "index-array",
@@ -48198,7 +48054,7 @@
             },
             {
                 "@type": "CreativeWork",
-                "name": "array_values()",
+                "name": "array_values",
                 "url": "https://www.php.net/manual/en/function.array-values.php"
             },
             {
@@ -48226,7 +48082,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:04:37 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "indirect-reference-map",
@@ -49030,7 +48886,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "installation",
@@ -49195,7 +49051,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "insteadof",
@@ -49246,7 +49102,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "instruction",
@@ -49581,7 +49437,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "intermediate-representation",
@@ -49636,7 +49492,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "internals",
@@ -50443,7 +50299,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "is_a",
@@ -50972,7 +50828,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "isset",
@@ -51028,7 +50884,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "iterable",
@@ -51477,13 +51333,13 @@
     },
     {
         "id": "jpg",
-        "name": "JPEG",
+        "name": "Joint Photographic Experts Group (JPEG)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/jpg.html",
         "aliases": [
             "jpeg"
         ],
         "description": "JPEG, the Joint Photographic Experts Group, is a lossy image compression format widely used for photographs and complex images. It is identified by the file extensions ``.jpg`` and ``.jpeg``.\n\nJPEG compression reduces file size by discarding some image data, making it suitable for photographs but less ideal for images with sharp edges or text.\n\nPHP's GD extension handles JPEG images with functions such as ``imagecreatefromjpeg()``, ``imagejpeg()``, and ``imagecolorat()``. ``imagejpeg()`` accepts an optional quality parameter from 0 to 100.",
-        "code": "<?php\n\n$image = imagecreatefromjpeg('input.jpg');\n\n// Resize or manipulate...\n\nimagejpeg($image, 'output.jpg', 85); // Save at quality 85\nimagedestroy($image);\n\n?>",
+        "code": "<?php\n\n    $image = imagecreatefromjpeg('input.jpg');\n    \n    // Resize or manipulate...\n    \n    imagejpeg($image, 'output.jpg', 85); // Save at quality 85\n    imagedestroy($image);\n\n?>",
         "documentation": "https://www.php.net/manual/en/function.imagejpeg.php",
         "related": [
             "gif",
@@ -51531,7 +51387,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 15 Aug 2026 08:26:32 +0000"
+        "modified": "Tue, 17 Nov 2026 21:03:46 +0000"
     },
     {
         "id": "json",
@@ -51617,11 +51473,11 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "json-ld",
-        "name": "JSON-LD",
+        "name": "JSON for Linking Data (JSON-LD)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html",
         "aliases": [
             "jsonld"
@@ -51674,7 +51530,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 03 Sep 2026 09:05:06 +0000"
+        "modified": "Tue, 17 Nov 2026 21:01:22 +0000"
     },
     {
         "id": "json_decode",
@@ -51735,7 +51591,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "json_encode",
@@ -51783,7 +51639,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "jsonc",
@@ -51829,7 +51685,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "jsonexception",
@@ -51928,7 +51784,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "jsonserializable",
@@ -52201,7 +52057,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "keyword",
@@ -52252,7 +52108,7 @@
     },
     {
         "id": "kiss",
-        "name": "KISS",
+        "name": "Keep It Simple, Stupid (KISS)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/kiss.html",
         "aliases": [],
         "description": "KISS stands for ``Keep It Simple, Stupid``. It is a design principle that emphasizes the importance of simplicity in system design, development, and problem-solving. The idea is to avoid unnecessary complexity, which can lead to confusion, errors, and inefficiency.",
@@ -52301,7 +52157,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 15 Jun 2026 11:03:59 +0000"
+        "modified": "Tue, 17 Nov 2026 21:01:37 +0000"
     },
     {
         "id": "kubernetes",
@@ -52737,7 +52593,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "latin1",
@@ -53349,7 +53205,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "legacy",
@@ -54178,7 +54034,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "linting",
@@ -54351,7 +54207,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "list-comprehension",
@@ -54623,7 +54479,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 15:08:24 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "load-balancer",
@@ -54786,7 +54642,55 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
+    },
+    {
+        "id": "local-first",
+        "name": "Local-First",
+        "url": "https://php-dictionary.readthedocs.io/en/latest/index/local-first.html",
+        "aliases": [
+            "local-first-software",
+            "offline-first"
+        ],
+        "description": "Local-first is a software design where the user's device holds the primary copy of the data and the application works on it directly, with no server round-trip needed for reads and writes. A server is used to sync changes between devices when it is available, rather than being the single source of truth. The application keeps working offline, and edits made on several devices are merged afterwards.\n\nKey properties:\n\n+ Reads and writes hit local storage first, so the interface responds without waiting for the network.\n+ The data stays usable offline and survives a server outage.\n+ Changes made on different devices are merged by a sync engine. Conflict-free replicated data types (CRDTs) or explicit conflict rules handle the cases where two devices edit the same record.\n+ The user keeps more control over their data, since a copy lives on their own device.\n\nIn a PHP project, the server side is usually a sync endpoint that stores and relays changes between devices, while the local store lives in the browser (IndexedDB, OPFS) or in a desktop app (SQLite). PHP does not run on the device itself, so a PHP-only stack cannot be local-first on its own.\n\nContrast with a server-first (or cloud-first) design, where the server holds the source of truth and the client is a thin view that needs a connection to work.",
+        "code": "",
+        "documentation": "https://www.inkandswitch.com/essay/local-first/",
+        "related": [
+            "offline-first",
+            "architecture"
+        ],
+        "citations": [
+            {
+                "@type": "CreativeWork",
+                "name": "Documentation",
+                "url": "https://www.inkandswitch.com/essay/local-first/"
+            },
+            {
+                "@type": "CreativeWork",
+                "name": "Local-first software: You own your data, in spite of the cloud",
+                "url": "https://www.inkandswitch.com/essay/local-first/"
+            }
+        ],
+        "tags": [
+            "architecture",
+            "sync"
+        ],
+        "packagist": [],
+        "extensions": [],
+        "analyzers": [],
+        "cobblers": [],
+        "rule": "",
+        "phpVersionSince": "",
+        "phpVersionUntil": "",
+        "phpVersionDeprecated": "",
+        "phpErrors": [
+            ""
+        ],
+        "changedBehavior": "",
+        "author": "",
+        "brand": "",
+        "popularity": "",
+        "modified": "Sat, 21 Nov 2026 10:05:51 +0000"
     },
     {
         "id": "local-variable",
@@ -55455,7 +55359,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 24 Aug 2026 07:40:35 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "lvalue",
@@ -55503,7 +55407,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "machine-learning",
@@ -55616,7 +55520,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 16:41:00 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "magento",
@@ -55668,7 +55572,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 07 Jul 2026 05:11:09 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "magic",
@@ -55829,7 +55733,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "magic-hash",
@@ -55881,7 +55785,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "magic-in-the-code",
@@ -56424,7 +56328,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "man-in-the-middle",
@@ -56855,7 +56759,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "math",
@@ -56887,8 +56791,8 @@
             },
             {
                 "@type": "CreativeWork",
-                "name": "Mastering PHP Math Functions: A Comprehensive Guide",
-                "url": "https://www.tutorialpedia.org/blog/php-math-functions/"
+                "name": "PHP Math: Built-in Functions and Operations",
+                "url": "https://codelucky.com/php-math-functions/"
             }
         ],
         "tags": [
@@ -56921,7 +56825,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:43:37 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "max_execution_time",
@@ -57023,7 +56927,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "max_input_vars",
@@ -57167,7 +57071,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "mbstring",
@@ -57219,7 +57123,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "mcp",
@@ -57324,7 +57228,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 05:31:03 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "md5",
@@ -59210,7 +59114,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "mixed",
@@ -59437,7 +59341,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "mocking",
@@ -59500,7 +59404,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "model",
@@ -59978,7 +59882,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
     },
     {
         "id": "monkey-patch",
@@ -60262,7 +60166,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "move_uploaded_file",
@@ -60316,7 +60220,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "mpp-database",
@@ -60368,7 +60272,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "mro",
@@ -60699,7 +60603,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "multiplication",
@@ -61722,7 +61626,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "namespace-alias",
@@ -62140,7 +62044,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "nativephp",
@@ -62459,7 +62363,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "neural-network",
@@ -62655,7 +62559,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "new-in-initializer",
@@ -63024,7 +62928,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "non-breakable-space",
@@ -63640,6 +63544,49 @@
         "brand": "",
         "popularity": "",
         "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+    },
+    {
+        "id": "nts",
+        "name": "NTS (Non-Thread-Safe)",
+        "url": "https://php-dictionary.readthedocs.io/en/latest/index/nts.html",
+        "aliases": [
+            "non-thread-safe"
+        ],
+        "description": "NTS, for Non-Thread-Safe, is a build of PHP compiled without the thread-safety layer. It assumes that one request runs in one process or one thread at a time, so it keeps its interpreter state in plain global variables. It is the usual build for the CLI, for PHP-FPM and for prefork Apache.\n\nKey points:\n\n+ The default build when --enable-zts is not given; reported as PHP_ZTS = 0 in the PHP_ZTS constant.\n+ Slightly faster and lighter than a ZTS build, since it has no thread-safety layer.\n+ Extensions must be built for NTS to load into an NTS PHP.\n+ An extension compiled for NTS cannot be loaded into a ZTS build, and the reverse also applies.\n\nThe opposite build is ZTS (Zend Thread Safety), used by threaded servers such as Apache worker and event MPMs, or FrankenPHP.",
+        "code": "<?php\n\n    // Check at runtime which build is running.\n    var_dump(PHP_ZTS);  // int(0) on an NTS build, int(1) on a ZTS build\n",
+        "documentation": "",
+        "related": [
+            "zts",
+            "thread",
+            "abi"
+        ],
+        "citations": [
+            {
+                "@type": "CreativeWork",
+                "name": "What is thread safe or non-thread safe in PHP ?",
+                "url": "https://www.geeksforgeeks.org/php/what-is-thread-safe-or-non-thread-safe-in-php/"
+            }
+        ],
+        "tags": [
+            "architecture",
+            "build"
+        ],
+        "packagist": [],
+        "extensions": [],
+        "analyzers": [],
+        "cobblers": [],
+        "rule": "",
+        "phpVersionSince": "",
+        "phpVersionUntil": "",
+        "phpVersionDeprecated": "",
+        "phpErrors": [
+            ""
+        ],
+        "changedBehavior": "",
+        "author": "",
+        "brand": "",
+        "popularity": "",
+        "modified": "Sat, 21 Nov 2026 15:05:42 +0000"
     },
     {
         "id": "null",
@@ -65201,7 +65148,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "offset",
@@ -66253,7 +66200,6 @@
         ],
         "tags": [
             "extension",
-            "acronym",
             "distributed-systems"
         ],
         "packagist": [
@@ -66276,7 +66222,7 @@
             "tideways": "https://tideways.com/"
         },
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 09:12:00 +0000"
+        "modified": "Tue, 17 Nov 2026 21:01:48 +0000"
     },
     {
         "id": "operand",
@@ -67590,10 +67536,10 @@
     },
     {
         "id": "owasp",
-        "name": "OWASP",
+        "name": "Open Web Application Security Project (OWASP)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/owasp.html",
         "aliases": [],
-        "description": "OWASP stands for Open Web Application Security Project. It is an organization that educates people to design, code and maintain secure applications.\n\nOWASP is famous for the TOP 10: a list of the top 10 threats to web applications. It is updated every three years.",
+        "description": "OWASP stands for ``Open Web Application Security Project``. It is an organization that educates people to design, code and maintain secure applications.\n\nOWASP is famous for the TOP 10: a list of the top 10 threats to web applications. It is updated every three years.",
         "code": "",
         "documentation": "https://owasp.org/",
         "related": [
@@ -67640,7 +67586,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 14:57:15 +0000"
+        "modified": "Tue, 17 Nov 2026 21:02:08 +0000"
     },
     {
         "id": "p2p",
@@ -68632,7 +68578,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "parse_str",
@@ -68857,7 +68803,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 27 Aug 2026 04:51:43 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "partial-application",
@@ -69297,7 +69243,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "pattern",
@@ -69712,8 +69658,7 @@
         ],
         "tags": [
             "extension",
-            "testing",
-            "acronym"
+            "testing"
         ],
         "packagist": [],
         "extensions": [
@@ -69732,7 +69677,7 @@
             "PHPUnit": "https://phpunit.de/"
         },
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 09:09:00 +0000"
+        "modified": "Tue, 17 Nov 2026 21:02:22 +0000"
     },
     {
         "id": "pcre",
@@ -69777,13 +69722,13 @@
     },
     {
         "id": "pdf",
-        "name": "PDF",
+        "name": "Portable Document Format (PDF)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/pdf.html",
         "aliases": [
             "portable-document-format"
         ],
-        "description": "PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.\n\nPHP does not include a built-in PDF extension in its standard library. Several libraries are available: ``TCPDF`` and ``FPDF`` generate PDFs from scratch using PHP code; ``mPDF`` converts HTML/CSS to PDF; and ``Dompdf`` also renders HTML to PDF.\n\nFor reading or manipulating existing PDFs, ``smalot/pdfparser`` extracts text and metadata, and tools like ``pdftk`` can be called via ``exec()``.\n\nThe ``libharu`` extension provides a binding to the Haru Free PDF Library.",
-        "code": "<?php\n\n// Using Dompdf to generate a PDF from HTML\nuse Dompdf\\Dompdf;\n\n$dompdf = new Dompdf();\n$dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');\n$dompdf->setPaper('A4', 'portrait');\n$dompdf->render();\n\n// Output to browser\n$dompdf->stream('document.pdf', ['Attachment' => false]);\n\n?>",
+        "description": "PDF, ``Portable Document Format``, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.\n\nPHP does not include a built-in PDF extension in its standard library. Several libraries are available: ``TCPDF`` and ``FPDF`` generate PDFs from scratch using PHP code; ``mPDF`` converts HTML/CSS to PDF; and ``Dompdf`` also renders HTML to PDF.\n\nFor reading or manipulating existing PDFs, ``smalot/pdfparser`` extracts text and metadata, and tools like ``pdftk`` can be called via ``exec()``.\n\nThe ``libharu`` extension provides a binding to the Haru Free PDF Library.",
+        "code": "<?php\n\n    // Using Dompdf to generate a PDF from HTML\n    use Dompdf\\Dompdf;\n    \n    $dompdf = new Dompdf();\n    $dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');\n    $dompdf->setPaper('A4', 'portrait');\n    $dompdf->render();\n    \n    // Output to browser\n    $dompdf->stream('document.pdf', ['Attachment' => false]);\n\n?>",
         "documentation": "https://en.wikipedia.org/wiki/PDF",
         "related": [
             "image",
@@ -69831,7 +69776,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 15 Jun 2026 11:03:59 +0000"
+        "modified": "Tue, 17 Nov 2026 21:03:42 +0000"
     },
     {
         "id": "pdo",
@@ -69977,10 +69922,10 @@
     },
     {
         "id": "pear",
-        "name": "PEAR",
+        "name": "PHP Extension and Application Repository (PEAR)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/pear.html",
         "aliases": [],
-        "description": "PEAR stands for 'PHP Extension and Application Repository'. It was a framework and distribution system for reusable PHP components, libraries, and software packages. PEAR provides a structured and standardized way to package and distribute PHP code, making it easier for developers to share and reuse code across projects. \n\nNowadays, PEAR is not much used anymore and is replaced by composer.",
+        "description": "PEAR stands for ``PHP Extension and Application Repository``. It was a framework and distribution system for reusable PHP components, libraries, and software packages. PEAR provides a structured and standardized way to package and distribute PHP code, making it easier for developers to share and reuse code across projects. \n\nNowadays, PEAR is not much used anymore and is replaced by composer.",
         "code": "",
         "documentation": "http://pear.php.net/",
         "related": [
@@ -70020,7 +69965,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 21 Aug 2026 07:18:16 +0000"
+        "modified": "Tue, 17 Nov 2026 21:03:02 +0000"
     },
     {
         "id": "pecl",
@@ -71549,7 +71494,7 @@
     },
     {
         "id": "php-rfc",
-        "name": "PHP RFC",
+        "name": "PHP Request for comments (PHP RFC)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html",
         "aliases": [
             "change-proposal"
@@ -71594,7 +71539,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Tue, 17 Nov 2026 21:03:35 +0000"
     },
     {
         "id": "php-runtime",
@@ -72139,7 +72084,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "phpdoc",
@@ -72627,7 +72572,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "plain-text",
@@ -72975,7 +72920,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "polling",
@@ -73035,7 +72980,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "polyfill",
@@ -73600,7 +73545,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "post-increment",
@@ -74381,7 +74326,7 @@
     },
     {
         "id": "primary-key",
-        "name": "Primary Key",
+        "name": "Primary Key (PK)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html",
         "aliases": [
             "PK"
@@ -74430,7 +74375,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 12 Aug 2026 07:50:45 +0000"
+        "modified": "Tue, 17 Nov 2026 21:04:22 +0000"
     },
     {
         "id": "primitive-obsession",
@@ -74522,7 +74467,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "print_r",
@@ -74738,7 +74683,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "prng",
@@ -75588,7 +75533,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "protobuf",
@@ -75625,7 +75570,6 @@
         ],
         "tags": [
             "extension",
-            "acronym",
             "serialization"
         ],
         "packagist": [
@@ -75645,7 +75589,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 18 Aug 2026 05:24:18 +0000"
+        "modified": "Tue, 17 Nov 2026 21:04:36 +0000"
     },
     {
         "id": "protocol",
@@ -76188,7 +76132,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "pubsub",
@@ -76310,7 +76254,7 @@
     },
     {
         "id": "pwa",
-        "name": "Progressive Web App",
+        "name": "Progressive Web App (PWA)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/pwa.html",
         "aliases": [
             "progressive-web-app"
@@ -76363,7 +76307,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 13 Jul 2026 18:47:49 +0000"
+        "modified": "Tue, 17 Nov 2026 21:04:53 +0000"
     },
     {
         "id": "qos",
@@ -76727,7 +76671,6 @@
             }
         ],
         "tags": [
-            "acronym",
             "protocol"
         ],
         "packagist": [],
@@ -76745,7 +76688,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sun, 30 Aug 2026 07:34:21 +0000"
+        "modified": "Tue, 17 Nov 2026 21:05:07 +0000"
     },
     {
         "id": "quine",
@@ -76915,7 +76858,7 @@
     },
     {
         "id": "raci",
-        "name": "RACI Model",
+        "name": "RACI Model (RACI)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/raci.html",
         "aliases": [],
         "description": "RACI model is an accountability model, which lists\n\n+ Responsible: who completes the task.\n+ Accountable: who validates the correct completion of the deliverable\n+ Consulted: who provides expert advice on the situation\n+ Informed: who is kept informed, though does not participate directly\n\nOther responsibility models exist.\n",
@@ -76955,7 +76898,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 14 Aug 2026 08:08:32 +0000"
+        "modified": "Tue, 17 Nov 2026 21:05:26 +0000"
     },
     {
         "id": "rag",
@@ -77839,7 +77782,7 @@
             "Apache Kafka": "https://kafka.apache.org/"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "reactphp",
@@ -78135,7 +78078,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "readonly",
@@ -78199,7 +78142,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "real",
@@ -79087,7 +79030,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "referential-integrity",
@@ -79700,7 +79643,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "relative",
@@ -80677,7 +80620,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Exceptions",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             }
         ],
         "tags": [
@@ -80700,7 +80643,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:43:56 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "responsability",
@@ -80983,7 +80926,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "retry-after-header",
@@ -81041,7 +80984,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "return",
@@ -81094,7 +81037,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "return-carriage",
@@ -81445,7 +81388,7 @@
     },
     {
         "id": "rfc",
-        "name": "RFC",
+        "name": "Request For Comments (RFC)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/rfc.html",
         "aliases": [],
         "description": "The RFC acronym has several usage:\n\n+ Request For Comments\n+ Request For Change\n\nRFC is often a short for PHP rfc. There are also more general RFC, like for FTP, SMTP or DNS.",
@@ -81493,7 +81436,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 18 Aug 2026 05:31:49 +0000"
+        "modified": "Tue, 17 Nov 2026 21:05:40 +0000"
     },
     {
         "id": "rfchange",
@@ -81581,7 +81524,7 @@
     },
     {
         "id": "rgb",
-        "name": "RGB",
+        "name": "Red Green Blue (RGB)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/rgb.html",
         "aliases": [
             "rgb-color-model"
@@ -81632,7 +81575,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 18 Aug 2026 05:30:00 +0000"
+        "modified": "Tue, 17 Nov 2026 21:05:58 +0000"
     },
     {
         "id": "rich-domain-model",
@@ -82082,7 +82025,7 @@
     },
     {
         "id": "rsa",
-        "name": "RSA",
+        "name": "RSA (RSA)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/rsa.html",
         "aliases": [],
         "description": "RSA is the Rivest\u2013Shamir\u2013Adleman algorithm, a widely used method of encryption in the field of cryptography.\n\nRSA is a public-key cryptosystem, with a public key, shared with everyone, and a private key, kept secret.",
@@ -82123,7 +82066,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 19 Aug 2026 06:47:36 +0000"
+        "modified": "Tue, 17 Nov 2026 21:06:11 +0000"
     },
     {
         "id": "rubber-ducking",
@@ -82661,7 +82604,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:37:54 +0000"
     },
     {
         "id": "sca",
@@ -82744,7 +82687,7 @@
             "mago": "https://github.com/carthage-software/mago"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "scaffolding",
@@ -83149,7 +83092,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "sdlc",
@@ -83323,7 +83266,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "second-order-sql-injection",
@@ -83530,7 +83473,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
     },
     {
         "id": "seekableiterator",
@@ -84210,7 +84153,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "separation-of-concerns",
@@ -84610,7 +84553,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "server",
@@ -84772,7 +84715,7 @@
             "Bref": "https://bref.sh"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "service",
@@ -85026,7 +84969,7 @@
             "Apache ZooKeeper": "https://zookeeper.apache.org/"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "session",
@@ -85590,7 +85533,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "sha",
@@ -86496,7 +86439,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "shuffle",
@@ -86542,7 +86485,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "shutdown",
@@ -87481,7 +87424,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "smtp",
@@ -87867,7 +87810,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "socket-ext",
@@ -87922,7 +87865,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "soft-delete",
@@ -87982,6 +87925,136 @@
         "brand": "",
         "popularity": "",
         "modified": "Fri, 11 Sep 2026 09:43:18 +0000"
+    },
+    {
+        "id": "soft-dependency",
+        "name": "Soft Dependency",
+        "url": "https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html",
+        "aliases": [
+            "optional-dependency",
+            "suggested-package"
+        ],
+        "description": "A soft dependency is a package that a project can use but does not need to run. In composer.json it is listed under suggest rather than require, so Composer does not install it by default. The code that uses it must check for the package at runtime, for example with class_exists(), function_exists() or extension_loaded(), and behave sensibly when it is missing.\n\nA hard dependency is listed under require, and Composer always installs it.",
+        "code": "<?php\n\n    // composer.json: \"suggest\": { \"ext-redis\": \"Enables the Redis cache backend\" }\n\n    if (extension_loaded('redis')) {\n        $cache = new RedisCache();\n    } else {\n        $cache = new FileCache();  // fallback when the soft dependency is absent\n    }\n",
+        "documentation": "https://getcomposer.org/doc/04-schema.md#suggest",
+        "related": [
+            "composer",
+            "dependency"
+        ],
+        "citations": [
+            {
+                "@type": "CreativeWork",
+                "name": "Documentation",
+                "url": "https://getcomposer.org/doc/04-schema.md#suggest"
+            }
+        ],
+        "tags": [
+            "architecture",
+            "composer"
+        ],
+        "packagist": [],
+        "extensions": [],
+        "analyzers": [],
+        "cobblers": [],
+        "rule": "",
+        "phpVersionSince": "",
+        "phpVersionUntil": "",
+        "phpVersionDeprecated": "",
+        "phpErrors": [
+            ""
+        ],
+        "changedBehavior": "",
+        "author": "",
+        "brand": "",
+        "popularity": "",
+        "modified": "Sat, 21 Nov 2026 15:06:19 +0000"
+    },
+    {
+        "id": "soft-error",
+        "name": "Soft Error",
+        "url": "https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html",
+        "aliases": [
+            "non-fatal-error"
+        ],
+        "description": "A soft error is a problem that PHP reports but does not stop on. Execution continues after it, so the script may still produce a result, possibly a wrong one. Soft errors are ``E_WARNING``, ``E_NOTICE`` and ``E_DEPRECATED``, and they are shown or logged according to error_reporting and display_errors.\n\nA hard error, such as a fatal error, stops the script on the spot.\n\nA soft error can be turned into a hard one, for example with ``set_error_handler()`` that throws an ``ErrorException``.",
+        "code": "<?php\n\n    set_error_handler(function (int $severity, string $message, string $file, int $line): bool {\n        throw new ErrorException($message, 0, $severity, $file, $line);  // soft error becomes hard\n    });\n\n    $x = [] ;\n    echo $x['missing'];  // E_WARNING, now an ErrorException\n",
+        "documentation": "https://www.php.net/manual/en/errorfunc.constants.php",
+        "related": [
+            "error",
+            "fatal-error",
+            "set_error_handler",
+            "error_reporting"
+        ],
+        "citations": [
+            {
+                "@type": "CreativeWork",
+                "name": "Documentation",
+                "url": "https://www.php.net/manual/en/errorfunc.constants.php"
+            }
+        ],
+        "tags": [
+            "errors",
+            "soft"
+        ],
+        "packagist": [],
+        "extensions": [],
+        "analyzers": [],
+        "cobblers": [],
+        "rule": "",
+        "phpVersionSince": "",
+        "phpVersionUntil": "",
+        "phpVersionDeprecated": "",
+        "phpErrors": [
+            ""
+        ],
+        "changedBehavior": "",
+        "author": "",
+        "brand": "",
+        "popularity": "",
+        "modified": "Sat, 21 Nov 2026 15:04:37 +0000"
+    },
+    {
+        "id": "soft-link",
+        "name": "Soft Link",
+        "url": "https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html",
+        "aliases": [
+            "symlink",
+            "symbolic-link"
+        ],
+        "description": "A soft link, also called a symbolic link or symlink, is a filesystem entry that holds a path to another file or directory rather than the data itself. In PHP it is created with symlink(target, link) and read with readlink(). If the target is moved, renamed or removed, the link is left pointing at nothing, a dangling link.\n\nKey points:\n\n+ Can point across filesystems and to directories.\n+ Breaks when its target moves or is deleted; file_exists() returns false on a dangling link.\n+ Contrast with a hard link, created with link(), which points to the same file data and keeps working after the original name is removed. A hard link cannot cross filesystems or point to a directory.",
+        "code": "<?php\n\n    symlink('/srv/app/releases/42', '/srv/app/current');  // soft link\n    echo readlink('/srv/app/current');                    // /srv/app/releases/42\n\n    link('/srv/app/file.txt', '/srv/app/file-hard.txt');  // hard link\n",
+        "documentation": "https://www.php.net/manual/en/function.symlink.php",
+        "related": [
+            "filesystem",
+            "soft-delete"
+        ],
+        "citations": [
+            {
+                "@type": "CreativeWork",
+                "name": "Documentation",
+                "url": "https://www.php.net/manual/en/function.symlink.php"
+            }
+        ],
+        "tags": [
+            "filesystem",
+            "soft"
+        ],
+        "packagist": [],
+        "extensions": [],
+        "analyzers": [],
+        "cobblers": [],
+        "rule": "",
+        "phpVersionSince": "",
+        "phpVersionUntil": "",
+        "phpVersionDeprecated": "",
+        "phpErrors": [
+            ""
+        ],
+        "changedBehavior": "",
+        "author": "",
+        "brand": "",
+        "popularity": "",
+        "modified": "Sat, 21 Nov 2026 15:06:48 +0000"
     },
     {
         "id": "software-transactional-memory",
@@ -89396,7 +89469,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "sql",
@@ -89510,7 +89583,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "sql-injection",
@@ -89995,7 +90068,7 @@
     },
     {
         "id": "ssh2",
-        "name": "SSH2",
+        "name": "Secure Shell 2 (SSH2)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html",
         "aliases": [],
         "description": "``ssh2`` is a PIE extension, built on ``libssh2``, that provides functions to open SSH connections from PHP and use them to execute remote commands, transfer files over ``SFTP`` or ``SCP``, forward ports, and manage host authentication.\n\nA connection is opened with ``ssh2_connect()``, then authenticated with one of several methods: password, public key, or keyboard-interactive, via ``ssh2_auth_password()`` or ``ssh2_auth_pubkey_file()``. Once authenticated, the extension exposes a stream for running remote shell commands with ``ssh2_exec()``, and separate stream wrappers for SFTP file operations through ``ssh2_sftp()``.\n\nThe extension has historically had inconsistent packaging across distributions and PHP versions, which pushed many projects toward the pure-PHP ``phpseclib`` library instead, since it requires no compiled extension and works identically across environments.",
@@ -90044,7 +90117,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 28 Aug 2026 10:31:03 +0000"
+        "modified": "Tue, 17 Nov 2026 21:06:57 +0000"
     },
     {
         "id": "ssl",
@@ -90072,8 +90145,8 @@
             },
             {
                 "@type": "CreativeWork",
-                "name": "Mastering HTTPS and SSL/TLS in PHP: Secure Your Web Applications",
-                "url": "https://softwarepatternslexicon.com/php/patterns-for-security-in-php/using-https-and-ssl-tls/"
+                "name": "PHP HTTPS and SSL: Securing Data Transmission",
+                "url": "https://codelucky.com/php-https-ssl/"
             }
         ],
         "tags": [
@@ -90095,7 +90168,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:46:31 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "sso",
@@ -90791,7 +90864,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "static-call",
@@ -91615,7 +91688,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "str_starts_with",
@@ -91788,7 +91861,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "stream-filter",
@@ -91851,7 +91924,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "stream_context_create",
@@ -91896,7 +91969,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "stream_select",
@@ -91942,7 +92015,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "streamable",
@@ -92429,7 +92502,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "string-interpolation",
@@ -92581,7 +92654,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "strpos",
@@ -93645,7 +93718,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "supply-chain-attack",
@@ -93712,7 +93785,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "surrogate-key",
@@ -94137,7 +94210,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "switch-case",
@@ -94734,7 +94807,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "taint",
@@ -95346,7 +95419,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "template-metaprogramming",
@@ -95701,7 +95774,7 @@
             "simpletest": "https://github.com/simpletest/simpletest"
         },
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "test-data-provider",
@@ -95806,7 +95879,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "test-driven-development",
@@ -95923,7 +95996,7 @@
     },
     {
         "id": "test-impact-analysis",
-        "name": "Test Impact Analysis",
+        "name": "Test Impact Analysis (TIA)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html",
         "aliases": [
             "TIA"
@@ -95972,7 +96045,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 09:03:21 +0000"
+        "modified": "Tue, 17 Nov 2026 21:07:08 +0000"
     },
     {
         "id": "test-pyramid",
@@ -96332,7 +96405,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "thread",
@@ -96351,10 +96424,11 @@
             "concurrency",
             "green-thread",
             "mutex",
-            "abi",
             "ipc",
+            "nts",
             "sem",
-            "worker"
+            "worker",
+            "zts"
         ],
         "citations": [
             {
@@ -96398,7 +96472,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
     },
     {
         "id": "three-dots",
@@ -96516,8 +96590,8 @@
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/throw.html",
         "aliases": [],
         "description": "Throw is the keyword which raises an exception.\n\nWhen an exception is thrown, the normal flow of the program is interrupted, and PHP starts looking for an exception handler to catch and handle the exception.",
-        "code": "<?php\n\n    try{\n        throw new Exception('Error');\n    } catch (\\Exception $e) {\n        print 'Warning : error was identified!';\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/class.exception.php",
+        "code": "<?php\ntry{\n    throw new Exception('Error');\n} catch (\\Exception $e) {\n    print 'Warning : error was identified!';\n}\n\n?>",
+        "documentation": "https://www.php.net/manual/en/language.exception.php",
         "related": [
             "try-catch",
             "exception",
@@ -96535,7 +96609,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             },
             {
                 "@type": "CreativeWork",
@@ -96565,7 +96639,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:46:57 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "throwable",
@@ -96573,7 +96647,7 @@
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/throwable.html",
         "aliases": [],
         "description": "``Throwable`` is a PHP native interface, which is required for any object to be used with thrown, such as ``Exception`` and ``Error``.\n\nThis interface may be used with catch clauses, to catch everything that is thrown. Yet, this interface cannot be implemented directly. It should be acquired by extending ``Exception``: extending ``Error`` should be avoided.",
-        "code": "<?php\n\n    class elephpant extends \\Exception implements \\Throwable {}\n\n    throw new Elephpant();\n\n?>",
+        "code": "<?php\n\nclass elephpant extends \\Exception implements \\Throwable {}\n\nthrow new Elephpant();\n\n?>",
         "documentation": "https://www.php.net/manual/en/class.throwable.php",
         "related": [
             "catch",
@@ -96590,7 +96664,7 @@
             },
             {
                 "@type": "CreativeWork",
-                "name": "Exceptions",
+                "name": "PHP: Exception",
                 "url": "https://www.php.net/manual/en/class.exception.php"
             },
             {
@@ -96616,7 +96690,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:06:40 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "tick",
@@ -96842,7 +96916,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "timing-attack",
@@ -97160,7 +97234,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "toml",
@@ -97365,7 +97439,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
     },
     {
         "id": "trailing-comma",
@@ -97503,7 +97577,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "transaction",
@@ -98106,8 +98180,8 @@
             "try"
         ],
         "description": "Try-catch is a PHP command, which runs a block of code, and catches some configured exceptions that the block may throw. It may be completed with a finally block.\n\nThe catch clause may be anonymous, when it only specifies the type of caught exception, without providing a variable name.\n",
-        "code": "<?php\n\n    try {\n        callSomeMethod();\n    } catch (\\Exception $e) {\n        // process the error here\n    }\n\n?>",
-        "documentation": "https://www.php.net/manual/en/class.exception.php",
+        "code": "<?php\n\ntry {\n    callSomeMethod();\n} catch (\\Exception $e) {\n    // process the error here\n}\n\n?>",
+        "documentation": "https://www.php.net/manual/en/language.exception.php",
         "related": [
             "finally",
             "anonymous-catch",
@@ -98133,7 +98207,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Documentation",
-                "url": "https://www.php.net/manual/en/class.exception.php"
+                "url": "https://www.php.net/manual/en/language.exception.php"
             },
             {
                 "@type": "CreativeWork",
@@ -98170,7 +98244,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 09 Nov 2026 10:47:13 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "ttl",
@@ -98981,7 +99055,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
     },
     {
         "id": "type-inference",
@@ -99125,7 +99199,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "type-narrowing",
@@ -99247,7 +99321,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
     },
     {
         "id": "type-system",
@@ -99662,7 +99736,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "udp",
@@ -100062,7 +100136,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "unexpectedvalueexception",
@@ -100202,7 +100276,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "uninitialized",
@@ -100716,7 +100790,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "unspecified-behavior",
@@ -101034,7 +101108,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "uri",
@@ -101314,7 +101388,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "use-alias",
@@ -101697,7 +101771,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
     },
     {
         "id": "uuid",
@@ -102160,7 +102234,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "var_dump",
@@ -102969,7 +103043,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "vertical-scaling",
@@ -103611,7 +103685,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 10:05:28 +0000"
+        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
     },
     {
         "id": "w3c",
@@ -103864,7 +103938,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "weak-reference",
@@ -104027,7 +104101,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "web",
@@ -104705,7 +104779,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "whitebox",
@@ -105328,7 +105402,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "wrapper-file",
@@ -105371,7 +105445,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
     },
     {
         "id": "wrapper-ftp",
@@ -106479,7 +106553,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "yield-from",
@@ -106533,7 +106607,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 06 Nov 2026 21:02:41 +0000"
+        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
     },
     {
         "id": "yield-generator",
@@ -107116,6 +107190,51 @@
         "brand": "",
         "popularity": "",
         "modified": "Sat, 29 Aug 2026 07:37:37 +0000"
+    },
+    {
+        "id": "zts",
+        "name": "ZTS (Zend Thread Safety)",
+        "url": "https://php-dictionary.readthedocs.io/en/latest/index/zts.html",
+        "aliases": [
+            "thread-safe",
+            "zend-thread-safety"
+        ],
+        "description": "ZTS, for Zend Thread Safety, is a build of PHP compiled with the thread-safety layer (TSRM, Thread Safe Resource Manager). Each thread gets its own copy of the global interpreter state, so several threads can run PHP code inside one process. The ZTS build is needed by threaded servers and runtimes such as Apache worker and event MPMs, or FrankenPHP.\n\nKey points:\n\n+ Built with --enable-zts; the build is reported by PHP_ZTS in phpinfo() and by the constant PHP_ZTS.\n+ Extensions must be built for ZTS to load into a ZTS PHP, and their global state has to be handled per thread.\n+ A ZTS build is slightly slower and uses more memory than an NTS build, because of the thread-safety layer.\n+ An extension compiled for ZTS cannot be loaded into an NTS build, and the reverse also applies.\n\nThe opposite build is NTS (non-thread-safe), used by the CLI, PHP-FPM and prefork Apache.",
+        "code": "<?php\n\n    // Check at runtime which build is running.\n    var_dump(PHP_ZTS);  // int(1) on a ZTS build, int(0) on an NTS build\n",
+        "documentation": "",
+        "related": [
+            "nts",
+            "thread",
+            "multithreading",
+            "abi"
+        ],
+        "citations": [
+            {
+                "@type": "CreativeWork",
+                "name": "What is thread safe or non-thread safe in PHP ?",
+                "url": "https://www.geeksforgeeks.org/php/what-is-thread-safe-or-non-thread-safe-in-php/"
+            }
+        ],
+        "tags": [
+            "architecture",
+            "build"
+        ],
+        "packagist": [],
+        "extensions": [],
+        "analyzers": [],
+        "cobblers": [],
+        "rule": "",
+        "phpVersionSince": "",
+        "phpVersionUntil": "",
+        "phpVersionDeprecated": "",
+        "phpErrors": [
+            ""
+        ],
+        "changedBehavior": "",
+        "author": "",
+        "brand": "",
+        "popularity": "",
+        "modified": "Sat, 21 Nov 2026 15:05:52 +0000"
     },
     {
         "id": "zval",

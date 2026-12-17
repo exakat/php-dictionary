@@ -4,355 +4,357 @@
 <link>https://php-dictionary.readthedocs.io/en/latest/index.html</link>
 <description>Recently added or updated entries in the PHP Dictionary.</description>
 <language>en</language>
-<lastBuildDate>Tue, 10 Nov 2026 10:19:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 21 Nov 2026 15:07:38 +0000</lastBuildDate>
 <item>
-<title>Folklore</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/folklore.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/folklore.html</guid>
-<description>The PHP community's folklore is all the non-language related creations, that serves as a link in the community.</description>
-<pubDate>Tue, 10 Nov 2026 10:17:41 +0000</pubDate>
+<title>Soft Link</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html</guid>
+<description>A soft link, also called a symbolic link or symlink, is a filesystem entry that holds a path to another file or directory rather than the data itself.</description>
+<pubDate>Sat, 21 Nov 2026 15:06:48 +0000</pubDate>
 </item>
 <item>
-<title>Cybersecurity and Infrastructure Security Agency (CISA)</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/cisa.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/cisa.html</guid>
-<description>CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency that works on the security and resilience of critical infrastructure.</description>
-<pubDate>Tue, 10 Nov 2026 10:15:39 +0000</pubDate>
+<title>Soft Dependency</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html</guid>
+<description>A soft dependency is a package that a project can use but does not need to run.</description>
+<pubDate>Sat, 21 Nov 2026 15:06:19 +0000</pubDate>
 </item>
 <item>
-<title>ABI</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/abi.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/abi.html</guid>
-<description>An ABI, or Application Binary Interface, is the contract at the compiled level:</description>
-<pubDate>Tue, 10 Nov 2026 10:07:23 +0000</pubDate>
+<title>ZTS (Zend Thread Safety)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/zts.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/zts.html</guid>
+<description>ZTS, for Zend Thread Safety, is a build of PHP compiled with the thread-safety layer (TSRM, Thread Safe Resource Manager).</description>
+<pubDate>Sat, 21 Nov 2026 15:05:52 +0000</pubDate>
 </item>
 <item>
-<title>Throwable</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/throwable.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/throwable.html</guid>
-<description>``Throwable`` is a PHP native interface, which is required for any object to be used with thrown, such as ``Exception`` and ``Error``.</description>
-<pubDate>Tue, 10 Nov 2026 10:06:40 +0000</pubDate>
-</item>
-<item>
-<title>array_filter()</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/array_filter.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/array_filter.html</guid>
-<description>``array_filter()`` is a native PHP function that filters elements of an array using a callback.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
-</item>
-<item>
-<title>Database</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/database.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/database.html</guid>
-<description>A database is an organized set of data, which may be queried.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
-</item>
-<item>
-<title>Extract, Transform, Load (ETL)</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/etl.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/etl.html</guid>
-<description>ETL, for Extract, Transform, Load, is a three-stage process used to move data from one or more source systems into a target system.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
+<title>NTS (Non-Thread-Safe)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/nts.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/nts.html</guid>
+<description>NTS, for Non-Thread-Safe, is a build of PHP compiled without the thread-safety layer.</description>
+<pubDate>Sat, 21 Nov 2026 15:05:42 +0000</pubDate>
 </item>
 <item>
 <title>Extensions</title>
 <link>https://php-dictionary.readthedocs.io/en/latest/index/extension.html</link>
 <guid>https://php-dictionary.readthedocs.io/en/latest/index/extension.html</guid>
 <description>Extensions are a custom way to add features to software.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
-</item>
-<item>
-<title>Monitoring</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/monitoring.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/monitoring.html</guid>
-<description>Monitoring is the process of observing, tracking, and analyzing the performance, health, and behavior of applications or infrastructure over time.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
+<pubDate>Sat, 21 Nov 2026 15:04:39 +0000</pubDate>
 </item>
 <item>
 <title>Security</title>
 <link>https://php-dictionary.readthedocs.io/en/latest/index/security.html</link>
 <guid>https://php-dictionary.readthedocs.io/en/latest/index/security.html</guid>
 <description>Security involves implementing measures and best practices to protect the application and its data from malicious attacks and vulnerabilities.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
+<pubDate>Sat, 21 Nov 2026 15:04:39 +0000</pubDate>
 </item>
 <item>
 <title>Thread</title>
 <link>https://php-dictionary.readthedocs.io/en/latest/index/thread.html</link>
 <guid>https://php-dictionary.readthedocs.io/en/latest/index/thread.html</guid>
 <description>A thread is a set of instructions, designed to be executed independently from the parent process.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
-</item>
-<item>
-<title>Types Erasure</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/type-erasure.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/type-erasure.html</guid>
-<description>Type Erasure is the removal of type annotations from the source code when going to production.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
-</item>
-<item>
-<title>Type Parametricity</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/type-parametricity.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/type-parametricity.html</guid>
-<description>Type parametricity, or parametric polymorphism, is the ability to write a function, class, or interface once and have it work uniformly over any type, with that type supplied as a parameter rather than hard-coded.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
+<pubDate>Sat, 21 Nov 2026 15:04:39 +0000</pubDate>
 </item>
 <item>
 <title>Vulnerability</title>
 <link>https://php-dictionary.readthedocs.io/en/latest/index/vulnerability.html</link>
 <guid>https://php-dictionary.readthedocs.io/en/latest/index/vulnerability.html</guid>
 <description>A vulnerability is a weakness or flaw in a computer system, software, hardware, or even a process that can be exploited by an attacker to perform unauthorized actions.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:28 +0000</pubDate>
+<pubDate>Sat, 21 Nov 2026 15:04:39 +0000</pubDate>
+</item>
+<item>
+<title>Soft Error</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html</guid>
+<description>A soft error is a problem that PHP reports but does not stop on.</description>
+<pubDate>Sat, 21 Nov 2026 15:04:37 +0000</pubDate>
+</item>
+<item>
+<title>ABI (Application Binary Interface)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/abi.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/abi.html</guid>
+<description>An ABI, or application binary interface, is the low-level contract between compiled pieces of code.</description>
+<pubDate>Sat, 21 Nov 2026 15:03:11 +0000</pubDate>
+</item>
+<item>
+<title>CISA</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/cisa.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/cisa.html</guid>
+<description>CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency responsible for cybersecurity and critical infrastructure protection.</description>
+<pubDate>Sat, 21 Nov 2026 10:09:46 +0000</pubDate>
+</item>
+<item>
+<title>Local-First</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/local-first.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/local-first.html</guid>
+<description>Local-first is a software design where the user's device holds the primary copy of the data and the application works on it directly, with no server round-trip needed for reads and writes.</description>
+<pubDate>Sat, 21 Nov 2026 10:05:51 +0000</pubDate>
+</item>
+<item>
+<title>.env File</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/env-file.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/env-file.html</guid>
+<description>Environment files, also called dotenv files, are a way to store and access environment variables, and store them in a file, not in the OS environment.</description>
+<pubDate>Tue, 17 Nov 2026 21:12:34 +0000</pubDate>
+</item>
+<item>
+<title>End To End Test</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/end-to-end-test.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/end-to-end-test.html</guid>
+<description>End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective.</description>
+<pubDate>Tue, 17 Nov 2026 21:12:26 +0000</pubDate>
+</item>
+<item>
+<title>Encoding</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/encoding.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/encoding.html</guid>
+<description>Encoding is a generic term, and is used in different places:</description>
+<pubDate>Tue, 17 Nov 2026 21:11:58 +0000</pubDate>
+</item>
+<item>
+<title>Elephpant</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/elephpant.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/elephpant.html</guid>
+<description>The elephpant is the generic name for the unofficial logo of PHP.</description>
+<pubDate>Tue, 17 Nov 2026 21:11:38 +0000</pubDate>
+</item>
+<item>
+<title>Edge Triggered</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/edge-triggered.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/edge-triggered.html</guid>
+<description>Edge-triggered is an I/O notification mode where the system notifies a watcher only when the stream transitions from not-ready to ready, rather than continuously while the condition holds.</description>
+<pubDate>Tue, 17 Nov 2026 21:11:00 +0000</pubDate>
+</item>
+<item>
+<title>Edge Computing</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/edge-computing.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/edge-computing.html</guid>
+<description>Edge computing, also called compute at the edge, is a distributed computing paradigm that processes data at or near the source:</description>
+<pubDate>Tue, 17 Nov 2026 21:10:32 +0000</pubDate>
+</item>
+<item>
+<title>E</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/e.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/e.html</guid>
+<description>The letter ``e``, or ``E``, plays several distinct roles:</description>
+<pubDate>Tue, 17 Nov 2026 21:09:48 +0000</pubDate>
+</item>
+<item>
+<title>Data Source Name (DSN)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/dsn.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/dsn.html</guid>
+<description>A ``DSN`` is a string that describes a database location and access.</description>
+<pubDate>Tue, 17 Nov 2026 21:09:24 +0000</pubDate>
+</item>
+<item>
+<title>Data Structure</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/ds.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/ds.html</guid>
+<description>Data Structures, is a PHP extension which provides efficient data structures, provided as an alternative to the array.</description>
+<pubDate>Tue, 17 Nov 2026 21:08:31 +0000</pubDate>
+</item>
+<item>
+<title>Database</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/database.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/database.html</guid>
+<description>A database is an organized set of data, which may be queried.</description>
+<pubDate>Tue, 17 Nov 2026 21:07:10 +0000</pubDate>
+</item>
+<item>
+<title>Extract, Transform, Load (ETL)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/etl.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/etl.html</guid>
+<description>ETL, for Extract, Transform, Load, is a three-stage process used to move data from one or more source systems into a target system.</description>
+<pubDate>Tue, 17 Nov 2026 21:07:10 +0000</pubDate>
+</item>
+<item>
+<title>Monitoring</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/monitoring.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/monitoring.html</guid>
+<description>Monitoring is the process of observing, tracking, and analyzing the performance, health, and behavior of applications or infrastructure over time.</description>
+<pubDate>Tue, 17 Nov 2026 21:07:10 +0000</pubDate>
+</item>
+<item>
+<title>Types Erasure</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/type-erasure.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/type-erasure.html</guid>
+<description>Type Erasure is the removal of type annotations from the source code when going to production.</description>
+<pubDate>Tue, 17 Nov 2026 21:07:10 +0000</pubDate>
+</item>
+<item>
+<title>Type Parametricity</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/type-parametricity.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/type-parametricity.html</guid>
+<description>Type parametricity, or parametric polymorphism, is the ability to write a function, class, or interface once and have it work uniformly over any type, with that type supplied as a parameter rather than hard-coded.</description>
+<pubDate>Tue, 17 Nov 2026 21:07:10 +0000</pubDate>
+</item>
+<item>
+<title>Test Impact Analysis (TIA)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html</guid>
+<description>Test Impact Analysis, or ``TIA``, is a technique that selects and runs only the tests affected by a given code change, instead of running the whole test suite.</description>
+<pubDate>Tue, 17 Nov 2026 21:07:08 +0000</pubDate>
+</item>
+<item>
+<title>Secure Shell 2 (SSH2)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html</guid>
+<description>``ssh2`` is a PIE extension, built on ``libssh2``, that provides functions to open SSH connections from PHP and use them to execute remote commands, transfer files over ``SFTP`` or ``SCP``, forward ports, and manage host authentication.</description>
+<pubDate>Tue, 17 Nov 2026 21:06:57 +0000</pubDate>
+</item>
+<item>
+<title>RSA (RSA)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/rsa.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/rsa.html</guid>
+<description>RSA is the Rivest–Shamir–Adleman algorithm, a widely used method of encryption in the field of cryptography.</description>
+<pubDate>Tue, 17 Nov 2026 21:06:11 +0000</pubDate>
+</item>
+<item>
+<title>Red Green Blue (RGB)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/rgb.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/rgb.html</guid>
+<description>``RGB`` is an additive color model in which a color is produced by combining three channels of light:</description>
+<pubDate>Tue, 17 Nov 2026 21:05:58 +0000</pubDate>
+</item>
+<item>
+<title>Request For Comments (RFC)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/rfc.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/rfc.html</guid>
+<description>The RFC acronym has several usage:</description>
+<pubDate>Tue, 17 Nov 2026 21:05:40 +0000</pubDate>
+</item>
+<item>
+<title>RACI Model (RACI)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/raci.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/raci.html</guid>
+<description>RACI model is an accountability model, which lists
+
++ Responsible:</description>
+<pubDate>Tue, 17 Nov 2026 21:05:26 +0000</pubDate>
+</item>
+<item>
+<title>QUIC</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/quic.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/quic.html</guid>
+<description>``QUIC`` is a transport protocol that runs over UDP instead of TCP.</description>
+<pubDate>Tue, 17 Nov 2026 21:05:07 +0000</pubDate>
+</item>
+<item>
+<title>Progressive Web App (PWA)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/pwa.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/pwa.html</guid>
+<description>A Progressive Web App, or PWA, is a web application that uses modern browser APIs to deliver an app-like experience:</description>
+<pubDate>Tue, 17 Nov 2026 21:04:53 +0000</pubDate>
+</item>
+<item>
+<title>Protocol Buffers</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/protobuf.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/protobuf.html</guid>
+<description>``protobuf`` is a PIE extension implementing Protocol Buffers, Google's language-neutral, binary serialization format.</description>
+<pubDate>Tue, 17 Nov 2026 21:04:36 +0000</pubDate>
+</item>
+<item>
+<title>Primary Key (PK)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html</guid>
+<description>A primary key is a column, or set of columns, in a relational database table whose values uniquely identify each row.</description>
+<pubDate>Tue, 17 Nov 2026 21:04:22 +0000</pubDate>
 </item>
 <item>
 <title>Erased Types</title>
 <link>https://php-dictionary.readthedocs.io/en/latest/index/erased-types.html</link>
 <guid>https://php-dictionary.readthedocs.io/en/latest/index/erased-types.html</guid>
 <description>Erased types are type parameters or annotations that exist while the code is analysed or compiled, and are gone when the program runs.</description>
-<pubDate>Tue, 10 Nov 2026 10:05:26 +0000</pubDate>
+<pubDate>Tue, 17 Nov 2026 21:04:06 +0000</pubDate>
 </item>
 <item>
-<title>Indexed Array</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/indexed-array.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/indexed-array.html</guid>
-<description>An indexed array is an array whose keys are only integers.</description>
-<pubDate>Tue, 10 Nov 2026 10:04:37 +0000</pubDate>
+<title>Joint Photographic Experts Group (JPEG)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/jpg.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/jpg.html</guid>
+<description>JPEG, the Joint Photographic Experts Group, is a lossy image compression format widely used for photographs and complex images.</description>
+<pubDate>Tue, 17 Nov 2026 21:03:46 +0000</pubDate>
 </item>
 <item>
-<title>Index</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/index.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/index.html</guid>
-<description>An index, plural indices, may be several things:</description>
-<pubDate>Tue, 10 Nov 2026 10:04:05 +0000</pubDate>
+<title>Portable Document Format (PDF)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/pdf.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/pdf.html</guid>
+<description>PDF, ``Portable Document Format``, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system.</description>
+<pubDate>Tue, 17 Nov 2026 21:03:42 +0000</pubDate>
 </item>
 <item>
-<title>Array Compaction</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/array-compaction.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/array-compaction.html</guid>
-<description>Array compaction is removing the gaps from an array's keys, so that the remaining elements are numbered again from 0 without holes.</description>
-<pubDate>Tue, 10 Nov 2026 10:02:05 +0000</pubDate>
+<title>PHP Request for comments (PHP RFC)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html</guid>
+<description>PHP evolution is organized by RFC, a Request for comments.</description>
+<pubDate>Tue, 17 Nov 2026 21:03:35 +0000</pubDate>
 </item>
 <item>
-<title>Checked by Existence</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/checked-by-existence.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/checked-by-existence.html</guid>
-<description>Checked by existence describes a test that only asks whether something is present, without looking at its value.</description>
-<pubDate>Tue, 10 Nov 2026 10:01:47 +0000</pubDate>
+<title>PHP Extension and Application Repository (PEAR)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/pear.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/pear.html</guid>
+<description>PEAR stands for ``PHP Extension and Application Repository``.</description>
+<pubDate>Tue, 17 Nov 2026 21:03:02 +0000</pubDate>
 </item>
 <item>
-<title>Try-catch</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/try-catch.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/try-catch.html</guid>
-<description>Try-catch is a PHP command, which runs a block of code, and catches some configured exceptions that the block may throw.</description>
-<pubDate>Mon, 09 Nov 2026 10:47:13 +0000</pubDate>
+<title>PCOV</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/pcov.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/pcov.html</guid>
+<description>``PCOV`` is a PIE extension dedicated to code coverage collection.</description>
+<pubDate>Tue, 17 Nov 2026 21:02:22 +0000</pubDate>
 </item>
 <item>
-<title>throw</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/throw.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/throw.html</guid>
-<description>Throw is the keyword which raises an exception.</description>
-<pubDate>Mon, 09 Nov 2026 10:46:57 +0000</pubDate>
+<title>Open Web Application Security Project (OWASP)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/owasp.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/owasp.html</guid>
+<description>OWASP stands for ``Open Web Application Security Project``.</description>
+<pubDate>Tue, 17 Nov 2026 21:02:08 +0000</pubDate>
 </item>
 <item>
-<title>Secure Sockets Layer (SSL)</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/ssl.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/ssl.html</guid>
-<description>SSL, the Secure Sockets Layer, is a cryptographic protocol designed to provide communications security over a computer network and on the Web.</description>
-<pubDate>Mon, 09 Nov 2026 10:46:31 +0000</pubDate>
+<title>OpenTelemetry</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/opentelemetry.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/opentelemetry.html</guid>
+<description>``OpenTelemetry`` is a PIE extension that provides the low-level instrumentation hooks needed to generate distributed traces, metrics, and logs from PHP applications, following the vendor-neutral OpenTelemetry standard.</description>
+<pubDate>Tue, 17 Nov 2026 21:01:48 +0000</pubDate>
 </item>
 <item>
-<title>Asymmetric Cryptography</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/asymmetric-cryptography.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/asymmetric-cryptography.html</guid>
-<description>Asymmetric cryptography, also called public-key cryptography, is a method of encrypting and authenticating data using two mathematically linked keys, a public key and a private key.</description>
-<pubDate>Mon, 09 Nov 2026 10:45:54 +0000</pubDate>
+<title>Keep It Simple, Stupid (KISS)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/kiss.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/kiss.html</guid>
+<description>KISS stands for ``Keep It Simple, Stupid``.</description>
+<pubDate>Tue, 17 Nov 2026 21:01:37 +0000</pubDate>
 </item>
 <item>
-<title>Resource Leak</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/resource-leak.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/resource-leak.html</guid>
-<description>A resource leak occurs when a resource, such as a file handle, database connection, network socket, or stream, is opened but never properly closed.</description>
-<pubDate>Mon, 09 Nov 2026 10:43:56 +0000</pubDate>
+<title>JSON for Linking Data (JSON-LD)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html</guid>
+<description>JSON-LD, short for JSON for Linking Data, is a W3C standard serialization format for RDF:</description>
+<pubDate>Tue, 17 Nov 2026 21:01:22 +0000</pubDate>
 </item>
 <item>
-<title>Math</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/math.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/math.html</guid>
-<description>PHP offers many math features.</description>
-<pubDate>Mon, 09 Nov 2026 10:43:37 +0000</pubDate>
+<title>Internet Message Access Protocol (IMAP)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/imap.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/imap.html</guid>
+<description>``IMAP``, for Internet Message Access Protocol, is a PHP extension that provides functions to connect to mail servers over IMAP, POP3, and NNTP, list and search mailboxes, fetch message headers and bodies, and manage flags such as read, deleted, or flagged.</description>
+<pubDate>Tue, 17 Nov 2026 21:00:48 +0000</pubDate>
 </item>
 <item>
-<title>Ignored Catch</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/ignored-catch.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/ignored-catch.html</guid>
-<description>``catch`` does not check that the caught exception exists.</description>
-<pubDate>Mon, 09 Nov 2026 10:42:12 +0000</pubDate>
+<title>Hash-based Message Autentication Code (HMAC)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/hmac.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/hmac.html</guid>
+<description>HMAC, short for Hash-based Message Authentication Code, is a mechanism for message authentication using cryptographic hash functions.</description>
+<pubDate>Tue, 17 Nov 2026 21:00:33 +0000</pubDate>
 </item>
 <item>
-<title>Finally</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/finally.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/finally.html</guid>
-<description>Finally is the default clause of a try-catch expression.</description>
-<pubDate>Mon, 09 Nov 2026 10:41:51 +0000</pubDate>
-</item>
-<item>
-<title>Exception</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/exception.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/exception.html</guid>
-<description>Exceptions are a mechanism for handling errors and exceptional situations in a more structured and controlled way compared to traditional error handling methods like using error codes or ``die()`` statements.</description>
-<pubDate>Mon, 09 Nov 2026 10:39:54 +0000</pubDate>
-</item>
-<item>
-<title>Exception Handler</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/exception-handler.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/exception-handler.html</guid>
-<description>The exception handler is a default or custom function, which is called once an exception has exhausted all available ``try-catch`` blocks.</description>
-<pubDate>Mon, 09 Nov 2026 10:39:38 +0000</pubDate>
-</item>
-<item>
-<title>Catch</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/catch.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/catch.html</guid>
-<description>``catch`` is the complement clause of try.</description>
-<pubDate>Mon, 09 Nov 2026 10:39:09 +0000</pubDate>
-</item>
-<item>
-<title>Canary Test</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/canary-test.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/canary-test.html</guid>
-<description>A canary test is a deliberately trivial test that is expected to pass.</description>
-<pubDate>Mon, 09 Nov 2026 10:38:48 +0000</pubDate>
-</item>
-<item>
-<title>Bloom Filter</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/bloom-filter.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/bloom-filter.html</guid>
-<description>A Bloom filter is a space-efficient probabilistic data structure used to test whether an element is a member of a set.</description>
-<pubDate>Mon, 09 Nov 2026 10:38:02 +0000</pubDate>
-</item>
-<item>
-<title>Anonymous Catch</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/anonymous-catch.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/anonymous-catch.html</guid>
-<description>Traditionally, the catch statement requires specifying both an Exception class and an identifier variable to hold the caught exception.</description>
-<pubDate>Mon, 09 Nov 2026 10:36:50 +0000</pubDate>
+<title>Change Data Capture (CDC)</title>
+<link>https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html</link>
+<guid>https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html</guid>
+<description>Change Data Capture, or CDC, is a pattern that tracks and records row-level changes in a database, such as inserts, updates, and deletes, and makes them available to other systems in near real-time.</description>
+<pubDate>Tue, 17 Nov 2026 20:57:51 +0000</pubDate>
 </item>
 <item>
 <title>__halt_compiler()</title>
 <link>https://php-dictionary.readthedocs.io/en/latest/index/__halt_compiler.html</link>
 <guid>https://php-dictionary.readthedocs.io/en/latest/index/__halt_compiler.html</guid>
 <description>``__halt_compiler()`` halts the execution of the compiler.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Abstract Keyword</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/abstract.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/abstract.html</guid>
-<description>PHP has ``abstract`` classes, properties and methods.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>And Operator</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/and.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/and.html</guid>
-<description>``and`` is the logical operator of the same name.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Ahead Of Time</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/aot.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/aot.html</guid>
-<description>Ahead-of-time compilation, ``AOT``, is the process of compiling source code to machine code before execution, as opposed to at runtime.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Application Programming Interface (API)</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/api.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/api.html</guid>
-<description>An API is a set of functions and procedures allowing the creation of applications that access the features or data of another service.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Argon2</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/argon2.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/argon2.html</guid>
-<description>Argon2 is a modern, secure, and highly efficient password hashing algorithm.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Array, []</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/array.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/array.html</guid>
-<description>``array`` is the array structure.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>array_change_key_case()</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/array_change_key_case.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/array_change_key_case.html</guid>
-<description>``array_change_key_case()`` is a native PHP function that returns a copy of an array where all the string keys are converted to lowercase or uppercase.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Arrow Functions</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/arrow-function.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/arrow-function.html</guid>
-<description>Arrow functions, introduced with the ``fn`` keyword, are a type of closure with a specific syntax.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Artifact</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/artifact.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/artifact.html</guid>
-<description>An artifact refers to any intermediate or final output that is produced during the development process.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>As</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/as.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/as.html</guid>
-<description>The as operator has several usages:</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Authorization Header</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/authorization-header.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/authorization-header.html</guid>
-<description>The Authorization header carries the credentials that a client sends to a server to authenticate a request.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Base Conversion</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/base-conversion.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/base-conversion.html</guid>
-<description>Base conversion turns an integer written in one numeric base into the same value written in another base.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Bearer Token</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/bearer-token.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/bearer-token.html</guid>
-<description>A bearer token is an access credential sent with an HTTP request to prove the caller's identity.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Broken Object Level Authorization (BOLA)</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/bola.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/bola.html</guid>
-<description>Object Level Authorization is a mechanism that checks if a user has the right to access or execute an action on a specific object.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Break</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/break.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/break.html</guid>
-<description>``break`` is a control structure, which ends execution of the current ``for``, ``foreach``, ``while``, ``do-while`` or ``switch`` structure.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
-</item>
-<item>
-<title>Callables</title>
-<link>https://php-dictionary.readthedocs.io/en/latest/index/callable.html</link>
-<guid>https://php-dictionary.readthedocs.io/en/latest/index/callable.html</guid>
-<description>A callable is an object that can pass the ``callable`` type.</description>
-<pubDate>Fri, 06 Nov 2026 21:02:41 +0000</pubDate>
+<pubDate>Tue, 10 Nov 2026 15:14:48 +0000</pubDate>
 </item>
 </channel></rss>

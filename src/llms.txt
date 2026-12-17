@@ -17,6 +17,7 @@
 [__callStatic() Method](https://php-dictionary.readthedocs.io/en/latest/index/__callstatic.html): ``__callStatic()`` is a magic method:
 [__CLASS__](https://php-dictionary.readthedocs.io/en/latest/index/__class__.html): ``__CLASS__`` holds the current class name:
 [__clone() Method](https://php-dictionary.readthedocs.io/en/latest/index/__clone.html): To clone an object is to create a new distinct object, from an existing one.
+[__COMPILER_HALT_OFFSET__](https://php-dictionary.readthedocs.io/en/latest/index/__compiler_halt_offset__.html): ``__COMPILER_HALT_OFFSET__`` holds the byte offset, in the source file, of the position immediately following the ``__halt_compiler();`` token.
 [__debugInfo() Method](https://php-dictionary.readthedocs.io/en/latest/index/__debuginfo.html): ``__debugInfo()`` is called by ``var_dump()`` to customize the information displayed for an object.
 [__DIR__](https://php-dictionary.readthedocs.io/en/latest/index/__dir__.html): ``__DIR__`` holds the directory of the current file.
 [__FILE__](https://php-dictionary.readthedocs.io/en/latest/index/__file__.html): ``__FILE__`` holds the current file name.
@@ -27,6 +28,7 @@
 [__isset() Method](https://php-dictionary.readthedocs.io/en/latest/index/__isset.html): ``__isset()`` is a magic method:
 [__LINE__](https://php-dictionary.readthedocs.io/en/latest/index/__line__.html): ``__LINE__`` holds the current line number in the current file.
 [__METHOD__](https://php-dictionary.readthedocs.io/en/latest/index/__method__.html): ``__METHOD__`` holds the current method or function name.
+[__NAMESPACE__](https://php-dictionary.readthedocs.io/en/latest/index/__namespace__.html): ``__NAMESPACE__`` holds the name of the current namespace, exactly as it was declared.
 [__serialize() Method](https://php-dictionary.readthedocs.io/en/latest/index/__serialize.html): The ``__serialize()`` method is called when a script tries to construct an associative array of key/value pairs that represent the serialized form of the object.
 [__set() Method](https://php-dictionary.readthedocs.io/en/latest/index/__set.html): ``__set()`` is called when writing data to inaccessible, either protected or private, or non-existing properties.
 [__set_state() Method](https://php-dictionary.readthedocs.io/en/latest/index/__set_state.html): ``__set_state()`` is called when an object has been exported with ``var_export()``, and has to be instantiated again.
@@ -36,7 +38,7 @@
 [__unserialize() Method](https://php-dictionary.readthedocs.io/en/latest/index/__unserialize.html): The ``__unserialize()`` magic method is called when a script tries to construct an object from an associative array of key/value pairs.
 [__unset() Method](https://php-dictionary.readthedocs.io/en/latest/index/__unset.html): ``__unset()`` is called when the code unsets, or removes a magic property.
 [__wakeup() Method](https://php-dictionary.readthedocs.io/en/latest/index/__wakeup.html): ``__wakeup()`` is a magic method:
-[ABI](https://php-dictionary.readthedocs.io/en/latest/index/abi.html): An ABI, or Application Binary Interface, is the contract at the compiled level:
+[ABI (Application Binary Interface)](https://php-dictionary.readthedocs.io/en/latest/index/abi.html): An ABI, or application binary interface, is the low-level contract between compiled pieces of code.
 [abs()](https://php-dictionary.readthedocs.io/en/latest/index/abs.html): ``abs()`` calculates the absolute value of a number.
 [Absolute Name](https://php-dictionary.readthedocs.io/en/latest/index/absolute-name.html): An absolute name is a name that is independent from the current namespace.
 [Absolute Value](https://php-dictionary.readthedocs.io/en/latest/index/absolute-value.html): An ``absolute`` value is the positive value of a real number.
@@ -81,7 +83,7 @@
 [Anonymous Function](https://php-dictionary.readthedocs.io/en/latest/index/anonymous-function.html): A function may be instantiated, without defining a function name.
 [Anonymous](https://php-dictionary.readthedocs.io/en/latest/index/anonymous.html): An anonymous structure is a structure that usually has a name, but may also go without it.
 [Anti-Pattern](https://php-dictionary.readthedocs.io/en/latest/index/anti-pattern.html): An anti-pattern, sometimes spelled ``antipattern``, is a common but counterproductive solution to a recurring problem.
-[ANTLR4](https://php-dictionary.readthedocs.io/en/latest/index/antlr4.html): ``ANTLR``, ANother Tool for Language Recognition, currently at its 4th major version, is a parser generator:
+[ANTLR4](https://php-dictionary.readthedocs.io/en/latest/index/antlr4.html): ``ANTLR``, ``ANother Tool for Language Recognition``, currently at its fourth major version, is a parser generator:
 [Ahead Of Time](https://php-dictionary.readthedocs.io/en/latest/index/aot.html): Ahead-of-time compilation, ``AOT``, is the process of compiling source code to machine code before execution, as opposed to at runtime.
 [APCu](https://php-dictionary.readthedocs.io/en/latest/index/apcu.html): ``APCu``, ``APC`` User Cache, is a PHP extension that provides a shared-memory, in-process key-value store for caching arbitrary data between requests, without needing an external service like Memcached or Redis.
 [API Gateway](https://php-dictionary.readthedocs.io/en/latest/index/api-gateway.html): An API gateway is a server that acts as the single entry point for all client requests to a backend system.
@@ -95,7 +97,7 @@
 [Arcane](https://php-dictionary.readthedocs.io/en/latest/index/arcane.html): Arcane refers to weird and obscure features, that are unknown, unused or forgotten.
 [Architecture](https://php-dictionary.readthedocs.io/en/latest/index/architecture.html): Architecture refers to the global design of code, or its servers.
 [Archive](https://php-dictionary.readthedocs.io/en/latest/index/archive.html): An archive is a single document that stores a collection of files and directories.
-[Argon2](https://php-dictionary.readthedocs.io/en/latest/index/argon2.html): Argon2 is a modern, secure, and highly efficient password hashing algorithm.
+[Argon2](https://php-dictionary.readthedocs.io/en/latest/index/argon2.html): ``Argon2`` is a modern, secure, and highly efficient password hashing algorithm.
 [Argument](https://php-dictionary.readthedocs.io/en/latest/index/argument.html): Arguments are values passed to a function or method, at execution time.
 [ArgumentCountError](https://php-dictionary.readthedocs.io/en/latest/index/argumentcounterror.html): ``ArgumentCountError`` is thrown when too few arguments are passed to a user-defined or PHP native function or method.
 [ArithmeticError Error](https://php-dictionary.readthedocs.io/en/latest/index/arithmeticerror.html): ``ArithmeticError`` is thrown when an error occurs while performing mathematical operations.
@@ -268,7 +270,7 @@
 [Cancellation](https://php-dictionary.readthedocs.io/en/latest/index/cancellation.html): Cancellation is the ability to abort an ongoing asynchronous operation before it completes.
 [Canned Response](https://php-dictionary.readthedocs.io/en/latest/index/canned-response.html): A canned response is a fixed, pre-recorded answer that a test returns instead of calling the real service.
 [Canonical](https://php-dictionary.readthedocs.io/en/latest/index/canonical.html): Canonical PHP are the PHP recommended operators and functions.
-[CAP Theorem](https://php-dictionary.readthedocs.io/en/latest/index/cap-theorem.html): The CAP theorem, also known as Brewer's theorem, states that a distributed data store can provide at most two of the following three guarantees simultaneously:
+[CAP Theorem (CAP)](https://php-dictionary.readthedocs.io/en/latest/index/cap-theorem.html): The ``CAP`` theorem, also known as Brewer's theorem, states that a distributed data store can provide at most two of the following three guarantees simultaneously:
 [CAPTCHA](https://php-dictionary.readthedocs.io/en/latest/index/captcha.html): A ``CAPTCHA`` is a security test used on websites to tell whether the user is a human or a computer program, aka bot.
 [Carriage Return](https://php-dictionary.readthedocs.io/en/latest/index/carriage-return.html): A carriage return is a whitespace character, that historically represents moving the cursor to the beginning of the line, without changing line.
 [Cascading Failure](https://php-dictionary.readthedocs.io/en/latest/index/cascading-failure.html): A cascading failure is a failure that starts in one component and propagates to dependent components, each overload or error triggering the next, until a localized problem becomes a system-wide outage.
@@ -279,13 +281,13 @@
 [Catch](https://php-dictionary.readthedocs.io/en/latest/index/catch.html): ``catch`` is the complement clause of try.
 [Catchable Fatal Error](https://php-dictionary.readthedocs.io/en/latest/index/catchable-fatal-error.html): A catchable fatal error is a fatal error that PHP allows user code to intercept before the script terminates, instead of stopping execution unconditionally.
 [Continuous Delivery (CD)](https://php-dictionary.readthedocs.io/en/latest/index/cd.html): Continuous delivery refers to the software development practice where the code changes are automatically built, tested, and prepared for release, so that the software can be deployed to production at any time with minimal manual effort.
-[Content Delivery Network (CDN)](https://php-dictionary.readthedocs.io/en/latest/index/cdn.html): A Content Delivery Network, or CDN, is a geographically distributed network of proxy servers that delivers content to end-users from the node closest to them, reducing latency and offloading traffic from the origin server.
+[Content Delivery Network (CDN)](https://php-dictionary.readthedocs.io/en/latest/index/cdn.html): A Content Delivery Network, or ``CDN``, is a geographically distributed network of proxy servers that delivers content to end-users from the node closest to them, reducing latency and offloading traffic from the origin server.
 [Centralization](https://php-dictionary.readthedocs.io/en/latest/index/centralization.html): Centralization is the concept to bring all identical elements at the same place.
 [Common Gateway Interface (CGI)](https://php-dictionary.readthedocs.io/en/latest/index/cgi.html): CGI stands for Common Gateway Interface.
 [Chaining Assignation](https://php-dictionary.readthedocs.io/en/latest/index/chaining-assignation.html): Chaining assignation, also called chained assignment or assignment chaining, is the ability to assign the same value to several variables in a single expression, using successive ``=`` operators.
 [Chaining New Without Parenthesis](https://php-dictionary.readthedocs.io/en/latest/index/chaining-new-without-parenthesis.html): Since PHP 8.
 [Chaining](https://php-dictionary.readthedocs.io/en/latest/index/chaining.html): The word ``chaining`` appears in several distinct PHP concepts:
-[Change Data Capture](https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html): Change Data Capture, or CDC, is a pattern that tracks and records row-level changes in a database, such as inserts, updates, and deletes, and makes them available to other systems in near real-time.
+[Change Data Capture (CDC)](https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html): Change Data Capture, or CDC, is a pattern that tracks and records row-level changes in a database, such as inserts, updates, and deletes, and makes them available to other systems in near real-time.
 [Channel](https://php-dictionary.readthedocs.io/en/latest/index/channel.html): A channel is a typed, synchronized queue used to pass values between concurrent tasks, popularized by Go's ``chan`` and modeled on Communicating Sequential Processes, CSP.
 [Chaos Engineering](https://php-dictionary.readthedocs.io/en/latest/index/chaos-engineering.html): Chaos engineering, or chaos testing, is the practice of deliberately injecting failures, such as added latency, dropped packets, error responses, or killed processes, into a system in a controlled setting, in order to verify that it degrades the way its design intends rather than the way its authors merely hoped.
 [Character](https://php-dictionary.readthedocs.io/en/latest/index/character.html): A character is a unit of information, that represents represents letters, punctuation signs, ideogram, etc.
@@ -296,7 +298,7 @@
 [Continuous Integration (CI)](https://php-dictionary.readthedocs.io/en/latest/index/ci.html): Continuous integration refers to the automation of the build and test phase of development.
 [Circuit Breaker](https://php-dictionary.readthedocs.io/en/latest/index/circuit-breaker.html): A circuit breaker is a general software engineering design pattern used to improve the resilience and stability of distributed systems.
 [Circular Reference](https://php-dictionary.readthedocs.io/en/latest/index/circular-reference.html): A circular reference is a situation where an object has a reference to another object, and vice versa.
-[Cybersecurity and Infrastructure Security Agency (CISA)](https://php-dictionary.readthedocs.io/en/latest/index/cisa.html): CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency that works on the security and resilience of critical infrastructure.
+[CISA](https://php-dictionary.readthedocs.io/en/latest/index/cisa.html): CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency responsible for cybersecurity and critical infrastructure protection.
 [Class Interface Trait Enumeration (CITE)](https://php-dictionary.readthedocs.io/en/latest/index/cite.html): CITE stands for Class Interface Trait Enumeration.
 [clamp()](https://php-dictionary.readthedocs.io/en/latest/index/clamp.html): ``clamp()`` is a native PHP function that limits a value to a range.
 [Class Aliases](https://php-dictionary.readthedocs.io/en/latest/index/class-alias.html): It is possible to make an alias of a class and call it with this new name.
@@ -579,7 +581,7 @@
 [Drop-in](https://php-dictionary.readthedocs.io/en/latest/index/drop-in.html): A drop-in replacement is a library or a component which replaces entirely a previous one.
 [Don't Repeat Yourself (DRY)](https://php-dictionary.readthedocs.io/en/latest/index/dry.html): Don't repeat yourself, or DRY, is a principle of software development aimed at reducing repetition of software patterns.
 [Data Structure](https://php-dictionary.readthedocs.io/en/latest/index/ds.html): Data Structures, is a PHP extension which provides efficient data structures, provided as an alternative to the array.
-[Data Source Name (DSN)](https://php-dictionary.readthedocs.io/en/latest/index/dsn.html): A DSN is a string that describes a database location and access.
+[Data Source Name (DSN)](https://php-dictionary.readthedocs.io/en/latest/index/dsn.html): A ``DSN`` is a string that describes a database location and access.
 [Data Transfer Object (DTO)](https://php-dictionary.readthedocs.io/en/latest/index/dto.html): ``DTO`` stands for Data Transfer Object.
 [Duck Typing](https://php-dictionary.readthedocs.io/en/latest/index/ducktyping.html): In duck typing, an object is of a given type if it has all methods and properties required by that type.
 [Duplicate](https://php-dictionary.readthedocs.io/en/latest/index/duplicate.html): There are things that PHP does not accept as duplicate:
@@ -769,7 +771,7 @@
 [Game Development](https://php-dictionary.readthedocs.io/en/latest/index/game-development.html): Game development is the practice of building interactive software for players.
 [Garbage Collection](https://php-dictionary.readthedocs.io/en/latest/index/garbage-collection.html): Garbage collection is a PHP mechanism that checks memory and frees it when it needs to store new values.
 [Graphic Draw (GD)](https://php-dictionary.readthedocs.io/en/latest/index/gd.html): ``GD`` is the name of a PHP extension that can manipulate several image formats, such as GIF, PNG, JPEG, WBMP, and XPM, and draw graphics.
-[Gearman](https://php-dictionary.readthedocs.io/en/latest/index/gearman.html): ``Gearman`` is a PECL extension that provides a client for the ``Gearman`` job server, a system for distributing work across machines or processes.
+[Gearman](https://php-dictionary.readthedocs.io/en/latest/index/gearman.html): ``Gearman`` is a PHP extension that provides a client for the ``Gearman`` job server, a system for distributing work across machines or processes.
 [Generative Engine Optimization (GEO)](https://php-dictionary.readthedocs.io/en/latest/index/generative-engine-optimization.html): Generative Engine Optimization, or GEO, is the practice of shaping content so that it is more likely to be retrieved, cited, and favorably summarized by generative AI systems, such as ``ChatGPT``, ``Perplexity``, ``Google Gemini``, ``Claude``, ``Copilot``, etc, when they answer a user's question.
 [Generator](https://php-dictionary.readthedocs.io/en/latest/index/generator.html): ``generator`` has several distinct usages.
 [Generics](https://php-dictionary.readthedocs.io/en/latest/index/generics.html): Generics, sometimes called ``parametered polymorphism``, or more precisely parametric polymorphism, are a style of types, where the type of a property, parameter or return is specified at the declaration level.
@@ -835,7 +837,7 @@
 [hg](https://php-dictionary.readthedocs.io/en/latest/index/hg.html): ``HG`` is another name for Mercurial, which is a distributed version control system, DVCS, similar to Git.
 [Hidden State](https://php-dictionary.readthedocs.io/en/latest/index/hidden-state.html): Hidden state is state that exists in a program and influences its behavior but is not visible or accessible from the current scope.
 [Higher-Kinded Type](https://php-dictionary.readthedocs.io/en/latest/index/higher-kinded-type.html): A higher-kinded type, or ``HKT``, is a type that abstracts over type constructors rather than over concrete types.
-[HMAC](https://php-dictionary.readthedocs.io/en/latest/index/hmac.html): HMAC, short for Hash-based Message Authentication Code, is a mechanism for message authentication using cryptographic hash functions.
+[Hash-based Message Autentication Code (HMAC)](https://php-dictionary.readthedocs.io/en/latest/index/hmac.html): HMAC, short for Hash-based Message Authentication Code, is a mechanism for message authentication using cryptographic hash functions.
 [Hoisting](https://php-dictionary.readthedocs.io/en/latest/index/hoisting.html): Hoisting is a language feature where declarations are automatically moved to the top of their scope before code execution.
 [Homoiconicity](https://php-dictionary.readthedocs.io/en/latest/index/homoiconicity.html): Homoiconicity is a property of a programming language in which code and data share the same representation.
 [Honey Pot](https://php-dictionary.readthedocs.io/en/latest/index/honeypot.html): A honeypot is a spam-prevention technique used in forms.
@@ -885,7 +887,7 @@
 [imagick](https://php-dictionary.readthedocs.io/en/latest/index/imagick.html): ``imagick`` is the native PHP extension to create and modify images using the ``ImageMagick`` library.
 [ImagickException](https://php-dictionary.readthedocs.io/en/latest/index/imagickexception.html): The ``ImagickException`` exception is thrown when an error happens while processing an ``Imagick`` operation.
 [ImagickPixelException](https://php-dictionary.readthedocs.io/en/latest/index/imagickpixelexception.html): ``ImagickPixelException`` is an exception class that is used to handle exceptions related to problems with ``ImagickPixel`` objects.
-[IMAP](https://php-dictionary.readthedocs.io/en/latest/index/imap.html): ``IMAP``, for Internet Message Access Protocol, is a PHP extension that provides functions to connect to mail servers over IMAP, POP3, and NNTP, list and search mailboxes, fetch message headers and bodies, and manage flags such as read, deleted, or flagged.
+[Internet Message Access Protocol (IMAP)](https://php-dictionary.readthedocs.io/en/latest/index/imap.html): ``IMAP``, for Internet Message Access Protocol, is a PHP extension that provides functions to connect to mail servers over IMAP, POP3, and NNTP, list and search mailboxes, fetch message headers and bodies, and manage flags such as read, deleted, or flagged.
 [Immutable](https://php-dictionary.readthedocs.io/en/latest/index/immutable.html): An immutable object, exhibiting immutability, is an object that can't be changed.
 [Imperative Programming](https://php-dictionary.readthedocs.io/en/latest/index/imperative.html): Declarative programming is the programming style where each step is described to the program, which then, executes them one after the other.
 [Implementation-Defined Behavior](https://php-dictionary.readthedocs.io/en/latest/index/implementation-defined-behavior.html): Implementation-defined behavior is behavior that the language specification leaves to the engine to decide, on the condition that the engine picks one consistent option and documents it.
@@ -970,8 +972,8 @@
 [Just In Time (JIT)](https://php-dictionary.readthedocs.io/en/latest/index/jit.html): Just-In-Time compilation is a technique used in computer science and programming languages to improve the runtime performance of code execution.
 [Jitter](https://php-dictionary.readthedocs.io/en/latest/index/jitter.html): Jitter is a small random variation added to a computed delay, most often the delay between retry attempts, so that independent clients do not all wake up and act at exactly the same instant.
 [Jobqueue](https://php-dictionary.readthedocs.io/en/latest/index/jobqueue.html): A job queue is a concept that refers to a system or data structure used to manage and schedule the execution of various tasks or jobs in a sequential or parallel manner.
-[JPEG](https://php-dictionary.readthedocs.io/en/latest/index/jpg.html): JPEG, the Joint Photographic Experts Group, is a lossy image compression format widely used for photographs and complex images.
-[JSON-LD](https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html): JSON-LD, short for JSON for Linking Data, is a W3C standard serialization format for RDF:
+[Joint Photographic Experts Group (JPEG)](https://php-dictionary.readthedocs.io/en/latest/index/jpg.html): JPEG, the Joint Photographic Experts Group, is a lossy image compression format widely used for photographs and complex images.
+[JSON for Linking Data (JSON-LD)](https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html): JSON-LD, short for JSON for Linking Data, is a W3C standard serialization format for RDF:
 [JavaScript Object Notation (JSON)](https://php-dictionary.readthedocs.io/en/latest/index/json.html): ``JSON``, or JavaScript Object Notation, is a lightweight data-interchange format.
 [json_decode()](https://php-dictionary.readthedocs.io/en/latest/index/json_decode.html): ``json_decode()`` decodes a JSON string into a data structure.
 [json_encode()](https://php-dictionary.readthedocs.io/en/latest/index/json_encode.html): ``json_encode()`` encodes a data structure into a JSON string.
@@ -984,7 +986,7 @@
 [Key-value Stores](https://php-dictionary.readthedocs.io/en/latest/index/key-value-store.html): A key value store is a database which stores data like a hash.
 [Keymap](https://php-dictionary.readthedocs.io/en/latest/index/keymap.html): A keymap, in the context of the GNU ``Readline`` library that backs PHP's ``readline`` extension, is a table that associates key sequences, such as a single keystroke, a Ctrl combination, or an Escape-prefixed Meta sequence, with an editing command:
 [Keyword](https://php-dictionary.readthedocs.io/en/latest/index/keyword.html): PHP has a list of keywords, which are also called reserved names.
-[KISS](https://php-dictionary.readthedocs.io/en/latest/index/kiss.html): KISS stands for ``Keep It Simple, Stupid``.
+[Keep It Simple, Stupid (KISS)](https://php-dictionary.readthedocs.io/en/latest/index/kiss.html): KISS stands for ``Keep It Simple, Stupid``.
 [Kubernetes](https://php-dictionary.readthedocs.io/en/latest/index/kubernetes.html): Kubernetes, nicknamed k8s, is an open-source container orchestration platform that automates the deployment, scaling, networking, and lifecycle management of containerised applications.
 [Goto Labels](https://php-dictionary.readthedocs.io/en/latest/index/label.html): Labels are the receiving end of a goto call.
 [Linux Apache Mysql PHP (LAMP)](https://php-dictionary.readthedocs.io/en/latest/index/lamp.html): LAMP is a popular open-source software stack used to build and deploy web applications.
@@ -1032,6 +1034,7 @@
 [Large Language Model (LLM)](https://php-dictionary.readthedocs.io/en/latest/index/llm.html): An LLM, or Large Language Model, is a type of artificial intelligence model designed to understand, generate, and interact with human language.
 [Load Balancer](https://php-dictionary.readthedocs.io/en/latest/index/load-balancer.html): A load balancer, performing load balancing, is a component that distributes incoming network traffic across multiple backend servers to improve availability, throughput, and fault tolerance.
 [Local File Inclusion](https://php-dictionary.readthedocs.io/en/latest/index/local-file-inclusion.html): A local file inclusion is a security vulnerability, where an external attacker can choose which file from the local system is processed by the called script.
+[Local-First](https://php-dictionary.readthedocs.io/en/latest/index/local-first.html): Local-first is a software design where the user's device holds the primary copy of the data and the application works on it directly, with no server round-trip needed for reads and writes.
 [Local Variable](https://php-dictionary.readthedocs.io/en/latest/index/local-variable.html): A local variable is a variable in a method or a function.
 [Local Scope](https://php-dictionary.readthedocs.io/en/latest/index/local.html): The local scope is the scope inside a function or method.
 [Locale](https://php-dictionary.readthedocs.io/en/latest/index/locale.html): Locale are a set of configuration which describe how to handle different formats of data, such as monetary values, dates and time.
@@ -1200,6 +1203,7 @@
 [Not Operator](https://php-dictionary.readthedocs.io/en/latest/index/not.html): The not operator return the opposite boolean of a value.
 [Notice](https://php-dictionary.readthedocs.io/en/latest/index/notice.html): A notice is a non-critical runtime error that alerts developers about potential problems in the code, but doesn't stop script execution at that point.
 [Nowdocs](https://php-dictionary.readthedocs.io/en/latest/index/nowdoc.html): Nowdocs is a string syntax, similar to heredoc, and without internal parsing.
+[NTS (Non-Thread-Safe)](https://php-dictionary.readthedocs.io/en/latest/index/nts.html): ``NTS``, for Non-Thread-Safe, is a build of PHP compiled without the thread-safety layer.
 [Null Byte](https://php-dictionary.readthedocs.io/en/latest/index/null-byte.html): The null character, also called null byte, is a control character with the ASCII value ``0``.
 [Null](https://php-dictionary.readthedocs.io/en/latest/index/null.html): ``null`` is a special data type that represents a variable with no value or an undefined value.
 [Nullable](https://php-dictionary.readthedocs.io/en/latest/index/nullable.html): Nullable, or the nullable type, is the name of the NULL value, when used as a type.
@@ -1277,7 +1281,7 @@
 [Override Attribute](https://php-dictionary.readthedocs.io/en/latest/index/override.html): This is a native PHP attribute, which tells the engine that a method must be overriding the same method in a parent.
 [Overriding](https://php-dictionary.readthedocs.io/en/latest/index/overriding.html): Overriding is an OOP concept where a child class provides its own implementation of a method that already exists in a parent class.
 [Overwrite](https://php-dictionary.readthedocs.io/en/latest/index/overwrite.html): Overwriting is the process to replace an existing structure, with another one, entirely different.
-[OWASP](https://php-dictionary.readthedocs.io/en/latest/index/owasp.html): OWASP stands for Open Web Application Security Project.
+[Open Web Application Security Project (OWASP)](https://php-dictionary.readthedocs.io/en/latest/index/owasp.html): OWASP stands for ``Open Web Application Security Project``.
 [Peer-to-Peer (P2P)](https://php-dictionary.readthedocs.io/en/latest/index/p2p.html): Peer-to-peer, or ``P2P``, is a network architecture where participants, called peers, communicate directly with one another instead of routing every exchange through a central server.
 [PaaS](https://php-dictionary.readthedocs.io/en/latest/index/paas.html): ``PaaS``, or Platform as a Service, is a cloud-computing model in which a provider manages the underlying infrastructure, like hardware, operating system, and runtime, so that developers can focus on deploying and running applications without administering servers.
 [pack](https://php-dictionary.readthedocs.io/en/latest/index/pack.html): ``pack()`` is a native PHP function which converts given arguments into a binary string according to format.
@@ -1286,6 +1290,7 @@
 [Packagist](https://php-dictionary.readthedocs.io/en/latest/index/packagist.html): Packagist is the most popular package repository for PHP.
 [Pagination](https://php-dictionary.readthedocs.io/en/latest/index/pagination.html): Pagination is a technique used in web development to break down and display a large set of data or content into smaller, more manageable chunks called pages.
 [Pair](https://php-dictionary.readthedocs.io/en/latest/index/pair.html): A pair is a data structure that holds exactly two related values, often a key and a value, or two correlated items.
+[PAM](https://php-dictionary.readthedocs.io/en/latest/index/pam.html): The acronym ``PAM`` has several meanings in the PHP ecosystem.
 [Paradigm](https://php-dictionary.readthedocs.io/en/latest/index/paradigm.html): A programming paradigm is basically a style or way of thinking about how the code is written.
 [Parallel](https://php-dictionary.readthedocs.io/en/latest/index/parallel.html): Running processes in parallel means that several distinct processes are running at the same time.
 [Parameter Removal](https://php-dictionary.readthedocs.io/en/latest/index/parameter-removal.html): Parameter removal is the operation to remove a parameter in a method's signature.
@@ -1318,11 +1323,11 @@
 [pcntl_signal()](https://php-dictionary.readthedocs.io/en/latest/index/pcntl_signal.html): ``pcntl_signal()`` installs a signal handler for a given OS signal.
 [PCOV](https://php-dictionary.readthedocs.io/en/latest/index/pcov.html): ``PCOV`` is a PIE extension dedicated to code coverage collection.
 [Perl Compatible Regular Expressions (PCRE)](https://php-dictionary.readthedocs.io/en/latest/index/pcre.html): PCRE is the library that supports regular expressions.
-[PDF](https://php-dictionary.readthedocs.io/en/latest/index/pdf.html): PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system.
+[Portable Document Format (PDF)](https://php-dictionary.readthedocs.io/en/latest/index/pdf.html): PDF, ``Portable Document Format``, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system.
 [PHP Data Objects (PDO)](https://php-dictionary.readthedocs.io/en/latest/index/pdo.html): PHP Data Objects, aka PDO, is an interface that abstract access to databases.
 [PDOException](https://php-dictionary.readthedocs.io/en/latest/index/pdoexception.html): ``PDOException`` represents an error raised by PDO.
 [Product Requirements Document (PDR)](https://php-dictionary.readthedocs.io/en/latest/index/pdr.html): A Product Requirements Document, or PRD, is a formal document used in product management to outline the purpose, features, functionality, and behavior of a product or feature before development begins.
-[PEAR](https://php-dictionary.readthedocs.io/en/latest/index/pear.html): PEAR stands for 'PHP Extension and Application Repository'.
+[PHP Extension and Application Repository (PEAR)](https://php-dictionary.readthedocs.io/en/latest/index/pear.html): PEAR stands for ``PHP Extension and Application Repository``.
 [PHP Extension C Library (PECL)](https://php-dictionary.readthedocs.io/en/latest/index/pecl.html): PECL is a repository for PHP Extensions, providing a directory of all known extensions and hosting facilities for downloading and development of PHP extensions.
 [Penetration Test](https://php-dictionary.readthedocs.io/en/latest/index/pentest.html): A pentest, short for penetration test, is a simulated cyberattack against a server, or application to identify and exploit security vulnerabilities.
 [Percentile](https://php-dictionary.readthedocs.io/en/latest/index/percentile.html): A percentile is a statistical measure indicating the value below which a given percentage of observations in a dataset fall.
@@ -1350,7 +1355,7 @@
 [php://memory](https://php-dictionary.readthedocs.io/en/latest/index/php-memory.html): ``php:
 [PHP Native Attribute](https://php-dictionary.readthedocs.io/en/latest/index/php-native-attribute.html): PHP supports a system of attributes, to add local configuration to methods, classes, etc.
 [php://output](https://php-dictionary.readthedocs.io/en/latest/index/php-output.html): ``php:
-[PHP RFC](https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html): PHP evolution is organized by RFC, a Request for comments.
+[PHP Request for comments (PHP RFC)](https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html): PHP evolution is organized by RFC, a Request for comments.
 [PHP Runtime](https://php-dictionary.readthedocs.io/en/latest/index/php-runtime.html): The PHP runtime is the engine that executes PHP code.
 [PHP Tags](https://php-dictionary.readthedocs.io/en/latest/index/php-tag.html): When PHP parses a file, it looks for opening and closing tags, which are ``<?php`` and ``?>`` which tell PHP to start and stop interpreting the code between them.
 [php://tmp](https://php-dictionary.readthedocs.io/en/latest/index/php-tmp.html): ``php:
@@ -1377,6 +1382,7 @@
 [Plus +](https://php-dictionary.readthedocs.io/en/latest/index/plus.html): ``+`` is a native PHP operator.
 [Portable Network Graphics (PNG)](https://php-dictionary.readthedocs.io/en/latest/index/png.html): ``PNG``, the Portable Network Graphics format, is a lossless raster image format that supports transparency through an alpha channel.
 [Pointer](https://php-dictionary.readthedocs.io/en/latest/index/pointer.html): Pointers are a fundamental concept in programming, especially in languages like C and C++.
+[Poisoning](https://php-dictionary.readthedocs.io/en/latest/index/poison.html): Poisoning is an attack, or a failure, where bad data is inserted into a system that trusts its inputs, so that later users or processes consume the corrupted result.
 [Poisoned Pipeline Execution (PPE)](https://php-dictionary.readthedocs.io/en/latest/index/poisoned-pipeline-execution.html): Poisoned Pipeline Execution, or ``PPE``, is a CI/CD security attack in which an attacker injects malicious code into a repository's CI/CD pipeline configuration or triggered workflow, causing the pipeline to execute attacker-controlled code in a trusted environment.
 [Polling API](https://php-dictionary.readthedocs.io/en/latest/index/poll-api.html): The Polling API is a PHP 8.
 [Polling](https://php-dictionary.readthedocs.io/en/latest/index/polling.html): Polling is a technique where a script repeatedly checks the status of a resource or condition at regular intervals, until a result is available or a timeout is reached.
@@ -1393,6 +1399,7 @@
 [POSIX](https://php-dictionary.readthedocs.io/en/latest/index/posix.html): ``posix`` is a PHP extension that gives access to functions defined in the IEEE 1003.
 [Post-increment](https://php-dictionary.readthedocs.io/en/latest/index/post-increment.html): Post-increment is the ``++`` operator, used on a variable, when it is placed after the variable.
 [Pound #](https://php-dictionary.readthedocs.io/en/latest/index/pound.html): ``#`` is character, used in various situations:
+[Post Quantum Cryptography (PQC)](https://php-dictionary.readthedocs.io/en/latest/index/pqc.html): Post-quantum cryptography, PQC, is a family of public-key algorithms designed to resist attacks from quantum computers, which would break the RSA, ECC and Diffie-Hellman schemes used today.
 [Pull Request (PR)](https://php-dictionary.readthedocs.io/en/latest/index/pr.html): A Pull Request is a feature of version control systems, VCS, that allows a developer to propose changes to a codebase.
 [Pre-increment](https://php-dictionary.readthedocs.io/en/latest/index/pre-increment.html): Pre-increment is the ``++`` operator, used on a variable, when it is placed before the variable.
 [Precedence](https://php-dictionary.readthedocs.io/en/latest/index/precedence.html): Precedence organizes the way operators are executed, when they are mixed in the same expression.
@@ -1407,7 +1414,7 @@
 [Prepared Query](https://php-dictionary.readthedocs.io/en/latest/index/prepared-query.html): A prepared query is a compiled query, where data are provided as parameters.
 [Array Prepend](https://php-dictionary.readthedocs.io/en/latest/index/prepend.html): Prepend is an array operation, which adds an element at the beginning of the array.
 [Preprocessing](https://php-dictionary.readthedocs.io/en/latest/index/preprocess.html): Preprocessing is an optimisation technique, where a value is calculated even before the execution of a script.
-[Primary Key](https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html): A primary key is a column, or set of columns, in a relational database table whose values uniquely identify each row.
+[Primary Key (PK)](https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html): A primary key is a column, or set of columns, in a relational database table whose values uniquely identify each row.
 [Primitive Obsession](https://php-dictionary.readthedocs.io/en/latest/index/primitive-obsession.html): Primitive Obsession is a bias in the way the code is written.
 [Print](https://php-dictionary.readthedocs.io/en/latest/index/print.html): ``print()`` is a PHP language construct used to output text to the browser or the output stream.
 [print_r()](https://php-dictionary.readthedocs.io/en/latest/index/print_r.html): ``print_r()`` is a built-in PHP function used for displaying the contents of an array or an object in a human-readable format.
@@ -1442,7 +1449,7 @@
 [Public Visibility](https://php-dictionary.readthedocs.io/en/latest/index/public.html): The ``public`` keyword is part of the three keywords to define visibility of a method, property or constant.
 [Pub/Sub](https://php-dictionary.readthedocs.io/en/latest/index/pubsub.html): Publish/Subscribe, or pubsub for short, is a messaging pattern in which message producers, the publishers, send messages to named channels or topics without knowing who will receive them, and message consumers, the subscribers, register interest in topics and receive only the messages published to those topics.
 [Pure Function](https://php-dictionary.readthedocs.io/en/latest/index/pure-function.html): A pure function is a function with no side effects.
-[Progressive Web App](https://php-dictionary.readthedocs.io/en/latest/index/pwa.html): A Progressive Web App, or PWA, is a web application that uses modern browser APIs to deliver an app-like experience:
+[Progressive Web App (PWA)](https://php-dictionary.readthedocs.io/en/latest/index/pwa.html): A Progressive Web App, or PWA, is a web application that uses modern browser APIs to deliver an app-like experience:
 [Quality of Service (QoS)](https://php-dictionary.readthedocs.io/en/latest/index/qos.html): Quality of Service, also known as QoS, refers to the overall level of performance and reliability of a service, particularly in terms of network, application, or infrastructure behavior.
 [Quality](https://php-dictionary.readthedocs.io/en/latest/index/quality.html): Code quality describes how well software code meets the goals of being correct, readable, maintainable, efficient, and reliable over time.
 [Query String](https://php-dictionary.readthedocs.io/en/latest/index/query-string.html): The query string is a part of a URL that contains data and parameters to be passed to a web server.
@@ -1453,7 +1460,7 @@
 [Quine](https://php-dictionary.readthedocs.io/en/latest/index/quine.html): A quine is a self-replicating computer program.
 [Quoted Printable](https://php-dictionary.readthedocs.io/en/latest/index/quoted-printable.html): Quoted-printable is a content transfer encoding defined in RFC 2045 that's primarily used in email to ensure that message data remains intact when transmitted over protocols that are not 8-bit clean, such as SMTP.
 [Race Condition](https://php-dictionary.readthedocs.io/en/latest/index/race-condition.html): A Race Condition is a broad term for any situation where the outcome of a program depends on the timing of uncontrollable events.
-[RACI Model](https://php-dictionary.readthedocs.io/en/latest/index/raci.html): RACI model is an accountability model, which lists
+[RACI Model (RACI)](https://php-dictionary.readthedocs.io/en/latest/index/raci.html): RACI model is an accountability model, which lists
 
 + Responsible:
 [Retrieval Augmented Generation (RAG)](https://php-dictionary.readthedocs.io/en/latest/index/rag.html): Retrieval Augmented Generation, aka RAG, is a technique used in artificial intelligence, especially in large language models, to improve the accuracy and relevance of generated responses.
@@ -1540,10 +1547,10 @@
 [Reverse Regex](https://php-dictionary.readthedocs.io/en/latest/index/reverse-regex.html): A reverse regex is a library that produces a string based on a regex.
 [Revision](https://php-dictionary.readthedocs.io/en/latest/index/revision.html): A revision typically refers to a specific state or snapshot of a VCS repository at a particular point in its history.
 [rewind()](https://php-dictionary.readthedocs.io/en/latest/index/rewind.html): ``rewind()`` is a native PHP function that sets the file position indicator for a file pointer to the beginning of the file.
-[RFC](https://php-dictionary.readthedocs.io/en/latest/index/rfc.html): The RFC acronym has several usage:
+[Request For Comments (RFC)](https://php-dictionary.readthedocs.io/en/latest/index/rfc.html): The RFC acronym has several usage:
 [Request For Change (RFC)](https://php-dictionary.readthedocs.io/en/latest/index/rfchange.html): A Request For Change is a document containing a call for an adjustment of a source code.
 [Reserved For Future Use (RFU)](https://php-dictionary.readthedocs.io/en/latest/index/rfu.html): RFU stands for Reserved for Future Use.
-[RGB](https://php-dictionary.readthedocs.io/en/latest/index/rgb.html): ``RGB`` is an additive color model in which a color is produced by combining three channels of light:
+[Red Green Blue (RGB)](https://php-dictionary.readthedocs.io/en/latest/index/rgb.html): ``RGB`` is an additive color model in which a color is produced by combining three channels of light:
 [Rich Domain Model](https://php-dictionary.readthedocs.io/en/latest/index/rich-domain-model.html): A rich domain model is one where domain objects, entities, aggregates, value objects, encapsulate both state and the business behaviour that depends on that state.
 [Rich Text](https://php-dictionary.readthedocs.io/en/latest/index/rich-text.html): Rich Text refers to data that is human-readable, yet includes extra information to apply style to that text, such as paragraph, section, font, bold, italic, etc.
 [Rigidity](https://php-dictionary.readthedocs.io/en/latest/index/rigidity.html): Rigidity is when a change in one place forces changes in many other places.
@@ -1553,7 +1560,7 @@
 [Route](https://php-dictionary.readthedocs.io/en/latest/index/route.html): A route links an HTTP URL to a request handler.
 [Row Polymorphism](https://php-dictionary.readthedocs.io/en/latest/index/row-polymorphism.html): Row polymorphism is a type system feature that allows functions to be polymorphic over records or objects with an open set of fields.
 [Remote Procedure Call (RPC)](https://php-dictionary.readthedocs.io/en/latest/index/rpc.html): RPC is an acronym for Remote Procedure Call.
-[RSA](https://php-dictionary.readthedocs.io/en/latest/index/rsa.html): RSA is the Rivest–Shamir–Adleman algorithm, a widely used method of encryption in the field of cryptography.
+[RSA (RSA)](https://php-dictionary.readthedocs.io/en/latest/index/rsa.html): RSA is the Rivest–Shamir–Adleman algorithm, a widely used method of encryption in the field of cryptography.
 [Rubber Ducking Debugging](https://php-dictionary.readthedocs.io/en/latest/index/rubber-ducking.html): Rubber Ducking is a debugging technique, where one explains the bug in human language, to a partner.
 [Runtime Checks](https://php-dictionary.readthedocs.io/en/latest/index/runtime-checks.html): Runtime checks refer to the process of verifying certain conditions or constraints during the execution of a script.
 [RuntimeException](https://php-dictionary.readthedocs.io/en/latest/index/runtimeexception.html): Exception thrown if an error which can only be found on runtime occurs.
@@ -1568,6 +1575,7 @@
 [Scaffolding](https://php-dictionary.readthedocs.io/en/latest/index/scaffolding.html): Scaffolding is the automated generation of PHP code to set up a complex operation.
 [Scalar Types](https://php-dictionary.readthedocs.io/en/latest/index/scalar-type.html): Scalar types refer to the basic data types that hold a single value.
 [Scaling](https://php-dictionary.readthedocs.io/en/latest/index/scaling.html): Scaling refers to the ability of an application to handle increased workload or traffic while maintaining performance, availability, and reliability.
+[scandir()](https://php-dictionary.readthedocs.io/en/latest/index/scandir.html): ``scandir()`` is a native PHP function that returns an array of the names of the files and directories inside a given directory.
 [Schema](https://php-dictionary.readthedocs.io/en/latest/index/schema.html): A schema is a blueprint or structural representation of the organization and structure of a complex dataset.
 [Scheme](https://php-dictionary.readthedocs.io/en/latest/index/scheme.html): Scheme is a format for a string.
 [Scope Resolution Operator ::](https://php-dictionary.readthedocs.io/en/latest/index/scope-resolution-operator.html): The Scope Resolution Operator ``:
@@ -1667,6 +1675,9 @@
 [Socket Extension](https://php-dictionary.readthedocs.io/en/latest/index/socket-ext.html): ``sockets`` is the PHP extension that provides the low-level socket functions, such as ``socket_create()``, ``socket_bind()``, ``socket_listen()``, ``socket_accept()``, ``socket_connect()`` and ``socket_read()``.
 [Socket](https://php-dictionary.readthedocs.io/en/latest/index/socket.html): A socket refers to a communication endpoint that allows two processes to exchange data over a network.
 [Soft Delete](https://php-dictionary.readthedocs.io/en/latest/index/soft-delete.html): A soft delete marks a row as deleted, usually by setting a ``deleted_at`` timestamp or a boolean flag, instead of removing it from the table with a ``DELETE`` statement.
+[Soft Dependency](https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html): A soft dependency is a package that a project can use but does not need to run.
+[Soft Error](https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html): A soft error is a problem that PHP reports but does not stop on.
+[Soft Link](https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html): A soft link, also called a symbolic link or symlink, is a filesystem entry that holds a path to another file or directory rather than the data itself.
 [Software Transactional Memory (STM)](https://php-dictionary.readthedocs.io/en/latest/index/software-transactional-memory.html): Software Transactional Memory, or ``STM``, introduced by ``Shavit`` and ``Touitou`` in 1995, is a concurrency control mechanism that borrows the transactional semantics from databases and applies them to in-memory operations.
 [SOLID](https://php-dictionary.readthedocs.io/en/latest/index/solid.html): SOLID is an acronym for a set of OOP design principle.
 [Sort](https://php-dictionary.readthedocs.io/en/latest/index/sort.html): Sorting is the action to put a list of object into a specific order.
@@ -1704,7 +1715,7 @@
 [sscanf()](https://php-dictionary.readthedocs.io/en/latest/index/sscanf.html): ``sscanf()`` is a built-in PHP function that parses input from a string according to a format string.
 [Server Sent Event (SSE)](https://php-dictionary.readthedocs.io/en/latest/index/sse.html): Server-Sent Events, or SSE, is a web technology that allows a server to push real-time updates to a client, often the web browser, over a single HTTP connection.
 [Secure Shell (SSH)](https://php-dictionary.readthedocs.io/en/latest/index/ssh.html): SSH, acronym of Secure Shell, is a cryptographic network protocol for operating network services securely over an unsecured network.
-[SSH2](https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html): ``ssh2`` is a PIE extension, built on ``libssh2``, that provides functions to open SSH connections from PHP and use them to execute remote commands, transfer files over ``SFTP`` or ``SCP``, forward ports, and manage host authentication.
+[Secure Shell 2 (SSH2)](https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html): ``ssh2`` is a PIE extension, built on ``libssh2``, that provides functions to open SSH connections from PHP and use them to execute remote commands, transfer files over ``SFTP`` or ``SCP``, forward ports, and manage host authentication.
 [Secure Sockets Layer (SSL)](https://php-dictionary.readthedocs.io/en/latest/index/ssl.html): SSL, the Secure Sockets Layer, is a cryptographic protocol designed to provide communications security over a computer network and on the Web.
 [Single Sign On (SSO)](https://php-dictionary.readthedocs.io/en/latest/index/sso.html): Single Sign-On, also shortened as SSO, is an authentication process that allows users to access multiple applications or services with one set of login credentials.
 [Server-Side Rendering (SSR)](https://php-dictionary.readthedocs.io/en/latest/index/ssr.html): Server-side rendering, or SSR, is the technique of generating a complete HTML page on the server, before sending it to the browser, rather than building the page dynamically in the client with JavaScript.
@@ -1817,7 +1828,7 @@ It applies to several concepts:
 [Test Double](https://php-dictionary.readthedocs.io/en/latest/index/test-double.html): A test double is any object that stands in for a real dependency during a test.
 [Test-Driven Development](https://php-dictionary.readthedocs.io/en/latest/index/test-driven-development.html): Test-driven development is a software development approach where tests are written before the code.
 [Test Framework](https://php-dictionary.readthedocs.io/en/latest/index/test-framework.html): A test framework is a library or tool that provides the infrastructure for writing, organising, and running automated tests.
-[Test Impact Analysis](https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html): Test Impact Analysis, or ``TIA``, is a technique that selects and runs only the tests affected by a given code change, instead of running the whole test suite.
+[Test Impact Analysis (TIA)](https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html): Test Impact Analysis, or ``TIA``, is a technique that selects and runs only the tests affected by a given code change, instead of running the whole test suite.
 [Test Pyramid](https://php-dictionary.readthedocs.io/en/latest/index/test-pyramid.html): The Test Pyramid is a concept in software testing that represents the ideal distribution of different types of tests in a software testing strategy.
 [Test](https://php-dictionary.readthedocs.io/en/latest/index/test.html): Tests are tools that monitor the behavior of a code.
 [Testable](https://php-dictionary.readthedocs.io/en/latest/index/testable.html): A piece of code is testable when it may have related tests, that checks its behavior.
@@ -2026,4 +2037,5 @@ It applies to several concepts:
 [zip Extension](https://php-dictionary.readthedocs.io/en/latest/index/zip.html): The zip extension provides functions to handle the zip compression format.
 [zlib extension](https://php-dictionary.readthedocs.io/en/latest/index/zlib.html): The ``zlib`` extension provides functions to handle the zlib compression format:
 [Zombie Code](https://php-dictionary.readthedocs.io/en/latest/index/zombie-code.html): Zombie code refers to sections of code that are executed, but whose results are discarded.
+[ZTS (Zend Thread Safety)](https://php-dictionary.readthedocs.io/en/latest/index/zts.html): ``ZTS``, for Zend Thread Safety, is a build of PHP compiled with the thread-safety layer, TSRM, Thread Safe Resource Manager.
 [Zval](https://php-dictionary.readthedocs.io/en/latest/index/zval.html): ``ZVAL`` is a C structure, that represents data in the PHP engine.

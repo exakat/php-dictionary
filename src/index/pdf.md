@@ -1,25 +1,25 @@
-# PDF
-PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.
+# Portable Document Format (PDF)
+PDF, ``Portable Document Format``, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.
 
 PHP does not include a built-in PDF extension in its standard library. Several libraries are available: ``TCPDF`` and ``FPDF`` generate PDFs from scratch using PHP code; ``mPDF`` converts HTML/CSS to PDF; and ``Dompdf`` also renders HTML to PDF.
 
 For reading or manipulating existing PDFs, ``smalot/pdfparser`` extracts text and metadata, and tools like ``pdftk`` can be called via ``exec()``.
 
 The ``libharu`` extension provides a binding to the Haru Free PDF Library.
-<script type="application/ld+json">{"@context":["https:\/\/schema.org",{"skos":"http:\/\/www.w3.org\/2004\/02\/skos\/core#"}],"@graph":[{"@type":"DefinedTerm","@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/pdf.html","url":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/pdf.html","name":"PDF","inDefinedTermSet":{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html#dictionary"},"isPartOf":{"@id":"https:\/\/www.exakat.io\/"},"datePublished":"Mon, 15 Jun 2026 11:03:59 +0000","dateModified":"Mon, 15 Jun 2026 11:03:59 +0000","description":"PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system","inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/pdf.html"]}],"alternateName":["portable-document-format"],"keywords":["format","acronym","document"],"skos:related":[{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/image.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/jpg.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/png.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/plain-text.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/rich-text.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/template.html"}],"citation":[{"@type":"CreativeWork","name":"Documentation","url":"https:\/\/en.wikipedia.org\/wiki\/PDF"},{"@type":"CreativeWork","name":"Generate PDFs with PHP: The Best 5 Libraries Compared","url":"https:\/\/docupotion.com\/blog\/generate-pdf-php"}]},{"@type":"DefinedTermSet","@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html#dictionary","name":"The PHP Dictionary","alternateName":"PHP Dictionary","description":"A dictionary of PHP terms, keywords, functions, concepts and jargon.","url":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html","inLanguage":"en","version":"1.1.41","creator":{"@type":"Organization","name":"Exakat","url":"https:\/\/www.exakat.io\/"}},{"@type":"WebSite","@id":"https:\/\/www.exakat.io\/","url":"https:\/\/www.exakat.io\/","name":"Exakat","description":"Smart PHP static analysis","inLanguage":"en-US"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The PHP Dictionary","item":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html"},{"@type":"ListItem","position":2,"name":"Index","item":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/index.html"},{"@type":"ListItem","position":3,"name":"pdf"}]}]}</script>
+<script type="application/ld+json">{"@context":["https:\/\/schema.org",{"skos":"http:\/\/www.w3.org\/2004\/02\/skos\/core#"}],"@graph":[{"@type":"DefinedTerm","@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/pdf.html","url":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/pdf.html","name":"Portable Document Format (PDF)","inDefinedTermSet":{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html#dictionary"},"isPartOf":{"@id":"https:\/\/www.exakat.io\/"},"datePublished":"Thu, 17 Dec 2026 11:11:31 +0000","dateModified":"Thu, 17 Dec 2026 11:11:31 +0000","description":"PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system","inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/pdf.html"]}],"alternateName":["portable-document-format"],"keywords":["format","acronym","document"],"skos:related":[{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/image.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/jpg.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/png.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/plain-text.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/rich-text.html"},{"@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/template.html"}],"citation":[{"@type":"CreativeWork","name":"Documentation","url":"https:\/\/en.wikipedia.org\/wiki\/PDF"},{"@type":"CreativeWork","name":"Generate PDFs with PHP: The Best 5 Libraries Compared","url":"https:\/\/docupotion.com\/blog\/generate-pdf-php"}]},{"@type":"DefinedTermSet","@id":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html#dictionary","name":"The PHP Dictionary","alternateName":"PHP Dictionary","description":"A dictionary of PHP terms, keywords, functions, concepts and jargon.","url":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html","inLanguage":"en","version":"1.1.42","creator":{"@type":"Organization","name":"Exakat","url":"https:\/\/www.exakat.io\/"}},{"@type":"WebSite","@id":"https:\/\/www.exakat.io\/","url":"https:\/\/www.exakat.io\/","name":"Exakat","description":"Smart PHP static analysis","inLanguage":"en-US"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"The PHP Dictionary","item":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index.html"},{"@type":"ListItem","position":2,"name":"Index","item":"https:\/\/php-dictionary.readthedocs.io\/en\/latest\/index\/index.html"},{"@type":"ListItem","position":3,"name":"pdf"}]}]}</script>
 ```php
 <?php
 
-// Using Dompdf to generate a PDF from HTML
-use Dompdf\Dompdf;
-
-$dompdf = new Dompdf();
-$dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');
-$dompdf->setPaper('A4', 'portrait');
-$dompdf->render();
-
-// Output to browser
-$dompdf->stream('document.pdf', ['Attachment' => false]);
+    // Using Dompdf to generate a PDF from HTML
+    use Dompdf\Dompdf;
+    
+    $dompdf = new Dompdf();
+    $dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');
+    $dompdf->setPaper('A4', 'portrait');
+    $dompdf->render();
+    
+    // Output to browser
+    $dompdf->stream('document.pdf', ['Attachment' => false]);
 
 ?>
 ```
@@ -29,10 +29,20 @@ $dompdf->stream('document.pdf', ['Attachment' => false]);
 
 + [Generate PDFs with PHP: The Best 5 Libraries Compared](https://docupotion.com/blog/generate-pdf-php)
 
+## Composer packages
+
++ [dompdf/dompdf](https://packagist.org/packages/dompdf/dompdf)
++ [tecnickcom/tcpdf](https://packagist.org/packages/tecnickcom/tcpdf)
++ [mpdf/mpdf](https://packagist.org/packages/mpdf/mpdf)
+
+## PHP extensions
+
++ [haru](https://www.php.net/haru)
+
 ## Related
 
 + [Image](image.html)
-+ [JPEG](jpg.html)
++ [Joint Photographic Experts Group (JPEG)](jpg.html)
 + [Portable Network Graphics (PNG)](png.html)
 + [Plain Text](plain-text.html)
 + [Rich Text](rich-text.html)

@@ -1,5 +1,5 @@
 [book]
-title = "The PHP dictionary - 1.1.41"
+title = "The PHP dictionary - 1.1.42"
 authors = ["Damien Seguy"]
 language = "en"
 
@@ -30,6 +30,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/__callstatic.ini.html" = "/en/latest/index/__callstatic.html"
 "/dictionary/__class__.ini.html" = "/en/latest/index/__class__.html"
 "/dictionary/__clone.ini.html" = "/en/latest/index/__clone.html"
+"/dictionary/__compiler_halt_offset__.ini.html" = "/en/latest/index/__compiler_halt_offset__.html"
 "/dictionary/__debuginfo.ini.html" = "/en/latest/index/__debuginfo.html"
 "/dictionary/__dir__.ini.html" = "/en/latest/index/__dir__.html"
 "/dictionary/__file__.ini.html" = "/en/latest/index/__file__.html"
@@ -40,6 +41,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/__isset.ini.html" = "/en/latest/index/__isset.html"
 "/dictionary/__line__.ini.html" = "/en/latest/index/__line__.html"
 "/dictionary/__method__.ini.html" = "/en/latest/index/__method__.html"
+"/dictionary/__namespace__.ini.html" = "/en/latest/index/__namespace__.html"
 "/dictionary/__serialize.ini.html" = "/en/latest/index/__serialize.html"
 "/dictionary/__set.ini.html" = "/en/latest/index/__set.html"
 "/dictionary/__set_state.ini.html" = "/en/latest/index/__set_state.html"
@@ -1045,6 +1047,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/llm.ini.html" = "/en/latest/index/llm.html"
 "/dictionary/load-balancer.ini.html" = "/en/latest/index/load-balancer.html"
 "/dictionary/local-file-inclusion.ini.html" = "/en/latest/index/local-file-inclusion.html"
+"/dictionary/local-first.ini.html" = "/en/latest/index/local-first.html"
 "/dictionary/local-variable.ini.html" = "/en/latest/index/local-variable.html"
 "/dictionary/local.ini.html" = "/en/latest/index/local.html"
 "/dictionary/locale.ini.html" = "/en/latest/index/locale.html"
@@ -1213,6 +1216,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/not.ini.html" = "/en/latest/index/not.html"
 "/dictionary/notice.ini.html" = "/en/latest/index/notice.html"
 "/dictionary/nowdoc.ini.html" = "/en/latest/index/nowdoc.html"
+"/dictionary/nts.ini.html" = "/en/latest/index/nts.html"
 "/dictionary/null-byte.ini.html" = "/en/latest/index/null-byte.html"
 "/dictionary/null.ini.html" = "/en/latest/index/null.html"
 "/dictionary/nullable.ini.html" = "/en/latest/index/nullable.html"
@@ -1299,6 +1303,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/packagist.ini.html" = "/en/latest/index/packagist.html"
 "/dictionary/pagination.ini.html" = "/en/latest/index/pagination.html"
 "/dictionary/pair.ini.html" = "/en/latest/index/pair.html"
+"/dictionary/pam.ini.html" = "/en/latest/index/pam.html"
 "/dictionary/paradigm.ini.html" = "/en/latest/index/paradigm.html"
 "/dictionary/parallel.ini.html" = "/en/latest/index/parallel.html"
 "/dictionary/parameter-removal.ini.html" = "/en/latest/index/parameter-removal.html"
@@ -1390,6 +1395,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/plus.ini.html" = "/en/latest/index/plus.html"
 "/dictionary/png.ini.html" = "/en/latest/index/png.html"
 "/dictionary/pointer.ini.html" = "/en/latest/index/pointer.html"
+"/dictionary/poison.ini.html" = "/en/latest/index/poison.html"
 "/dictionary/poisoned-pipeline-execution.ini.html" = "/en/latest/index/poisoned-pipeline-execution.html"
 "/dictionary/poll-api.ini.html" = "/en/latest/index/poll-api.html"
 "/dictionary/polling.ini.html" = "/en/latest/index/polling.html"
@@ -1406,6 +1412,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/posix.ini.html" = "/en/latest/index/posix.html"
 "/dictionary/post-increment.ini.html" = "/en/latest/index/post-increment.html"
 "/dictionary/pound.ini.html" = "/en/latest/index/pound.html"
+"/dictionary/pqc.ini.html" = "/en/latest/index/pqc.html"
 "/dictionary/pr.ini.html" = "/en/latest/index/pr.html"
 "/dictionary/pre-increment.ini.html" = "/en/latest/index/pre-increment.html"
 "/dictionary/precedence.ini.html" = "/en/latest/index/precedence.html"
@@ -1579,6 +1586,7 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/scaffolding.ini.html" = "/en/latest/index/scaffolding.html"
 "/dictionary/scalar-type.ini.html" = "/en/latest/index/scalar-type.html"
 "/dictionary/scaling.ini.html" = "/en/latest/index/scaling.html"
+"/dictionary/scandir.ini.html" = "/en/latest/index/scandir.html"
 "/dictionary/schema.ini.html" = "/en/latest/index/schema.html"
 "/dictionary/scheme.ini.html" = "/en/latest/index/scheme.html"
 "/dictionary/scope-resolution-operator.ini.html" = "/en/latest/index/scope-resolution-operator.html"
@@ -1678,6 +1686,9 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/socket-ext.ini.html" = "/en/latest/index/socket-ext.html"
 "/dictionary/socket.ini.html" = "/en/latest/index/socket.html"
 "/dictionary/soft-delete.ini.html" = "/en/latest/index/soft-delete.html"
+"/dictionary/soft-dependency.ini.html" = "/en/latest/index/soft-dependency.html"
+"/dictionary/soft-error.ini.html" = "/en/latest/index/soft-error.html"
+"/dictionary/soft-link.ini.html" = "/en/latest/index/soft-link.html"
 "/dictionary/software-transactional-memory.ini.html" = "/en/latest/index/software-transactional-memory.html"
 "/dictionary/solid.ini.html" = "/en/latest/index/solid.html"
 "/dictionary/sort.ini.html" = "/en/latest/index/sort.html"
@@ -2035,8 +2046,52 @@ site-url = "https://php-dictionary.readthedocs.io/en/latest/"
 "/dictionary/zip.ini.html" = "/en/latest/index/zip.html"
 "/dictionary/zlib.ini.html" = "/en/latest/index/zlib.html"
 "/dictionary/zombie-code.ini.html" = "/en/latest/index/zombie-code.html"
+"/dictionary/zts.ini.html" = "/en/latest/index/zts.html"
 "/dictionary/zval.ini.html" = "/en/latest/index/zval.html"
 #[output.html.redirect]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
