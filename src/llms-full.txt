@@ -1343,22 +1343,6 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/__wakeup.html
 
 ---
 
-## ABI (Application Binary Interface)
-
-An ABI, or application binary interface, is the low-level contract between compiled pieces of code. It defines calling conventions, data layout and struct sizes, exported symbol names, and how values are passed between a caller and a callee. Code compiled against one ABI cannot be loaded safely against another.
-
-For PHP extensions, the ABI depends on the PHP version, the build (thread-safe ZTS or non-thread-safe NTS, debug or release) and the platform. A compiled extension, such as one installed through PIE, must match the PHP build it loads into, or PHP will refuse to load it or crash.
-
-An API, by contrast, is the source-level contract. Source code can keep compiling against an unchanged API while the ABI breaks, which is why extensions are rebuilt for each PHP version.
-
-Related: ZTS (Zend Thread Safety), NTS (Non-Thread-Safe), Extensions, PHP Installer For Extensions (PIE)
-
-Documentation: https://en.wikipedia.org/wiki/Application_binary_interface
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/abi.html
-
----
-
 ## abs()
 
 ``abs()`` calculates the absolute value of a number. It is the value itself, when the number is positive or zero, and it is the opposite of the number when the number is negative.
@@ -1747,7 +1731,7 @@ Accountability may take several shapes:
 + Code reviews.
 
 
-Related: RACI Model (RACI), Audit, Compliance, Responsability, Audit Trail
+Related: RACI Model, Audit, Compliance, Responsability, Audit Trail
 
 Documentation: https://niksilver.com/2026/02/17/accountability-responsibility-and-reviewing-code/
 
@@ -2077,7 +2061,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/algebraic-data-type.h
 
 An algorithm is a step-by-step procedure or set of rules designed to perform a specific task or solve a particular problem. Algorithms are the foundation of computer science and programming, as they provide a clear, logical sequence of operations to achieve a desired outcome.
 
-Related: Workflow, Argon2, Bloom Filter, Finite State Machine (FSM), Heuristics, Cryptography, Big-o-notation, Hash-based Message Autentication Code (HMAC), Logarithm, Swap, Machine Learning
+Related: Workflow, Argon2, Bloom Filter, Finite State Machine (FSM), Heuristics, Cryptography, Big-o-notation, HMAC, Logarithm, Swap, Machine Learning
 
 Documentation: https://en.wikipedia.org/wiki/Algorithm
 
@@ -2885,7 +2869,7 @@ if ($statusCode === 200) {
 ?>
 ```
 
-Related: REST API, GraphQL, Simple Object Access Protocol (SOAP), Remote Procedure Call (RPC), gRPC (Google Remote Procedure Call), Library, Swagger, Web Real-Time Communication (WebRTC), Wrapper Pattern, Application, Headless, Model Context Protocol (MCP), OAuth, Progressive Web App (PWA), Search Engine, Bearer Token, Open Data, Service Mesh, Third-Party API
+Related: REST API, GraphQL, Simple Object Access Protocol (SOAP), Remote Procedure Call (RPC), gRPC (Google Remote Procedure Call), Library, Swagger, Web Real-Time Communication (WebRTC), Wrapper Pattern, Application, Headless, Model Context Protocol (MCP), OAuth, Progressive Web App, Search Engine, Bearer Token, Open Data, Service Mesh, Third-Party API
 
 Documentation: https://en.wikipedia.org/wiki/API
 
@@ -5424,7 +5408,7 @@ An audit is a systematic, independent, and documented process for obtaining evid
 
 Audits are conducted to verify compliance, accuracy, reliability, and integrity in various contexts, including finance, security, quality management, and software development.
 
-Related: Audit Trail, Standard, Accountability, Compliance, Open Web Application Security Project (OWASP), Static Code Analysis (SCA), Code Inventory
+Related: Audit Trail, Standard, Accountability, Compliance, OWASP, Static Code Analysis (SCA), Code Inventory
 
 Documentation: https://en.wikipedia.org/wiki/Software_audit_review
 
@@ -5512,7 +5496,7 @@ Auto-increment values are not guaranteed to be gap-free: a rolled-back transacti
 ?>
 ```
 
-Related: Primary Key (PK), Surrogate Key, Unique Identifier, Sqids, Insecure Direct Object Reference (IDOR), Sequence, Database
+Related: Primary Key, Surrogate Key, Unique Identifier, Sqids, Insecure Direct Object Reference (IDOR), Sequence, Database
 
 Documentation: https://en.wikipedia.org/wiki/Surrogate_key#Realization_using_a_special-purpose_column
 
@@ -6284,7 +6268,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/base.html
 ?>
 ```
 
-Related: UUencode Encoding, Base, php://filter, RSA (RSA)
+Related: UUencode Encoding, Base, php://filter, RSA
 
 Documentation: https://www.php.net/manual/en/function.base64-encode.php
 
@@ -7314,7 +7298,7 @@ Broken access control is a category, rather than a single flaw: ``IDOR`` and ``B
 ?>
 ```
 
-Related: Authorize, Access Control List (ACL), Role Based Access Control (RBAC), Insecure Direct Object Reference (IDOR), Broken Object Level Authorization (BOLA), Vulnerability, Open Web Application Security Project (OWASP), Permission
+Related: Authorize, Access Control List (ACL), Role Based Access Control (RBAC), Insecure Direct Object Reference (IDOR), Broken Object Level Authorization (BOLA), Vulnerability, OWASP, Permission
 
 Documentation: https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/
 
@@ -8720,7 +8704,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/chaining.html
 
 ---
 
-## Change Data Capture (CDC)
+## Change Data Capture
 
 Change Data Capture, or CDC, is a pattern that tracks and records row-level changes in a database, such as inserts, updates, and deletes, and makes them available to other systems in near real-time.
 
@@ -8805,7 +8789,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/character.html
 
 A cheat sheet is a concise, condensed reference document that summarizes the essential syntax, commands, or rules of a language, tool, or process on a single page or a short list, meant to be scanned quickly rather than read start to finish like a manual. Unlike full documentation, which aims to be complete and explain the reasoning behind each feature, a cheat sheet deliberately leaves out context and edge cases to keep only what a reader is most likely to need to look up in the moment, often organized as tables, short code snippets, or bullet lists grouped by topic. In the PHP and web security world, the OWASP Cheat Sheet Series is a widely cited example, offering focused, actionable guidance on specific vulnerability classes, such as cross-site scripting, injection, or insecure direct object references, and it is referenced throughout this dictionary as further reading for exactly that reason. Cheat sheets are useful both for newcomers getting oriented in an unfamiliar language or tool and for experienced developers who need a fast reminder of syntax or a checklist they do not use often enough to memorize.
 
-Related: Documentation, References, Open Web Application Security Project (OWASP)
+Related: Documentation, References, OWASP
 
 Documentation: https://en.wikipedia.org/wiki/Cheat_sheet
 
@@ -8879,7 +8863,7 @@ Since a lot of these operations a executed one after the other, they are called 
 
 Continuous integration is a building block for continuous delivery. This extended notion also include the automated release in production of the code.
 
-Related: Pipeline, Release, Revision, Continuous Delivery (CD), Analysis, DevOps, Metrics, Task Runner, Test, Tool, Artifact, Poisoned Pipeline Execution (PPE), Test Framework, Build, Git Hook, Makefile, Regression, Test-Driven Development, PHPStan, Psalm, Static Code Analysis (SCA), Test Impact Analysis (TIA)
+Related: Pipeline, Release, Revision, Continuous Delivery (CD), Analysis, DevOps, Metrics, Task Runner, Test, Tool, Artifact, Poisoned Pipeline Execution (PPE), Test Framework, Build, Git Hook, Makefile, Regression, Test-Driven Development, PHPStan, Psalm, Static Code Analysis (SCA), Test Impact Analysis
 
 Documentation: https://en.wikipedia.org/wiki/Continuous_integration
 
@@ -8938,20 +8922,6 @@ Related: Garbage Collection, References, Memory Leak, Memory, Weak References
 Documentation: https://en.wikipedia.org/wiki/Circular_reference
 
 URL: https://php-dictionary.readthedocs.io/en/latest/index/circular-reference.html
-
----
-
-## CISA
-
-CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency responsible for cybersecurity and critical infrastructure protection. It publishes security advisories and guidance, and it runs the Known Exploited Vulnerabilities (KEV) catalogue, a list of CVEs confirmed to be actively exploited in the wild.
-
-A CVE added to the KEV catalogue is a signal that it should be patched first. US federal agencies are required to remediate KEV entries within set deadlines.
-
-Related: Common Vulnerabilities And Exposures (CVE), Vulnerability, Security
-
-Documentation: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/cisa.html
 
 ---
 
@@ -11169,7 +11139,7 @@ Composer install and update packages, which are stored on the packagist website.
 
 Composer is the work of ``Jordi Boggiano`` and ``Nils Adermann``.
 
-Related: composer\.json, composer\.lock, Packagist, Dependency, PHP Extension and Application Repository (PEAR), PHP Installer For Extensions (PIE), Supply Chain, Library, Package Manager, Proprietary Source, Tool, Marketplace, Build, Git Hook, Greenfield, Makefile
+Related: composer\.json, composer\.lock, Packagist, Dependency, PEAR, PHP Installer For Extensions (PIE), Supply Chain, Library, Package Manager, Proprietary Source, Tool, Marketplace, Build, Git Hook, Greenfield, Makefile
 
 Documentation: https://getcomposer.org/
 
@@ -12242,7 +12212,7 @@ PHP's own development process goes through RFCs voted on by internals contributo
 ?>
 ```
 
-Related: Open Source, git, Pull Request (PR), PHP Request for comments (PHP RFC), Community
+Related: Open Source, git, Pull Request (PR), PHP RFC, Community
 
 Documentation: https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project
 
@@ -13020,7 +12990,7 @@ PHP include native cryptographic features, like ``hash()`` and ``crypt()``, and 
 ?>
 ```
 
-Related: libsodium, Message Digest Algorithm 5 (MD5), OpenSSL, Weak Cryptography, Algorithm, Asymmetric Cryptography, Random, Secret, Hash-based Message Autentication Code (HMAC), One-Time Password (OTP), Privacy, Random\CryptoSafeEngine, Hashing, Message Digest, PRNG, Pseudonymisation
+Related: libsodium, Message Digest Algorithm 5 (MD5), OpenSSL, Weak Cryptography, Algorithm, Asymmetric Cryptography, Random, Secret, HMAC, One-Time Password (OTP), Privacy, Random\CryptoSafeEngine, Hashing, Message Digest, PRNG, Pseudonymisation
 
 Documentation: https://www.php.net/manual/en/refs.crypto.php
 
@@ -13157,7 +13127,7 @@ Web CTF challenges frequently involve PHP applications with intentional vulnerab
 
 CTFs are used for learning, hiring, and security research. They are legal and controlled environments for practising offensive techniques that would be illegal on real targets.
 
-Related: Security, Penetration Test, Vulnerability, Type Juggling, Eval(), Local File Inclusion, Insecure Deserialization, Code Injection, Open Web Application Security Project (OWASP)
+Related: Security, Penetration Test, Vulnerability, Type Juggling, Eval(), Local File Inclusion, Insecure Deserialization, Code Injection, OWASP
 
 Documentation: https://en.wikipedia.org/wiki/Capture_the_flag_(cybersecurity)
 
@@ -13221,7 +13191,7 @@ fclose($fp);
 ?>
 ```
 
-Related: Webscraping, Handle, Egress Filtering, Internet Message Access Protocol (IMAP), Server-Side Request Forgery (SSRF), Timeout
+Related: Webscraping, Handle, Egress Filtering, IMAP, Server-Side Request Forgery (SSRF), Timeout
 
 Documentation: https://www.php.net/manual/en/book.curl.php
 
@@ -13781,7 +13751,7 @@ The database differs from the dataset by the query mechanism.
 
 The database may be managed by a server, though it is not necessary.
 
-Related: Dataset, Normalisation, Vector Database, SQL Database, Nosql Database, Key-value Stores, XML Database, Connexion Persistence, Database Abstraction Layer (DBA) Extension, Framework, Schema, Application Server, Permission, PostgreSQL, Rollback, Search Engine, Atomic Operation, Column Database, Data Source Name (DSN), Transaction, Unique Identifier, Database Commit, Document Database, Handle, Migration, Foreign Key (FK), Referential Integrity, mysqli, Oracle, Change Data Capture (CDC), Index For SQL, Latency, Shared Database, Universally Unique Lexicographically Sortable Identifier (ULID), Auto-Increment, Extract, Transform, Load (ETL), MongoDB, Primary Key (PK), Soft Delete, Stored XSS, Surrogate Key, Data Lake, Flat File, Massively Parallel Processing Database (MPP), Streaming Database
+Related: Dataset, Normalisation, Vector Database, SQL Database, Nosql Database, Key-value Stores, XML Database, Connexion Persistence, Database Abstraction Layer (DBA) Extension, Framework, Schema, Application Server, Permission, PostgreSQL, Rollback, Search Engine, Atomic Operation, Column Database, Data Source Name (DSN), Transaction, Unique Identifier, Database Commit, Document Database, Handle, Migration, Foreign Key (FK), Referential Integrity, mysqli, Oracle, Change Data Capture, Index For SQL, Latency, Shared Database, Universally Unique Lexicographically Sortable Identifier (ULID), Auto-Increment, Extract, Transform, Load (ETL), MongoDB, Primary Key, Soft Delete, Stored XSS, Surrogate Key
 
 Documentation: https://en.wikipedia.org/wiki/Database
 
@@ -15344,7 +15314,7 @@ Common design patterns:
 
 Design patterns are not dedicated to PHP, though most of them do apply to PHP.
 
-Related: Best Practices, Observer Design Pattern, Singleton, Design Pattern Wrapper, Clean Architecture, Clean Code, Component, Registry, Facade, Proxy Class, Snapshot, Specification, Command, Decorator Pattern, God Object, Keep It Simple, Stupid (KISS), Middleware Pattern, Observer Pattern
+Related: Best Practices, Observer Design Pattern, Singleton, Design Pattern Wrapper, Clean Architecture, Clean Code, Component, Registry, Facade, Proxy Class, Snapshot, Specification, Command, Decorator Pattern, God Object, KISS, Middleware Pattern, Observer Pattern
 
 Documentation: https://en.wikipedia.org/wiki/Software_design_pattern
 
@@ -16140,7 +16110,7 @@ DNS is essential for the functioning of the internet, as it allows users to acce
 DNS requires the configuration of various records, with different types: ``A``, ``AAAA``, ``CNAME``, ``MX``, ``TXT``.
 
 
-Related: Internet Protocol (IP), Domain Name, Domain, Request For Comments (RFC)
+Related: Internet Protocol (IP), Domain Name, Domain, RFC
 
 Documentation: https://en.wikipedia.org/wiki/Domain_Name_System
 
@@ -16848,7 +16818,7 @@ The concept was coined in Andy Hunt and Dave Thomas's book ``The Pragmatic Progr
 
 This principle is also known as Duplication Is Evil, or DIE. Its nemesis is ``WET``. It means write everything twice.
 
-Related: Write Everything Twice (WET), SOLID, Centralization, Keep It Simple, Stupid (KISS), Tech Island, You Are Not Going To Need It (YAGNI)
+Related: Write Everything Twice (WET), SOLID, Centralization, KISS, Tech Island, You Are Not Going To Need It (YAGNI)
 
 Documentation: https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
 
@@ -16871,7 +16841,7 @@ In particular, it provides the following structures:
 + Set
 + Stack
 + Queue
-+ ``PriorityQueue``.
++ PriorityQueue.
 
 ```php
 <?php
@@ -16896,14 +16866,14 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/ds.html
 
 ## Data Source Name (DSN)
 
-A ``DSN`` is a string that describes a database location and access. 
+A DSN is a string that describes a database location and access. 
 
 The format of a DSN is usually specified by the target database. For example: 
 
-+ MySQL: ``mysql:host=localhost;dbname=test``
-+ Oracle: ``oci:dbname=//localhost:1521/mydb``
-+ PostgreSQL: ``pgsql:host=localhost;port=5432;dbname=testdb;user=yes;password=mypass``
-+ SQLite: ``sqlite:/opt/databases/mydb.sq3``
++ MySQL: 'mysql:host=localhost;dbname=test'
++ Oracle: 'oci:dbname=//localhost:1521/mydb'
++ PostgreSQL: 'pgsql:host=localhost;port=5432;dbname=testdb;user=bruce;password=mypass'
++ SQLite: 'sqlite:/opt/databases/mydb.sq3'
 
 DSN is closely related to the PDO extension.
 
@@ -17397,7 +17367,7 @@ The letter ``e``, or ``E``, plays several distinct roles:
 
 + Floating number format: ``e`` is used as part of a float literal to denote a power of 10. ``1.5e3`` means ``1.5 × 10³ = 1500``, and ``7E-10`` means ``7 × 10⁻¹⁰``. The letter is case-insensitive in this context. It is not an operator; it is part of the numeric syntax
 + Exponential constant: ``M_E`` is a PHP predefined math constant equal to Euler's number ``e ≈ 2.718281828459045``. It is the base of the natural logarithm, and satisfies ``log(M_E) === 1``. The function ``exp(1)`` also returns this value, although floating-point rounding means ``exp(1) === M_E`` may evaluate to ``false``
-+ Euler constant: ``M_EULER`` is a distinct PHP constant, equal to the Euler constant ``γ ≈ 0.5772156649015329``. It is also called ``Euler``-``Mascheroni``, or gamma. It should not be confused with ``M_E``
++ Euler constant: ``M_EULER`` is a distinct PHP constant, equal to the Euler constant ``γ ≈ 0.5772156649015329``. It is also called Euler-Mascheroni, or gamma. It should not be confused with ``M_E``
 + Error constant prefix: all PHP error level constants start with ``E_``: ``E_ERROR``, ``E_WARNING``, ``E_NOTICE``, ``E_DEPRECATED``, ``E_ALL``, and others. They are used with ``error_reporting()`` and combined with bitwise operators
 + Escape sequence for escape character: in double-quoted strings and heredocs, ``\e`` is the escape sequence for the ESC character, ASCII 27, ``0x1B``. It is used in ANSI terminal escape codes.
 
@@ -17561,9 +17531,9 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/edge-case.html
 
 Edge computing, also called compute at the edge, is a distributed computing paradigm that processes data at or near the source: at the network edge, close to the user or device, rather than routing all computation to a centralised data centre. The goal is to reduce latency, bandwidth consumption, and round-trip time.
 
-In web development, the edge typically refers to CDN Points of Presence, ``PoPs``, distributed globally. Logic executed at the edge runs within milliseconds of the end user, avoiding the latency of a transatlantic round trip to an origin server.
+In web development, the edge typically refers to CDN Points of Presence, PoPs, distributed globally. Logic executed at the edge runs within milliseconds of the end user, avoiding the latency of a transatlantic round trip to an origin server.
 
-PHP at the edge is an emerging area. Cloudflare Workers do not natively support PHP, but experimental projects explore WebAssembly-compiled PHP. FrankenPHP supports edge-style persistent workers. ``AWS Lambda@Edge`` runs serverless functions at ``CloudFront PoPs``, and ``Bref`` enables PHP on Lambda.
+PHP at the edge is an emerging area. Cloudflare Workers do not natively support PHP, but experimental projects explore WebAssembly-compiled PHP. FrankenPHP supports edge-style persistent workers. AWS Lambda@Edge runs serverless functions at CloudFront PoPs, and Bref enables PHP on Lambda.
 
 Common edge use cases: ``A/B testing``, personalisation headers, authentication token validation, geo-routing, bot detection, and serving cached responses without hitting the origin.
 
@@ -17610,7 +17580,7 @@ Edge-triggered is an I/O notification mode where the system notifies a watcher o
 
 This is the opposite of level-triggered mode: a level-triggered watcher fires on every poll cycle as long as data is available, while an edge-triggered watcher fires exactly once per new arrival. As a consequence, edge-triggered handlers must drain the buffer completely on each notification, or they risk never being notified about the remaining data.
 
-Edge-triggered mode reduces spurious wake-ups and is more efficient under high throughput, but it demands careful implementation. It maps to ``EPOLLET`` in the Linux ``epoll`` API and to ``EV_CLEAR`` in BSD ``kqueue``.
+Edge-triggered mode reduces spurious wake-ups and is more efficient under high throughput, but it demands careful implementation. It maps to ``EPOLLET`` in the Linux epoll API and to ``EV_CLEAR`` in BSD kqueue.
 
 In the future version 8.6, the ``Io\Poll`` API exposes edge-triggered behaviour through the ``Event::EdgeTriggered`` enum case, which can be combined with ``Event::Read`` or ``Event::Write`` when adding a watcher to a ``Context``.
 
@@ -17679,9 +17649,9 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/egress-filtering.html
 
 ## Elephpant
 
-The elephpant is the generic name for the unofficial logo of PHP. It was designed by ``Vincent Pontier``. 
+The elephpant is the generic name for the unofficial logo of PHP. It was designed by Vincent Pontier. 
 
-Later, it was transformed into a cute plush toy by ``Damien Seguy``.
+Later, it was transformed into a cute plush toy by Damien Seguy.
 
 The name elePHPant is a neologism, and is characteristic of the PHP community. The extra P in the word elephant makes the name of PHP appear, while turning the word into a tongue-twister.
 
@@ -17966,7 +17936,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/encoding-text.html
 
 Encoding is a generic term, and is used in different places:
 
-+ Text encoding, for manipulations with ``iconv`` or ``mbstring``
++ Text encoding, for manipulations with iconv or mbstring
 + Declare encoding, with the declare keyword
 + HTTP encoding, for input and output operations
 
@@ -17982,9 +17952,10 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/encoding.html
 
 ## End To End Test
 
-End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective. End to end testing is simulating real user interactions through the actual user interface, hitting real servers and databases.
+End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective. End to end testing is simulating real user interactions through the actual UI, hitting real servers and databases.
 
-End to end tests are critical to ensure a smooth experience for the user. They also require a duplication of the server environment, and they include the user's scope, that may have high variability. End to end tests should be covering the most critical paths, not hundreds, as they're slow and fragile.
+End to end tests are critical to ensure a smooth experience for the user. They also require a duplication of the server environment, and they include the user's scope, that may have high variability. E2E tests should be covering the most critical paths, not hundreds, as they're slow and fragile.
+
 
 Related: Test, Integration Test, Unit Test
 
@@ -18002,7 +17973,7 @@ It is also called the php binary, or the PHP executable, although these names re
 
 The PHP engine is sometimes considered as a virtual machine.
 
-Related: PHP Request for comments (PHP RFC), User Operations For Zend (UOPZ), Zend Engine, Virtual Machine (VM), __halt_compiler(), Core, Opcode, PHP Extensions, Segmentation Fault, Virtual Machine (VM), Assertions, Dynamic Loading, Extensions, Fibers, Garbage Collection, PHP Handlers, Just In Time (JIT), Output Buffering
+Related: PHP RFC, User Operations For Zend (UOPZ), Zend Engine, Virtual Machine (VM), __halt_compiler(), Core, Opcode, PHP Extensions, Segmentation Fault, Virtual Machine (VM), Assertions, Dynamic Loading, Extensions, Fibers, Garbage Collection, PHP Handlers, Just In Time (JIT), Output Buffering
 
 Documentation: https://www.php.net/manual/en/install.general.php
 
@@ -18691,7 +18662,7 @@ A variant, ELT, for Extract, Load, Transform, loads raw data first and transform
 ?>
 ```
 
-Related: Migration, Database, Referential Integrity, Foreign Key (FK), Pipeline, Silent Behavior, Validation, Data Lake, Data Lakehouse, Data Warehouse, Massively Parallel Processing Database (MPP)
+Related: Migration, Database, Referential Integrity, Foreign Key (FK), Pipeline, Silent Behavior, Validation
 
 Documentation: https://en.wikipedia.org/wiki/Extract,_transform,_load
 
@@ -18733,7 +18704,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/eval.html
 
 Event-driven programming is a programming paradigm that focuses on the flow of a program's execution being determined by events or actions that occur, rather than following a strictly sequential, procedural path. In event-driven programming, the program responds to events generated by external factors, such as user interactions, sensor inputs, or messages from other software components. Events can trigger specific functions or pieces of code to execute in response.
 
-Related: Event Loop, Listener, Message Bus, Polling, Pub/Sub, Event Storming, Change Data Capture (CDC), Compensation Logic, Edge Triggered, Event Streaming, Function-as-a-Service (FaaS), Shared Database, Webhook, Hook, RdKafka, ReactPHP, Streaming Database
+Related: Event Loop, Listener, Message Bus, Polling, Pub/Sub, Event Storming, Change Data Capture, Compensation Logic, Edge Triggered, Event Streaming, Function-as-a-Service (FaaS), Shared Database, Webhook, Hook, RdKafka, ReactPHP, Streaming Database
 
 Documentation: https://en.wikipedia.org/wiki/Event-driven_architecture
 
@@ -18855,7 +18826,7 @@ Event sourcing emphasize on decoupled side effects. Different parts of the syste
 
 Event sourcing pairs naturally with CQRS. The event stream is the write side; it relies on optimized read models, also called projections, and processes those events separately.
 
-Related: Event Storming, Audit Trail, Command Query Responsibility Segregation (CQRS), Side Effect, Time Travel, Message Bus, Snapshot, Change Data Capture (CDC), Compensation Logic, Distributed Transactions, Event Replay, Event Store, Event Streaming, Eventual Consistency, Replay, Rich Domain Model
+Related: Event Storming, Audit Trail, Command Query Responsibility Segregation (CQRS), Side Effect, Time Travel, Message Bus, Snapshot, Change Data Capture, Compensation Logic, Distributed Transactions, Event Replay, Event Store, Event Streaming, Eventual Consistency, Replay, Rich Domain Model
 
 Documentation: https://martinfowler.com/eaaDev/EventSourcing.html
 
@@ -19797,7 +19768,7 @@ Extensions are a custom way to add features to software. Extension is a very gen
 + PHP extensions
 + Extensions, as a concept.
 
-Related: Directives, Library Loading, Module, PHP Extension C Library (PECL), PHP Installer For Extensions (PIE), Core, Dynamic Loading, Embed, PHP Engine, Foreign Function Interface (FFI), Readline, filter, gettext Extension, mysqli, ABI (Application Binary Interface), Inline Assembly, Installation, Keymap
+Related: Directives, Library Loading, Module, PHP Extension C Library (PECL), PHP Installer For Extensions (PIE), Core, Dynamic Loading, Embed, PHP Engine, Foreign Function Interface (FFI), Readline, filter, gettext Extension, mysqli
 
 Documentation: https://www.php.net/manual/en/extensions.php
 
@@ -22023,7 +21994,7 @@ PHP supports FTP and FTPS, through the ext/ftp extension, the ext/curl extension
 ?>
 ```
 
-Related: Wrapper, File Transfer Protocol Secure (FTPS), Connection, Request For Comments (RFC)
+Related: Wrapper, File Transfer Protocol Secure (FTPS), Connection, RFC
 
 Documentation: https://www.php.net/manual/en/book.ftp.php
 
@@ -22369,7 +22340,7 @@ GD is not the only image library available for PHP: the ``Imagick`` extension, a
 ?>
 ```
 
-Related: Graphics Interchange Format (GIF), imagick, Joint Photographic Experts Group (JPEG), Portable Network Graphics (PNG)
+Related: Graphics Interchange Format (GIF), imagick, JPEG, Portable Network Graphics (PNG)
 
 Documentation: https://www.php.net/manual/en/book.image.php
 
@@ -22918,7 +22889,7 @@ As with the rest of internet, nobody in the community has sorted out the pronunc
 ?>
 ```
 
-Related: Joint Photographic Experts Group (JPEG), Portable Network Graphics (PNG), Image, Graphic Draw (GD), Folklore
+Related: JPEG, Portable Network Graphics (PNG), Image, Graphic Draw (GD), Folklore
 
 Documentation: https://www.php.net/manual/en/function.imagegif.php
 
@@ -23976,7 +23947,7 @@ While the extension ``hash`` only processes hashes, there are other extensions w
 ?>
 ```
 
-Related: hash() Function, Cryptographic Hash, Collection, Array, [], Map, Array Element, Convert, Magic Hash, Secure Hash Algorithm (SHA), Hash #, Argon2, Automatic Index, Dictionary, Data Structure, Pound #, array_column, Cyclic Redundancy Check 32-bit (CRC32), Hash-based Message Autentication Code (HMAC), Password API, Bucket, Hash Comparisons, Single Sign On (SSO), Hash Table, Hashing, Message Digest, Pseudonymisation
+Related: hash() Function, Cryptographic Hash, Collection, Array, [], Map, Array Element, Convert, Magic Hash, Secure Hash Algorithm (SHA), Hash #, Argon2, Automatic Index, Dictionary, Data Structure, Pound #, array_column, Cyclic Redundancy Check 32-bit (CRC32), HMAC, Password API, Bucket, Hash Comparisons, Single Sign On (SSO), Hash Table, Hashing, Message Digest, Pseudonymisation
 
 Documentation: https://www.php.net/manual/en/book.hash.php
 
@@ -24014,7 +23985,7 @@ A common mistake is to compare hashes with ``===``, which is semantically correc
 ?>
 ```
 
-Related: Timing Attack, Hash Comparisons, Cryptographic Hash, Authentication, Cross Site Request Forgery (CSRF), Security, Hash-based Message Autentication Code (HMAC)
+Related: Timing Attack, Hash Comparisons, Cryptographic Hash, Authentication, Cross Site Request Forgery (CSRF), Security, HMAC
 
 Documentation: https://www.php.net/manual/en/function.hash-equals.php
 
@@ -24307,7 +24278,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/higher-kinded-type.ht
 
 ---
 
-## Hash-based Message Autentication Code (HMAC)
+## HMAC
 
 HMAC, short for Hash-based Message Authentication Code, is a mechanism for message authentication using cryptographic hash functions. It combines a secret key with the message to produce a fixed-size digest, providing both data integrity and authenticity.
 
@@ -25534,7 +25505,7 @@ Mitigations include enforcing an authorization check on every request that refer
 ?>
 ```
 
-Related: Authorize, Broken Object Level Authorization (BOLA), Vulnerability, SQL Injection, Open Web Application Security Project (OWASP), Broken Access Control, Indirect Reference Map
+Related: Authorize, Broken Object Level Authorization (BOLA), Vulnerability, SQL Injection, OWASP, Broken Access Control, Indirect Reference Map
 
 URL: https://php-dictionary.readthedocs.io/en/latest/index/idor.html
 
@@ -25688,7 +25659,7 @@ Images may be different things.
 + A Docker image: a pre-packaged snapshot of an application and everything it needs to run.
 
 
-Related: Joint Photographic Experts Group (JPEG), Portable Network Graphics (PNG), Graphics Interchange Format (GIF), Scalable Vector Graphics (SVG), Docker, Docker Image, Docker Container, Portable Document Format (PDF), Image Injection, Lossless, Lossy, Steganography
+Related: JPEG, Portable Network Graphics (PNG), Graphics Interchange Format (GIF), Scalable Vector Graphics (SVG), Docker, Docker Image, Docker Container, PDF, Image Injection, Lossless, Lossy, Steganography
 
 Documentation: https://www.php.net/manual/en/refs.utilspec.image.php
 
@@ -25799,7 +25770,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/imagickpixelexception
 
 ---
 
-## Internet Message Access Protocol (IMAP)
+## IMAP
 
 ``IMAP``, for Internet Message Access Protocol, is a PHP extension that provides functions to connect to mail servers over IMAP, POP3, and NNTP, list and search mailboxes, fetch message headers and bodies, and manage flags such as read, deleted, or flagged.
 
@@ -26947,7 +26918,7 @@ Mitigations include: never deserializing untrusted data with native ``unserializ
 ?>
 ```
 
-Related: Serialization, Unserialization, Object Injection, __wakeup() Method, __unserialize() Method, Attack, Vulnerability, Open Web Application Security Project (OWASP), Security, Pop, Static Application Security Testing (SAST)
+Related: Serialization, Unserialization, Object Injection, __wakeup() Method, __unserialize() Method, Attack, Vulnerability, OWASP, Security, Pop, Static Application Security Testing (SAST)
 
 Documentation: https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection
 
@@ -28191,7 +28162,7 @@ PHP interacts with JavaScript to serve it, or produce specific datasets.
 
 It can also run on the server side using environments like Node.js.
 
-Related: AJAX, CSS, HyperText Markup Language (HTML), Progressive Web App (PWA), Asset, Document Object Model (DOM)
+Related: AJAX, CSS, HyperText Markup Language (HTML), Progressive Web App, Asset, Document Object Model (DOM)
 
 Documentation: https://en.wikipedia.org/wiki/JavaScript
 
@@ -28262,7 +28233,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/jobqueue.html
 
 ---
 
-## Joint Photographic Experts Group (JPEG)
+## JPEG
 
 JPEG, the Joint Photographic Experts Group, is a lossy image compression format widely used for photographs and complex images. It is identified by the file extensions ``.jpg`` and ``.jpeg``.
 
@@ -28273,17 +28244,17 @@ PHP's GD extension handles JPEG images with functions such as ``imagecreatefromj
 ```php
 <?php
 
-    $image = imagecreatefromjpeg('input.jpg');
-    
-    // Resize or manipulate...
-    
-    imagejpeg($image, 'output.jpg', 85); // Save at quality 85
-    imagedestroy($image);
+$image = imagecreatefromjpeg('input.jpg');
+
+// Resize or manipulate...
+
+imagejpeg($image, 'output.jpg', 85); // Save at quality 85
+imagedestroy($image);
 
 ?>
 ```
 
-Related: Graphics Interchange Format (GIF), Portable Network Graphics (PNG), Image, Graphic Draw (GD), Portable Document Format (PDF)
+Related: Graphics Interchange Format (GIF), Portable Network Graphics (PNG), Image, Graphic Draw (GD), PDF
 
 Documentation: https://www.php.net/manual/en/function.imagejpeg.php
 
@@ -28291,7 +28262,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/jpg.html
 
 ---
 
-## JSON for Linking Data (JSON-LD)
+## JSON-LD
 
 JSON-LD, short for JSON for Linking Data, is a W3C standard serialization format for RDF: it lets ordinary JSON, the format most PHP applications already produce and consume, carry linked-data meaning by adding a small number of reserved keywords, most notably @context, which maps the document's plain property names to globally unique URIs, and @id and @type, which identify a resource and its class. Because a JSON-LD document is still syntactically valid JSON, it can be parsed with ``json_decode()`` like any other payload, while tools built for linked data can additionally interpret it as a graph of RDF triples, expand or compact it against different contexts, or convert it to other RDF serializations such as Turtle or N-Quads. The lanthaler/JsonLD library provides a fully conforming JSON-LD processor implementing the official expansion, compaction, flattening, and framing algorithms, plus an object-oriented API for building and querying documents programmatically, and it is commonly paired with libraries like EasyRdf when a full RDF toolchain is needed. Its most common real-world use in web applications is embedding structured data inside a ``<script type="application/ld+json">`` tag so that search engines and other crawlers can understand a page's content, such as a product, an article, or an event, without needing to parse the visible HTML.
 
@@ -28333,7 +28304,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html
 ?>
 ```
 
-Related: Comma Separated Values (CSV), json_decode(), JsonSerializable, Serde, JSON Lines (JSONC), JSON Lines (JSONL), YAML Ain't Markup Language (YAML), Tom's Obvious Minimal Language (TOML), Text, Format, json_encode(), JsonException, Parquet, INI, PostgreSQL, Progressive Web App (PWA), Schema, AJAX, Document Database, JSON Web Token (JWT), Template, Multidimensional Array, Comma, MongoDB, Payload, Protocol Buffers, JSON for Linking Data (JSON-LD), composer\.json, Content-Type Header, Interoperability, Malformed Response Body
+Related: Comma Separated Values (CSV), json_decode(), JsonSerializable, Serde, JSON Lines (JSONC), JSON Lines (JSONL), YAML Ain't Markup Language (YAML), Tom's Obvious Minimal Language (TOML), Text, Format, json_encode(), JsonException, Parquet, INI, PostgreSQL, Progressive Web App, Schema, AJAX, Document Database, JSON Web Token (JWT), Template, Multidimensional Array, Comma, MongoDB, Payload, Protocol Buffers, JSON-LD, composer\.json, Content-Type Header, Interoperability, Malformed Response Body
 
 Documentation: https://www.php.net/json
 
@@ -28362,7 +28333,7 @@ In case an error arise during parsing, a ``null`` value is returned, as the defa
 ?>
 ```
 
-Related: JavaScript Object Notation (JSON), json_encode(), Null, Strpos() Syndrome, ValueError, JSON Lines (JSONC), JSON Lines (JSONL), Parquet, JSON for Linking Data (JSON-LD), Open Data, parse_ini_file(), parse_ini_string()
+Related: JavaScript Object Notation (JSON), json_encode(), Null, Strpos() Syndrome, ValueError, JSON Lines (JSONC), JSON Lines (JSONL), Parquet, JSON-LD, Open Data, parse_ini_file(), parse_ini_string()
 
 Documentation: https://www.php.net/manual/en/function.json-decode.php
 
@@ -28613,7 +28584,7 @@ JWTs are typically handled via libraries such as ``firebase/php-jwt`` or ``lcobu
 ?>
 ```
 
-Related: Authentication, Token, Single Sign On (SSO), Session, JavaScript Object Notation (JSON), Identity, OAuth, Hash-based Message Autentication Code (HMAC)
+Related: Authentication, Token, Single Sign On (SSO), Session, JavaScript Object Notation (JSON), Identity, OAuth, HMAC
 
 Documentation: https://datatracker.ietf.org/doc/html/rfc7519
 
@@ -28690,7 +28661,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/keyword.html
 
 ---
 
-## Keep It Simple, Stupid (KISS)
+## KISS
 
 KISS stands for ``Keep It Simple, Stupid``. It is a design principle that emphasizes the importance of simplicity in system design, development, and problem-solving. The idea is to avoid unnecessary complexity, which can lead to confusion, errors, and inefficiency.
 
@@ -30046,29 +30017,6 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/local-file-inclusion.
 
 ---
 
-## Local-First
-
-Local-first is a software design where the user's device holds the primary copy of the data and the application works on it directly, with no server round-trip needed for reads and writes. A server is used to sync changes between devices when it is available, rather than being the single source of truth. The application keeps working offline, and edits made on several devices are merged afterwards.
-
-Key properties:
-
-+ Reads and writes hit local storage first, so the interface responds without waiting for the network.
-+ The data stays usable offline and survives a server outage.
-+ Changes made on different devices are merged by a sync engine. Conflict-free replicated data types (CRDTs) or explicit conflict rules handle the cases where two devices edit the same record.
-+ The user keeps more control over their data, since a copy lives on their own device.
-
-In a PHP project, the server side is usually a sync endpoint that stores and relays changes between devices, while the local store lives in the browser (IndexedDB, OPFS) or in a desktop app (SQLite). PHP does not run on the device itself, so a PHP-only stack cannot be local-first on its own.
-
-Contrast with a server-first (or cloud-first) design, where the server holds the source of truth and the client is a thin view that needs a connection to work.
-
-Related: Local-First, Architecture
-
-Documentation: https://www.inkandswitch.com/essay/local-first/
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/local-first.html
-
----
-
 ## Local Variable
 
 A local variable is a variable in a method or a function. It is in the local scope, and is not available anywhere else.
@@ -30456,7 +30404,7 @@ PHP's GD extension produces lossy output with ``imagejpeg()``. The optional qual
 ?>
 ```
 
-Related: Lossless, Compression, Joint Photographic Experts Group (JPEG), Image, Encode, Decode
+Related: Lossless, Compression, JPEG, Image, Encode, Decode
 
 Documentation: https://en.wikipedia.org/wiki/Lossy_compression
 
@@ -31643,7 +31591,7 @@ A message queue server is a middleware component or service that facilitates com
 
 Message queues are commonly used in scenarios where components need to communicate and exchange data without requiring immediate responses or direct interaction. This decoupling of components through asynchronous communication offers several advantages, including improved scalability, fault tolerance, and responsiveness.
 
-Related: Jobqueue, Message Bus, Pub/Sub, Queue, Serialization, Change Data Capture (CDC), Distributed Systems, Event Streaming, Fire-and-forget, Internet of Things (IoT)
+Related: Jobqueue, Message Bus, Pub/Sub, Queue, Serialization, Change Data Capture, Distributed Systems, Event Streaming, Fire-and-forget, Internet of Things (IoT)
 
 Documentation: https://en.wikipedia.org/wiki/Message_queue
 
@@ -32625,7 +32573,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/mixin.html
 
 A mobile application runs on a mobile device such as a smartphone or tablet. PHP is not natively compiled to mobile targets, but it can power the backend API consumed by a mobile frontend written in Swift, Kotlin, React Native, or Flutter. Projects like NativePHP also explore packaging PHP as a mobile app. Mobile apps may be native and compiled for a specific OS, web views wrapped in a native shell, or PWA progressive web apps.
 
-Related: Web Application, Desktop Application, REST API, NativePHP, Single Page Application (SPA), Progressive Web App (PWA), Application
+Related: Web Application, Desktop Application, REST API, NativePHP, Single Page Application (SPA), Progressive Web App, Application
 
 Documentation: https://en.wikipedia.org/wiki/Mobile_app
 
@@ -32906,7 +32854,7 @@ Monitoring is the process of observing, tracking, and analyzing the performance,
 
 Monitoring is a proactive practice: it helps teams identify and resolve problems before they impact users or business operations.
 
-Related: Application Performance Management (APM), Telemetry, Log, Trace, Metrics, DevOps, Downtime, Flame Graph, Availability, Quality of Service (QoS), Reliability, Service Level Agreement (SLA), Percentile, Canary Token, Distributed Tracing, The Nines (Availability), Resilience
+Related: Application Performance Management (APM), Telemetry, Log, Trace, Metrics, DevOps, Downtime, Flame Graph, Availability, Quality of Service (QoS), Reliability, Service Level Agreement (SLA), Percentile
 
 Documentation: https://en.wikipedia.org/wiki/Monitoring
 
@@ -34928,33 +34876,6 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/nowdoc.html
 
 ---
 
-## NTS (Non-Thread-Safe)
-
-NTS, for Non-Thread-Safe, is a build of PHP compiled without the thread-safety layer. It assumes that one request runs in one process or one thread at a time, so it keeps its interpreter state in plain global variables. It is the usual build for the CLI, for PHP-FPM and for prefork Apache.
-
-Key points:
-
-+ The default build when --enable-zts is not given; reported as PHP_ZTS = 0 in the PHP_ZTS constant.
-+ Slightly faster and lighter than a ZTS build, since it has no thread-safety layer.
-+ Extensions must be built for NTS to load into an NTS PHP.
-+ An extension compiled for NTS cannot be loaded into a ZTS build, and the reverse also applies.
-
-The opposite build is ZTS (Zend Thread Safety), used by threaded servers such as Apache worker and event MPMs, or FrankenPHP.
-
-```php
-<?php
-
-    // Check at runtime which build is running.
-    var_dump(PHP_ZTS);  // int(0) on an NTS build, int(1) on a ZTS build
-
-```
-
-Related: ZTS (Zend Thread Safety), Thread, ABI (Application Binary Interface)
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/nts.html
-
----
-
 ## Null Byte
 
 The null character, also called null byte, is a control character with the ASCII value ``0``. It is represented in strings as ``\0`` or ``chr(0)``.
@@ -36796,7 +36717,7 @@ OTP generation is commonly handled by libraries such as ``spomky-labs/otphp``, `
 ?>
 ```
 
-Related: Authentication, Multi-Factor Authentication (MFA), Cryptography, Cryptographic Hash, Hash-based Message Autentication Code (HMAC), Nonce, Secret, Password, Single Sign On (SSO)
+Related: Authentication, Multi-Factor Authentication (MFA), Cryptography, Cryptographic Hash, HMAC, Nonce, Secret, Password, Single Sign On (SSO)
 
 Documentation: https://www.php.net/manual/en/book.hash.php
 
@@ -37155,9 +37076,9 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/overwrite.html
 
 ---
 
-## Open Web Application Security Project (OWASP)
+## OWASP
 
-OWASP stands for ``Open Web Application Security Project``. It is an organization that educates people to design, code and maintain secure applications.
+OWASP stands for Open Web Application Security Project. It is an organization that educates people to design, code and maintain secure applications.
 
 OWASP is famous for the TOP 10: a list of the top 10 threats to web applications. It is updated every three years.
 
@@ -37253,7 +37174,7 @@ Other ecosystems have their own package managers: npm and Yarn for JavaScript, p
 
 Package managers bring reproducibility, security auditability, and semantic versioning to dependency management.
 
-Related: Composer, Packagist, PHP Extension and Application Repository (PEAR), PHP Installer For Extensions (PIE), Dependency, Installation, Supply Chain, Semantic Versioning, Checksum
+Related: Composer, Packagist, PEAR, PHP Installer For Extensions (PIE), Dependency, Installation, Supply Chain, Semantic Versioning, Checksum
 
 Documentation: https://getcomposer.org/
 
@@ -38323,9 +38244,9 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/pcre.html
 
 ---
 
-## Portable Document Format (PDF)
+## PDF
 
-PDF, ``Portable Document Format``, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.
+PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.
 
 PHP does not include a built-in PDF extension in its standard library. Several libraries are available: ``TCPDF`` and ``FPDF`` generate PDFs from scratch using PHP code; ``mPDF`` converts HTML/CSS to PDF; and ``Dompdf`` also renders HTML to PDF.
 
@@ -38336,21 +38257,21 @@ The ``libharu`` extension provides a binding to the Haru Free PDF Library.
 ```php
 <?php
 
-    // Using Dompdf to generate a PDF from HTML
-    use Dompdf\Dompdf;
-    
-    $dompdf = new Dompdf();
-    $dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');
-    $dompdf->setPaper('A4', 'portrait');
-    $dompdf->render();
-    
-    // Output to browser
-    $dompdf->stream('document.pdf', ['Attachment' => false]);
+// Using Dompdf to generate a PDF from HTML
+use Dompdf\Dompdf;
+
+$dompdf = new Dompdf();
+$dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');
+$dompdf->setPaper('A4', 'portrait');
+$dompdf->render();
+
+// Output to browser
+$dompdf->stream('document.pdf', ['Attachment' => false]);
 
 ?>
 ```
 
-Related: Image, Joint Photographic Experts Group (JPEG), Portable Network Graphics (PNG), Plain Text, Rich Text, Template
+Related: Image, JPEG, Portable Network Graphics (PNG), Plain Text, Rich Text, Template
 
 Documentation: https://en.wikipedia.org/wiki/PDF
 
@@ -38428,9 +38349,9 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/pdr.html
 
 ---
 
-## PHP Extension and Application Repository (PEAR)
+## PEAR
 
-PEAR stands for ``PHP Extension and Application Repository``. It was a framework and distribution system for reusable PHP components, libraries, and software packages. PEAR provides a structured and standardized way to package and distribute PHP code, making it easier for developers to share and reuse code across projects. 
+PEAR stands for 'PHP Extension and Application Repository'. It was a framework and distribution system for reusable PHP components, libraries, and software packages. PEAR provides a structured and standardized way to package and distribute PHP code, making it easier for developers to share and reuse code across projects. 
 
 Nowadays, PEAR is not much used anymore and is replaced by composer.
 
@@ -38869,7 +38790,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/php-filter.html
 
 The PHP Foundation focuses on providing financial support and guidance to PHP language developers to support its goals of improving the language for its users, providing high-quality maintenance, and improving the PHP language project to retain current contributors and to integrate new contributors.
 
-Related: PHP Group, PHP Request for comments (PHP RFC)
+Related: PHP Group, PHP RFC
 
 Documentation: https://thephp.foundation/
 
@@ -39076,13 +38997,13 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/php-output.html
 
 ---
 
-## PHP Request for comments (PHP RFC)
+## PHP RFC
 
 PHP evolution is organized by RFC, a Request for comments. They are also called change proposals. 
 
 On the PHP wiki, a section is dedicated to PHP new features: they are presented, then voted upon.
 
-Related: PHP Engine, PHP Foundation, Contribution, Request For Comments (RFC), Request For Change (RFC)
+Related: PHP Engine, PHP Foundation, Contribution, RFC, Request For Change (RFC)
 
 Documentation: https://wiki.php.net/rfc
 
@@ -39608,7 +39529,7 @@ Plain text is the result of a cracking process, or deciphering, where the origin
 ?>
 ```
 
-Related: To Crypt, Rich Text, Markdown, Portable Document Format (PDF), Text
+Related: To Crypt, Rich Text, Markdown, PDF, Text
 
 Documentation: https://en.wikipedia.org/wiki/Plain_text
 
@@ -39683,7 +39604,7 @@ The ``Imagick`` extension provides additional PNG manipulation capabilities usin
 ?>
 ```
 
-Related: Graphics Interchange Format (GIF), Joint Photographic Experts Group (JPEG), Image, Graphic Draw (GD), imagick, Portable Document Format (PDF)
+Related: Graphics Interchange Format (GIF), JPEG, Image, Graphic Draw (GD), imagick, PDF
 
 Documentation: https://www.php.net/manual/en/function.imagepng.php
 
@@ -40635,7 +40556,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/preprocess.html
 
 ---
 
-## Primary Key (PK)
+## Primary Key
 
 A primary key is a column, or set of columns, in a relational database table whose values uniquely identify each row. A table has at most one primary key, and none of its columns may hold ``NULL``.
 
@@ -41703,7 +41624,7 @@ final class SendOrderConfirmationListener
 ?>
 ```
 
-Related: Message Bus, Message Queue, Event Driven, Listener, Observer Design Pattern, Decoupling, Server Sent Event (SSE), Websocket, Change Data Capture (CDC), Event Streaming, Request-Response
+Related: Message Bus, Message Queue, Event Driven, Listener, Observer Design Pattern, Decoupling, Server Sent Event (SSE), Websocket, Change Data Capture, Event Streaming, Request-Response
 
 Documentation: https://www.php-fig.org/psr/psr-14/
 
@@ -41741,7 +41662,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/pure-function.html
 
 ---
 
-## Progressive Web App (PWA)
+## Progressive Web App
 
 A Progressive Web App, or PWA, is a web application that uses modern browser APIs to deliver an app-like experience: offline support, push notifications, home-screen installation, and fast loading. PWAs are built with standard web technologies, such as HTML, CSS, and JavaScript, and progressively enhance the experience based on the device's capabilities.
 
@@ -41992,7 +41913,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/race-condition.html
 
 ---
 
-## RACI Model (RACI)
+## RACI Model
 
 RACI model is an accountability model, which lists
 
@@ -42360,7 +42281,7 @@ Libraries such as EasyRdf provide an API to parse, build, and serialize RDF data
 ?>
 ```
 
-Related: RDF Triple Store, Triple, SPARQL, Graph Database, Semantic Analysis, Extensible Markup Language (XML), JSON for Linking Data (JSON-LD)
+Related: RDF Triple Store, Triple, SPARQL, Graph Database, Semantic Analysis, Extensible Markup Language (XML), JSON-LD
 
 Documentation: https://www.w3.org/RDF/
 
@@ -44065,7 +43986,7 @@ REST defines four interface constraints:
 
 REST APIs are documented with OpenAPI, aka swagger.
 
-Related: Application Programming Interface (API), GraphQL, gRPC (Google Remote Procedure Call), Swagger, Web Real-Time Communication (WebRTC), Application, Mobile Application, Progressive Web App (PWA), Web Application, AJAX, Headless, HTTP Code, Micro-framework, Search Engine
+Related: Application Programming Interface (API), GraphQL, gRPC (Google Remote Procedure Call), Swagger, Web Real-Time Communication (WebRTC), Application, Mobile Application, Progressive Web App, Web Application, AJAX, Headless, HTTP Code, Micro-framework, Search Engine
 
 Documentation: https://www.redhat.com/en/topics/api/what-is-a-rest-api
 
@@ -44397,7 +44318,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/rewind.html
 
 ---
 
-## Request For Comments (RFC)
+## RFC
 
 The RFC acronym has several usage:
 
@@ -44406,7 +44327,7 @@ The RFC acronym has several usage:
 
 RFC is often a short for PHP rfc. There are also more general RFC, like for FTP, SMTP or DNS.
 
-Related: PHP Request for comments (PHP RFC), Domain Name System (DNS), Simple Mail Transfer Protocol (SMTP), File Transfer Protocol (FTP), Request For Change (RFC)
+Related: PHP RFC, Domain Name System (DNS), Simple Mail Transfer Protocol (SMTP), File Transfer Protocol (FTP), Request For Change (RFC)
 
 Documentation: https://en.wikipedia.org/wiki/Request_for_Comments
 
@@ -44424,7 +44345,7 @@ The RFC process allows the PHP community, which includes core developers and the
 
 The typical life cycle of an RFC involves several stages, including drafting, discussion, and voting. If an RFC is accepted and receives enough support, the proposed changes are integrated into the PHP source code, and the feature becomes part of a future PHP release.
 
-Related: PHP Request for comments (PHP RFC), Request For Comments (RFC)
+Related: PHP RFC, RFC
 
 Documentation: https://en.wikipedia.org/wiki/Change_request
 
@@ -44444,7 +44365,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/rfu.html
 
 ---
 
-## Red Green Blue (RGB)
+## RGB
 
 ``RGB`` is an additive color model in which a color is produced by combining three channels of light: red, green, and blue. Each channel usually holds an integer between 0 and 255, giving 16,777,216 possible colors.
 
@@ -44550,7 +44471,7 @@ HTML, XML, RTF are all examples of Rich Text file.
 ?>
 ```
 
-Related: To Crypt, Plain Text, Portable Document Format (PDF), Text
+Related: To Crypt, Plain Text, PDF, Text
 
 Documentation: https://en.wikipedia.org/wiki/Plain_text
 
@@ -44761,7 +44682,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/rpc.html
 
 ---
 
-## RSA (RSA)
+## RSA
 
 RSA is the Rivest–Shamir–Adleman algorithm, a widely used method of encryption in the field of cryptography.
 
@@ -45363,7 +45284,7 @@ Security applies to PHP itself, and also to the application written with it.
 ?>
 ```
 
-Related: Audit Trail, Attack Surface, Framework, Taint Analysis, Time Of Check To Time Of Use (TOCTOU), Data Leak, Nonce, Open Web Application Security Project (OWASP), Sensitive Parameter, Code Review, Distributed Denial Of Service (DDOS), Race Condition, Zero Day Vulnerability, hash_equals(), html_entity_decode, htmlspecialchars, Insecure Deserialization, Privacy, Access Control List (ACL), Appeasement Pattern, Dynamic Loading, Escape Character, php://filter, Poisoned Pipeline Execution (PPE), Fuzzing, Hard Coded, Hash Comparisons, OAuth, Shell Exec, Capture The Flag (CTF), Multi-Factor Authentication (MFA), Obfuscation, Rate Limiting, CRLF Injection, escapeshellarg(), Image Injection, LDAP Injection, escapeshellcmd(), Shell Injection, Server-Side Request Forgery (SSRF), Steganography, C2 Framework, Content Security Policy (CSP), EXIF (Exchangeable Image File Format), file://, Canary Token, CISA, Egress Filtering, Firewall
+Related: Audit Trail, Attack Surface, Framework, Taint Analysis, Time Of Check To Time Of Use (TOCTOU), Data Leak, Nonce, OWASP, Sensitive Parameter, Code Review, Distributed Denial Of Service (DDOS), Race Condition, Zero Day Vulnerability, hash_equals(), html_entity_decode, htmlspecialchars, Insecure Deserialization, Privacy, Access Control List (ACL), Appeasement Pattern, Dynamic Loading, Escape Character, php://filter, Poisoned Pipeline Execution (PPE), Fuzzing, Hard Coded, Hash Comparisons, OAuth, Shell Exec, Capture The Flag (CTF), Multi-Factor Authentication (MFA), Obfuscation, Rate Limiting, CRLF Injection, escapeshellarg(), Image Injection, LDAP Injection, escapeshellcmd(), Shell Injection, Server-Side Request Forgery (SSRF), Steganography, C2 Framework, Content Security Policy (CSP), EXIF (Exchangeable Image File Format), file://
 
 Documentation: https://www.php.net/manual/en/security.php
 
@@ -47802,7 +47723,7 @@ Simple Mail Transfer Protocol, aka SMTP, is the standard protocol used for sendi
 
 PHP sends emails with the ``mail`` function, which relies on the local SMTP server.
 
-Related: Email, Mail, Quoted Printable, Request For Comments (RFC)
+Related: Email, Mail, Quoted Printable, RFC
 
 Documentation: https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
 
@@ -48051,7 +47972,7 @@ PHP provides a set of functions for working with sockets, allowing developers to
 ?>
 ```
 
-Related: Network, Server, User Datagram Protocol (UDP), TCP, Polling, Websocket, C10K, Internet Message Access Protocol (IMAP), Non-blocking, Secure Shell 2 (SSH2), Inter-Process Communication (IPC), OSI Model, Peer-to-Peer (P2P), ReactPHP
+Related: Network, Server, User Datagram Protocol (UDP), TCP, Polling, Websocket, C10K, IMAP, Non-blocking, SSH2, Inter-Process Communication (IPC), OSI Model, Peer-to-Peer (P2P), ReactPHP
 
 Documentation: https://www.php.net/manual/en/book.sockets.php
 
@@ -48090,89 +48011,6 @@ Related: Trait, Object Relational Mapping (ORM), Migration, Audit Trail, Databas
 Documentation: https://laravel.com/docs/eloquent#soft-deleting
 
 URL: https://php-dictionary.readthedocs.io/en/latest/index/soft-delete.html
-
----
-
-## Soft Dependency
-
-A soft dependency is a package that a project can use but does not need to run. In composer.json it is listed under suggest rather than require, so Composer does not install it by default. The code that uses it must check for the package at runtime, for example with class_exists(), function_exists() or extension_loaded(), and behave sensibly when it is missing.
-
-A hard dependency is listed under require, and Composer always installs it.
-
-```php
-<?php
-
-    // composer.json: "suggest": { "ext-redis": "Enables the Redis cache backend" }
-
-    if (extension_loaded('redis')) {
-        $cache = new RedisCache();
-    } else {
-        $cache = new FileCache();  // fallback when the soft dependency is absent
-    }
-
-```
-
-Related: Composer, Dependency
-
-Documentation: https://getcomposer.org/doc/04-schema.md#suggest
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html
-
----
-
-## Soft Error
-
-A soft error is a problem that PHP reports but does not stop on. Execution continues after it, so the script may still produce a result, possibly a wrong one. Soft errors are ``E_WARNING``, ``E_NOTICE`` and ``E_DEPRECATED``, and they are shown or logged according to error_reporting and display_errors.
-
-A hard error, such as a fatal error, stops the script on the spot.
-
-A soft error can be turned into a hard one, for example with ``set_error_handler()`` that throws an ``ErrorException``.
-
-```php
-<?php
-
-    set_error_handler(function (int $severity, string $message, string $file, int $line): bool {
-        throw new ErrorException($message, 0, $severity, $file, $line);  // soft error becomes hard
-    });
-
-    $x = [] ;
-    echo $x['missing'];  // E_WARNING, now an ErrorException
-
-```
-
-Related: Error, Fatal Error, set_error_handler(), Error Reporting
-
-Documentation: https://www.php.net/manual/en/errorfunc.constants.php
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html
-
----
-
-## Soft Link
-
-A soft link, also called a symbolic link or symlink, is a filesystem entry that holds a path to another file or directory rather than the data itself. In PHP it is created with symlink(target, link) and read with readlink(). If the target is moved, renamed or removed, the link is left pointing at nothing, a dangling link.
-
-Key points:
-
-+ Can point across filesystems and to directories.
-+ Breaks when its target moves or is deleted; file_exists() returns false on a dangling link.
-+ Contrast with a hard link, created with link(), which points to the same file data and keeps working after the original name is removed. A hard link cannot cross filesystems or point to a directory.
-
-```php
-<?php
-
-    symlink('/srv/app/releases/42', '/srv/app/current');  // soft link
-    echo readlink('/srv/app/current');                    // /srv/app/releases/42
-
-    link('/srv/app/file.txt', '/srv/app/file-hard.txt');  // hard link
-
-```
-
-Related: File System, Soft Delete
-
-Documentation: https://www.php.net/manual/en/function.symlink.php
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html
 
 ---
 
@@ -48237,7 +48075,7 @@ Each principle may be used independently. Those principles are not dedicated to 
 
 The opposite of SOLID is STUPID.
 
-Related: Single Responsability Principle (SRP), Open Closed Principle (OCP), LSP, Interface Segregation Principle (ISP), Dependency Inversion (DIP), __invoke() Method, Don't Repeat Yourself (DRY), Responsability, Separation Of Concerns, Cohesion, God Object, Keep It Simple, Stupid (KISS), Object Calisthenics
+Related: Single Responsability Principle (SRP), Open Closed Principle (OCP), LSP, Interface Segregation Principle (ISP), Dependency Inversion (DIP), __invoke() Method, Don't Repeat Yourself (DRY), Responsability, Separation Of Concerns, Cohesion, God Object, KISS, Object Calisthenics
 
 Documentation: https://www.digitalocean.com/community/conceptual_articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
 
@@ -48359,7 +48197,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/source.html
 
 An ``SPA`` is a web application or website that interacts with the user by dynamically rewriting the current page, rather than loading entire new pages from the server. This approach provides a smoother and more fluid user experience, as the page doesn't need to be fully reloaded for every interaction. ``SPA`` often use JavaScript frameworks like ``htmx``, ``React``, ``Angular``, or ``Vue.js`` to handle these dynamic updates and manage the application state.
 
-Related: Application, Mobile Application, Progressive Web App (PWA), Web Application, AJAX
+Related: Application, Mobile Application, Progressive Web App, Web Application, AJAX
 
 Documentation: https://developer.mozilla.org/en-US/docs/Glossary/SPA
 
@@ -49288,7 +49126,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/ssh.html
 
 ---
 
-## Secure Shell 2 (SSH2)
+## SSH2
 
 ``ssh2`` is a PIE extension, built on ``libssh2``, that provides functions to open SSH connections from PHP and use them to execute remote commands, transfer files over ``SFTP`` or ``SCP``, forward ports, and manage host authentication.
 
@@ -50995,7 +50833,7 @@ The closest notion of a ``struct`` type is ``stdClass`` which is an empty class,
 ?>
 ```
 
-Related: Class, Record Type, Value Type, __clone() Method, Readonly, Red Green Blue (RGB)
+Related: Class, Record Type, Value Type, __clone() Method, Readonly, RGB
 
 Documentation: https://en.wikipedia.org/wiki/Struct_(C_programming_language)
 
@@ -51504,7 +51342,7 @@ A related but distinct usage, common in APIs, is to add a second surrogate colum
 ?>
 ```
 
-Related: Primary Key (PK), Auto-Increment, Unique Identifier, Universally Unique IDentifier (UUID), Universally Unique Lexicographically Sortable Identifier (ULID), Sqids, Database
+Related: Primary Key, Auto-Increment, Unique Identifier, Universally Unique IDentifier (UUID), Universally Unique Lexicographically Sortable Identifier (ULID), Sqids, Database
 
 Documentation: https://en.wikipedia.org/wiki/Surrogate_key
 
@@ -52329,7 +52167,7 @@ There are many PHP template packages, such as Twig, Latte, Blade, smarty, etc.
 ?>
 ```
 
-Related: View In Presentation, HyperText Markup Language (HTML), CSS, Portable Document Format (PDF), JavaScript Object Notation (JSON), Markdown, Code Generator, Framework, Render, Blade, Twig, View, Zero-code
+Related: View In Presentation, HyperText Markup Language (HTML), CSS, PDF, JavaScript Object Notation (JSON), Markdown, Code Generator, Framework, Render, Blade, Twig, View, Zero-code
 
 Documentation: https://en.wikipedia.org/wiki/Web_template_system
 
@@ -52533,7 +52371,7 @@ A test framework does not dictate what to test; it provides the mechanics to exp
 ?>
 ```
 
-Related: Test, PHPunit, Continuous Integration (CI), Double, Fixture, Code Coverage, Regression, Test-Driven Development, Property-Based Testing, Red-Green-Refactor, Test Impact Analysis (TIA)
+Related: Test, PHPunit, Continuous Integration (CI), Double, Fixture, Code Coverage, Regression, Test-Driven Development, Property-Based Testing, Red-Green-Refactor, Test Impact Analysis
 
 Documentation: https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks
 
@@ -52541,7 +52379,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/test-framework.html
 
 ---
 
-## Test Impact Analysis (TIA)
+## Test Impact Analysis
 
 Test Impact Analysis, or ``TIA``, is a technique that selects and runs only the tests affected by a given code change, instead of running the whole test suite. It relies on a dependency map between source code and tests, built from static analysis, coverage data, or call graphs, to determine which tests exercise the modified lines.
 
@@ -52598,7 +52436,7 @@ PHP offers several testing framework, such as ``PHPunit``, ``pest``, ``simpletes
 Tests are often further automated in a Continuous Integration Pipeline.
 
 
-Related: Feature Testing, Code Coverage, Integration Test, Unit Test, End To End Test, PHPunit, Quality, Refactoring, Clock, Faker, Snapshot, Test Pyramid, DevOps, Edge Case, Continuous Integration (CI), Continuous Delivery (CD), Fuzzing, Property-Based Testing, Mutation Testing, Test Framework, Build, Regression, Reliability, Test-Driven Development, Test Impact Analysis (TIA), Acceptance Test, Functional Test, Red-Green-Refactor
+Related: Feature Testing, Code Coverage, Integration Test, Unit Test, End To End Test, PHPunit, Quality, Refactoring, Clock, Faker, Snapshot, Test Pyramid, DevOps, Edge Case, Continuous Integration (CI), Continuous Delivery (CD), Fuzzing, Property-Based Testing, Mutation Testing, Test Framework, Build, Regression, Reliability, Test-Driven Development, Test Impact Analysis, Acceptance Test, Functional Test, Red-Green-Refactor
 
 Documentation: https://en.wikipedia.org/wiki/Software_testing
 
@@ -52755,7 +52593,7 @@ A thread is a set of instructions, designed to be executed independently from th
 
 PHP supports threads with extensions, such as the ``pthreads`` extension. It also supports a thread safe compilation version: it allows PHP to be used with threaded web servers.
 
-Related: Process, Async, Asynchronous, Multithreading, Channel, Concurrency, Green Thread, Mutex, Inter-Process Communication (IPC), NTS (Non-Thread-Safe), Semaphore, Worker, ZTS (Zend Thread Safety)
+Related: Process, Async, Asynchronous, Multithreading, Channel, Concurrency, Green Thread, Mutex
 
 Documentation: https://en.wikipedia.org/wiki/Thread_(computing)
 
@@ -54089,7 +53927,7 @@ Type erasure is a transformation tool, akin to transpiling, that converts the de
 
 One alternative to type erasure is monomorphization, where every needed type is created.
 
-Related: Type System, Deployment, Transpile, Monomorphization, Generics, Performance, Type Checking, Erased Types, Higher-Kinded Type, Reified Types, Type Parametricity
+Related: Type System, Deployment, Transpile, Monomorphization, Generics, Performance, Type Checking
 
 Documentation: https://en.wikipedia.org/wiki/Type_erasure
 
@@ -54221,7 +54059,7 @@ In practice, PHP code expresses type parametricity today through a docblock type
 ?>
 ```
 
-Related: Generics, Types Erasure, Covariance, Existential Type, Row Polymorphism, Type System, Polymorphism, Docblock, Static Code Analysis (SCA), Erased Types, Gradual Typing, PHPStan, Psalm
+Related: Generics, Types Erasure, Covariance, Existential Type, Row Polymorphism, Type System, Polymorphism, Docblock, Static Code Analysis (SCA)
 
 Documentation: https://en.wikipedia.org/wiki/Parametric_polymorphism
 
@@ -55013,7 +54851,7 @@ The choice of identifier affects indexing performance, URL exposure, privacy as 
 ?>
 ```
 
-Related: Universally Unique IDentifier (UUID), Slug, Database, Identifier, Race Condition, Correlation ID, Idempotent, Sqids, Universally Unique Lexicographically Sortable Identifier (ULID), Auto-Increment, Foreign Key (FK), Primary Key (PK), Surrogate Key, Unique (disambiguation)
+Related: Universally Unique IDentifier (UUID), Slug, Database, Identifier, Race Condition, Correlation ID, Idempotent, Sqids, Universally Unique Lexicographically Sortable Identifier (ULID), Auto-Increment, Foreign Key (FK), Primary Key, Surrogate Key, Unique (disambiguation)
 
 Documentation: https://en.wikipedia.org/wiki/Unique_identifier
 
@@ -55042,7 +54880,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/unique.html
 
 Unit tests are tests that verify how a coherent piece of code works. The piece of code may be limited to one class, but it may also encompass related code, as long as it does not create a dependency.
 
-Related: Test, Integration Test, Edge Case, End To End Test, Mutation Testing, Global State, Property-Based Testing, Red-Green-Refactor, Test Impact Analysis (TIA), Acceptance Test, Black Box Testing, Functional Test, White Box Testing
+Related: Test, Integration Test, Edge Case, End To End Test, Mutation Testing, Global State, Property-Based Testing, Red-Green-Refactor, Test Impact Analysis, Acceptance Test, Black Box Testing, Functional Test, White Box Testing
 
 Documentation: https://en.wikipedia.org/wiki/Unit_testing
 
@@ -56678,7 +56516,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/void.html
 
 A vulnerability is a weakness or flaw in a computer system, software, hardware, or even a process that can be exploited by an attacker to perform unauthorized actions.
 
-Related: Weak Cryptography, Cross Site Scripting (XSS), Cross Site Request Forgery (CSRF), Man In The Middle, Common Vulnerabilities And Exposures (CVE), Local File Inclusion, Missing Validation, Regexploit, Broken Object Level Authorization (BOLA), Insecure Direct Object Reference (IDOR), Broken Access Control, Indirect Reference Map, Data Leak, Remote Code Execution (RCE), Session Fixation, Attack, Breach, Distributed Denial Of Service (DDOS), Path Traversal, Zero Day Vulnerability, Insecure Deserialization, Open Web Application Security Project (OWASP), Penetration Test, Timing Attack, Appeasement Pattern, Attack Surface, Content Security Policy (CSP), Capture The Flag (CTF), Server-Side Request Forgery (SSRF), C2 Framework, CISA, Hash Table Attack, XSS Payload
+Related: Weak Cryptography, Cross Site Scripting (XSS), Cross Site Request Forgery (CSRF), Man In The Middle, Common Vulnerabilities And Exposures (CVE), Local File Inclusion, Missing Validation, Regexploit, Broken Object Level Authorization (BOLA), Insecure Direct Object Reference (IDOR), Broken Access Control, Indirect Reference Map, Data Leak, Remote Code Execution (RCE), Session Fixation, Attack, Breach, Distributed Denial Of Service (DDOS), Path Traversal, Zero Day Vulnerability, Insecure Deserialization, OWASP, Penetration Test, Timing Attack, Appeasement Pattern, Attack Surface, Content Security Policy (CSP), Capture The Flag (CTF), Server-Side Request Forgery (SSRF)
 
 Documentation: https://en.wikipedia.org/wiki/Vulnerability_(computer_security)
 
@@ -57934,7 +57772,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/xss.html
 ?>
 ```
 
-Related: RSA (RSA)
+Related: RSA
 
 Documentation: https://en.wikipedia.org/wiki/XXTEA
 
@@ -57946,7 +57784,7 @@ URL: https://php-dictionary.readthedocs.io/en/latest/index/xxtea.html
 
 ``YAGNI`` advises developers to avoid adding functionality or code until it is explicitly required. Instead of anticipating future needs and over-engineering solutions, focus only on what is necessary to fulfill current requirements.
 
-Related: Agile, Don't Repeat Yourself (DRY), Keep It Simple, Stupid (KISS), Technical Debt
+Related: Agile, Don't Repeat Yourself (DRY), KISS, Technical Debt
 
 Documentation: https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
 
@@ -58312,33 +58150,6 @@ Related: Dead Code
 Documentation: https://www.calculquebec.ca/en/communiques/zombie-code/
 
 URL: https://php-dictionary.readthedocs.io/en/latest/index/zombie-code.html
-
----
-
-## ZTS (Zend Thread Safety)
-
-ZTS, for Zend Thread Safety, is a build of PHP compiled with the thread-safety layer (TSRM, Thread Safe Resource Manager). Each thread gets its own copy of the global interpreter state, so several threads can run PHP code inside one process. The ZTS build is needed by threaded servers and runtimes such as Apache worker and event MPMs, or FrankenPHP.
-
-Key points:
-
-+ Built with --enable-zts; the build is reported by PHP_ZTS in phpinfo() and by the constant PHP_ZTS.
-+ Extensions must be built for ZTS to load into a ZTS PHP, and their global state has to be handled per thread.
-+ A ZTS build is slightly slower and uses more memory than an NTS build, because of the thread-safety layer.
-+ An extension compiled for ZTS cannot be loaded into an NTS build, and the reverse also applies.
-
-The opposite build is NTS (non-thread-safe), used by the CLI, PHP-FPM and prefork Apache.
-
-```php
-<?php
-
-    // Check at runtime which build is running.
-    var_dump(PHP_ZTS);  // int(1) on a ZTS build, int(0) on an NTS build
-
-```
-
-Related: NTS (Non-Thread-Safe), Thread, Multithreading, ABI (Application Binary Interface)
-
-URL: https://php-dictionary.readthedocs.io/en/latest/index/zts.html
 
 ---
 

@@ -97,7 +97,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/__compiler_halt_offset__.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -127,7 +127,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/__halt_compiler.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -152,7 +152,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/__namespace__.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -167,7 +167,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/__set_state.html</loc>
-  <lastmod>2026-12-17T11:11:35+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -202,7 +202,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/abi.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -242,7 +242,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/abstract.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -257,7 +257,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/acceptance-test.html</loc>
-  <lastmod>2026-12-17T17:27:21+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -312,7 +312,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ai.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -352,7 +352,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/alpn.html</loc>
-  <lastmod>2026-12-17T17:28:21+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -377,7 +377,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/and.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -397,7 +397,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/anonymous-catch.html</loc>
-  <lastmod>2026-12-17T11:11:35+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -427,22 +427,22 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/antlr4.html</loc>
-  <lastmod>2026-12-17T17:28:57+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/aot.html</loc>
-  <lastmod>2026-11-10T11:27:44+00:00</lastmod>
+  <lastmod>2026-12-19T10:02:58+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/apcu.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:23:55+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/api-gateway.html</loc>
-  <lastmod>2026-09-17T14:42:11+00:00</lastmod>
+  <lastmod>2026-12-19T10:03:09+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -497,7 +497,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/argon2.html</loc>
-  <lastmod>2026-12-17T17:29:14+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -537,7 +537,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/array-compaction.html</loc>
-  <lastmod>2026-12-17T16:38:24+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -577,12 +577,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/array.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/array_change_key_case.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -617,7 +617,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/array_filter.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -682,7 +682,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/array_pop.html</loc>
-  <lastmod>2026-12-17T17:40:38+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -742,7 +742,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/arrow-function.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -752,7 +752,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/as.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -802,12 +802,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ast.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/asymmetric-cryptography.html</loc>
-  <lastmod>2026-12-17T17:41:08+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -822,7 +822,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/async.html</loc>
-  <lastmod>2026-09-07T09:09:10+00:00</lastmod>
+  <lastmod>2026-12-19T09:26:02+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -892,7 +892,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/autocompletion.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1002,7 +1002,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/base-conversion.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1032,7 +1032,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/bearer-token.html</loc>
-  <lastmod>2026-12-17T17:42:06+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1132,7 +1132,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/bloom-filter.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1177,7 +1177,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/bracketless.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1197,12 +1197,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/break.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/broken-access-control.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1237,7 +1237,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/bulkhead.html</loc>
-  <lastmod>2026-09-07T09:19:46+00:00</lastmod>
+  <lastmod>2026-12-19T09:26:34+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1282,7 +1282,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cache-warming.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1302,7 +1302,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/call-graph.html</loc>
-  <lastmod>2026-12-17T13:44:03+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1312,7 +1312,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/callable.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1332,7 +1332,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/canary-test.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1347,12 +1347,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cancellation.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/canned-response.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1362,7 +1362,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cap-theorem.html</loc>
-  <lastmod>2026-12-17T17:42:52+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1392,7 +1392,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/case.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1402,7 +1402,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/catch.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1417,7 +1417,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cdn.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1447,17 +1447,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/channel.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/chaos-engineering.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1472,12 +1472,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/checked-by-existence.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/checksum.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1502,12 +1502,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cisa.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cite.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1562,7 +1562,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/class.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1597,12 +1597,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/clock.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/clone.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1642,12 +1642,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cloud.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cms.html</loc>
-  <lastmod>2026-12-17T13:44:02+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1667,7 +1667,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/code-duplication.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1687,7 +1687,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/code-generation.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1737,7 +1737,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/cohesion.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1772,7 +1772,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/column-database.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:28:11+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1847,7 +1847,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/compiler-optimized-function.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1872,7 +1872,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/composer.html</loc>
-  <lastmod>2026-12-17T13:43:56+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1897,7 +1897,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/compression.html</loc>
-  <lastmod>2026-08-11T08:43:52+00:00</lastmod>
+  <lastmod>2026-12-19T09:30:03+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1927,7 +1927,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/concurrency.html</loc>
-  <lastmod>2026-09-18T04:45:24+00:00</lastmod>
+  <lastmod>2026-12-19T09:30:38+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -1977,7 +1977,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/const.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2012,7 +2012,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/constant.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2022,7 +2022,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/constructor-property-promotion.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2052,12 +2052,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/continue.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/contract-test.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2122,7 +2122,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/coroutine.html</loc>
-  <lastmod>2026-09-18T04:45:37+00:00</lastmod>
+  <lastmod>2026-12-19T09:31:02+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2157,7 +2157,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/crack.html</loc>
-  <lastmod>2026-08-30T09:58:45+00:00</lastmod>
+  <lastmod>2026-12-19T10:01:17+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2217,7 +2217,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/csv.html</loc>
-  <lastmod>2026-12-17T13:43:56+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2272,7 +2272,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/daemon.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2302,7 +2302,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/data-lake.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2337,7 +2337,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/database.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:31:44+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2347,12 +2347,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/datastack.html</loc>
-  <lastmod>2026-12-17T17:07:55+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/datastructure.html</loc>
-  <lastmod>2026-12-17T17:06:17+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2427,7 +2427,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/debug.html</loc>
-  <lastmod>2026-09-18T04:46:47+00:00</lastmod>
+  <lastmod>2026-12-19T09:32:05+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2462,7 +2462,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/declare.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2472,7 +2472,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/decorator.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2512,7 +2512,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/default.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2532,7 +2532,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/define.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2607,7 +2607,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/deque.html</loc>
-  <lastmod>2026-12-17T17:07:36+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2687,7 +2687,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/directoryiterator.html</loc>
-  <lastmod>2026-12-17T11:11:35+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2727,22 +2727,22 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/distributed-state.html</loc>
-  <lastmod>2026-08-25T12:17:01+00:00</lastmod>
+  <lastmod>2026-12-19T10:01:52+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/distributed-systems.html</loc>
-  <lastmod>2026-11-10T11:27:44+00:00</lastmod>
+  <lastmod>2026-12-19T10:01:03+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/distributed-tracing.html</loc>
-  <lastmod>2026-08-30T10:13:55+00:00</lastmod>
+  <lastmod>2026-12-19T09:32:25+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/distributed-transactions.html</loc>
-  <lastmod>2026-08-31T17:30:22+00:00</lastmod>
+  <lastmod>2026-12-19T10:02:47+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2772,7 +2772,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/do-while.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2802,7 +2802,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/document-database.html</loc>
-  <lastmod>2026-08-30T10:13:58+00:00</lastmod>
+  <lastmod>2026-12-19T09:32:48+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2912,12 +2912,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ds.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/dsn.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -2992,12 +2992,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/e.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/each.html</loc>
-  <lastmod>2026-12-17T16:10:07+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3012,7 +3012,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/echo.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3027,12 +3027,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/edge-computing.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/edge-triggered.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3047,7 +3047,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/elephpant.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3057,7 +3057,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/email.html</loc>
-  <lastmod>2026-06-15T11:03:58+00:00</lastmod>
+  <lastmod>2026-12-19T09:33:16+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3082,7 +3082,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/empty.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3107,17 +3107,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/encoding.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/end-of-line.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/end-to-end-test.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3137,12 +3137,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/enum.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/env-file.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3157,7 +3157,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/eol.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3172,7 +3172,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/erased-types.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:38:10+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3197,7 +3197,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/error.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3242,12 +3242,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/etl.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/eval.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3257,7 +3257,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/event-loop.html</loc>
-  <lastmod>2026-12-17T11:11:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:57:43+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3272,7 +3272,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/event-store.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3282,12 +3282,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/event-streaming.html</loc>
-  <lastmod>2026-08-30T10:49:19+00:00</lastmod>
+  <lastmod>2026-12-19T09:33:56+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/eventual-consistency.html</loc>
-  <lastmod>2026-08-25T19:09:42+00:00</lastmod>
+  <lastmod>2026-12-19T10:02:08+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3297,17 +3297,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/exception-handler.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/exception.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/excimer.html</loc>
-  <lastmod>2026-09-17T09:16:02+00:00</lastmod>
+  <lastmod>2026-12-19T09:34:17+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3342,7 +3342,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/exif.html</loc>
-  <lastmod>2026-07-14T05:43:38+00:00</lastmod>
+  <lastmod>2026-12-19T09:35:00+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3357,7 +3357,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/exit.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3407,7 +3407,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/extends.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3417,7 +3417,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/extension.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3477,7 +3477,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/fann.html</loc>
-  <lastmod>2026-07-14T05:36:20+00:00</lastmod>
+  <lastmod>2026-12-19T09:36:27+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3537,7 +3537,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ffi.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3557,7 +3557,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/fifo.html</loc>
-  <lastmod>2026-12-17T17:07:30+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3612,12 +3612,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/final.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/finally.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3637,7 +3637,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/fire-and-forget.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T10:02:18+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3667,7 +3667,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/flamegraph.html</loc>
-  <lastmod>2026-09-17T09:15:39+00:00</lastmod>
+  <lastmod>2026-12-19T09:38:49+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3697,7 +3697,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/folklore.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3712,12 +3712,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/for.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/foreach.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3757,7 +3757,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/framework.html</loc>
-  <lastmod>2026-12-17T13:43:58+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3812,7 +3812,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/function.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3832,7 +3832,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/future.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3852,7 +3852,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/game-development.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:39:43+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3867,7 +3867,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/gearman.html</loc>
-  <lastmod>2026-12-17T17:00:23+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3882,12 +3882,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/generics.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/geoip.html</loc>
-  <lastmod>2026-12-17T16:57:05+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3962,7 +3962,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/glob.html</loc>
-  <lastmod>2026-08-08T08:10:54+00:00</lastmod>
+  <lastmod>2026-12-19T09:40:03+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -3987,7 +3987,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/global.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4012,12 +4012,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/goto.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/gpu-computing.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:40:47+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4057,7 +4057,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/green-thread.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:41:09+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4067,7 +4067,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/grpc.html</loc>
-  <lastmod>2026-07-03T07:54:20+00:00</lastmod>
+  <lastmod>2026-12-19T09:41:30+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4187,7 +4187,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/hidden-state.html</loc>
-  <lastmod>2026-08-23T20:36:29+00:00</lastmod>
+  <lastmod>2026-12-19T10:02:28+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4197,7 +4197,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/hmac.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4302,7 +4302,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/http-header.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4347,7 +4347,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/iaas.html</loc>
-  <lastmod>2026-09-18T05:06:57+00:00</lastmod>
+  <lastmod>2026-12-19T10:01:39+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4367,7 +4367,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/idempotent.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4392,7 +4392,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/identity.html</loc>
-  <lastmod>2026-09-17T08:51:28+00:00</lastmod>
+  <lastmod>2026-12-19T10:00:54+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4407,7 +4407,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/if-then.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4417,22 +4417,22 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ignored-catch.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/image-injection.html</loc>
-  <lastmod>2026-12-17T17:14:01+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/image.html</loc>
-  <lastmod>2026-12-17T17:14:19+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/imagick.html</loc>
-  <lastmod>2026-12-17T17:12:28+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4442,12 +4442,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/imagickpixelexception.html</loc>
-  <lastmod>2026-12-17T17:13:43+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/imap.html</loc>
-  <lastmod>2026-12-17T17:01:03+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4467,7 +4467,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/implements.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4502,7 +4502,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/include.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4547,12 +4547,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/index.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/indexed-array.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4592,7 +4592,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/information-retrieval.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4642,7 +4642,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/installation.html</loc>
-  <lastmod>2026-12-17T16:08:44+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4652,12 +4652,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/instanceof.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/insteadof.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4682,12 +4682,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/interface.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/intermediate-representation.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4762,17 +4762,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ip.html</loc>
-  <lastmod>2026-09-01T07:49:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:43:21+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ipc.html</loc>
-  <lastmod>2026-12-17T17:08:46+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/is.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4827,7 +4827,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/isset.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4867,17 +4867,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/jobqueue.html</loc>
-  <lastmod>2026-12-17T17:03:52+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/jpg.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4932,7 +4932,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/keymap.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4942,12 +4942,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/kiss.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/kubernetes.html</loc>
-  <lastmod>2026-07-14T05:23:52+00:00</lastmod>
+  <lastmod>2026-12-19T09:59:10+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4972,7 +4972,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/laravel.html</loc>
-  <lastmod>2026-12-17T13:43:58+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -4982,7 +4982,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/latency.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5042,7 +5042,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/least-privilege.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5062,7 +5062,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/let.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5092,7 +5092,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/libsodium.html</loc>
-  <lastmod>2026-12-17T13:44:02+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5107,7 +5107,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/lifo.html</loc>
-  <lastmod>2026-12-17T17:06:04+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5132,7 +5132,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/linting.html</loc>
-  <lastmod>2026-12-17T13:44:04+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5147,7 +5147,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/list.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5167,7 +5167,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/llm.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:46:19+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5182,7 +5182,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/local-first.html</loc>
-  <lastmod>2026-12-17T17:02:27+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5242,37 +5242,37 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/lossless.html</loc>
-  <lastmod>2026-12-17T17:13:19+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/lossy.html</loc>
-  <lastmod>2026-12-17T17:13:11+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/lsp.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/lvalue.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/machine-learning.html</loc>
-  <lastmod>2026-08-15T12:09:17+00:00</lastmod>
+  <lastmod>2026-12-19T09:47:10+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/macro.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/magento.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5282,12 +5282,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/magic-constant.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/magic-hash.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5342,7 +5342,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/malformed-response-body.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5372,7 +5372,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/markup.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:48:00+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5387,12 +5387,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/match.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/math.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:48:21+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5432,7 +5432,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/mcrypt.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5442,7 +5442,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/memcached.html</loc>
-  <lastmod>2026-08-18T05:30:14+00:00</lastmod>
+  <lastmod>2026-12-19T09:48:42+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5497,7 +5497,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/metaclass.html</loc>
-  <lastmod>2026-09-02T16:41:00+00:00</lastmod>
+  <lastmod>2026-12-19T09:59:26+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5672,12 +5672,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/mongodb.html</loc>
-  <lastmod>2026-12-17T16:59:25+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/monitoring.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5772,7 +5772,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/mutex.html</loc>
-  <lastmod>2026-07-16T14:25:07+00:00</lastmod>
+  <lastmod>2026-12-19T09:48:54+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5787,7 +5787,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/mysql.html</loc>
-  <lastmod>2026-12-17T13:43:57+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5847,7 +5847,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/namespace.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5872,7 +5872,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/native-type.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5912,7 +5912,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/neural-network.html</loc>
-  <lastmod>2026-06-15T11:03:59+00:00</lastmod>
+  <lastmod>2026-12-19T09:47:02+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -5942,7 +5942,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/new.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6027,7 +6027,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/nts.html</loc>
-  <lastmod>2026-12-17T16:43:59+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6082,7 +6082,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/numeronym.html</loc>
-  <lastmod>2026-08-30T15:07:05+00:00</lastmod>
+  <lastmod>2026-12-19T10:00:09+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6177,7 +6177,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/offline-test-suite.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6272,17 +6272,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/openssl.html</loc>
-  <lastmod>2026-12-17T17:43:58+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/openswoole.html</loc>
-  <lastmod>2026-07-14T05:36:43+00:00</lastmod>
+  <lastmod>2026-12-19T09:49:08+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/opentelemetry.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:49:32+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6392,7 +6392,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/overhead.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6417,7 +6417,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/owasp.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6447,7 +6447,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/packagist.html</loc>
-  <lastmod>2026-12-17T13:43:55+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6457,12 +6457,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pair.html</loc>
-  <lastmod>2026-12-17T17:05:24+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pam.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6497,7 +6497,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/parquet.html</loc>
-  <lastmod>2026-07-09T09:10:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:50:03+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6532,7 +6532,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/parser.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:50:44+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6617,7 +6617,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pcov.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:51:05+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6627,7 +6627,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pdf.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:51:56+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6647,7 +6647,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pear.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6682,7 +6682,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pgsql.html</loc>
-  <lastmod>2026-12-17T13:43:57+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6787,7 +6787,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6847,7 +6847,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/php_version_id.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6877,7 +6877,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pie.html</loc>
-  <lastmod>2026-12-17T13:44:04+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6912,7 +6912,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/png.html</loc>
-  <lastmod>2026-12-17T17:13:32+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6922,7 +6922,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/poison.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6932,7 +6932,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/poll-api.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -6972,12 +6972,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/portability.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ports-and-adapters.html</loc>
-  <lastmod>2026-09-17T09:02:37+00:00</lastmod>
+  <lastmod>2026-12-19T09:59:49+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7007,7 +7007,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pqc.html</loc>
-  <lastmod>2026-12-17T17:40:11+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7082,7 +7082,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7092,7 +7092,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/print.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7112,7 +7112,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/private.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7187,12 +7187,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/protected.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/protobuf.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:52:15+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7242,7 +7242,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/public.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7257,7 +7257,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/pwa.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7287,12 +7287,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/queue.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/quic.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7312,7 +7312,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/raci.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7397,7 +7397,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/rdkafka.html</loc>
-  <lastmod>2026-12-17T17:03:04+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7407,7 +7407,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/readability.html</loc>
-  <lastmod>2026-12-17T11:11:35+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7422,12 +7422,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/readline.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/readonly.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7492,7 +7492,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/redis.html</loc>
-  <lastmod>2026-12-17T16:58:50+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7657,7 +7657,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/resource-leak.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7712,7 +7712,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/return.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7737,7 +7737,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/rfc.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7752,7 +7752,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/rgb.html</loc>
-  <lastmod>2026-12-17T17:12:53+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7802,7 +7802,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/rsa.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7877,7 +7877,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/scandir.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7932,7 +7932,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/security.html</loc>
-  <lastmod>2026-12-17T13:44:05+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7952,7 +7952,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/self-hosted.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -7967,7 +7967,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/sem.html</loc>
-  <lastmod>2026-08-08T08:08:10+00:00</lastmod>
+  <lastmod>2026-12-19T09:52:30+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8017,7 +8017,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/sequence.html</loc>
-  <lastmod>2026-12-17T17:05:43+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8032,7 +8032,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/serialization.html</loc>
-  <lastmod>2026-09-12T07:51:06+00:00</lastmod>
+  <lastmod>2026-12-19T09:53:13+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8112,7 +8112,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/set.html</loc>
-  <lastmod>2026-12-17T17:05:58+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8362,7 +8362,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/socket-ext.html</loc>
-  <lastmod>2026-11-10T11:27:45+00:00</lastmod>
+  <lastmod>2026-12-19T09:53:49+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8377,17 +8377,17 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8577,12 +8577,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/ssl.html</loc>
-  <lastmod>2026-12-17T11:11:51+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8677,7 +8677,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/static.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8937,7 +8937,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/svm.html</loc>
-  <lastmod>2026-08-28T10:28:41+00:00</lastmod>
+  <lastmod>2026-12-19T09:54:35+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -8972,12 +8972,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/switch.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/swoole.html</loc>
-  <lastmod>2026-12-17T17:26:28+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9027,7 +9027,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/taint.html</loc>
-  <lastmod>2026-12-17T16:46:10+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9087,7 +9087,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/template.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9117,7 +9117,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/test-double.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9132,7 +9132,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9172,12 +9172,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/third-party-api.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/thread.html</loc>
-  <lastmod>2026-12-17T17:56:07+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9192,12 +9192,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/throw.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/throwable.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9247,7 +9247,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/tokenizer.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9267,7 +9267,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/trace.html</loc>
-  <lastmod>2026-12-17T13:44:03+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9277,7 +9277,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/trait.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9342,7 +9342,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/try-catch.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9392,7 +9392,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/type-coverage.html</loc>
-  <lastmod>2026-09-10T20:18:51+00:00</lastmod>
+  <lastmod>2026-12-19T09:54:55+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9402,7 +9402,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/type-erasure.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9422,7 +9422,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/type-parametricity.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9507,7 +9507,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/underscore.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9572,7 +9572,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/unset.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9592,7 +9592,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/upgrade.html</loc>
-  <lastmod>2026-12-17T13:44:00+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9637,7 +9637,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/use.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9707,7 +9707,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/var.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9782,7 +9782,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/version_compare.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9842,7 +9842,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/vulnerability.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9882,7 +9882,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/weakreference.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9942,7 +9942,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/while.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9982,7 +9982,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/worker.html</loc>
-  <lastmod>2026-12-17T17:03:22+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -9997,7 +9997,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/wrapper-designpattern.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -10057,12 +10057,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/xdebug.html</loc>
-  <lastmod>2026-09-17T09:13:08+00:00</lastmod>
+  <lastmod>2026-12-19T09:55:18+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/xhprof.html</loc>
-  <lastmod>2026-12-17T16:44:56+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -10082,7 +10082,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/xmlwriter.html</loc>
-  <lastmod>2026-08-08T08:10:54+00:00</lastmod>
+  <lastmod>2026-12-19T10:00:36+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -10107,12 +10107,12 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/yaml.html</loc>
-  <lastmod>2026-12-17T16:49:41+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/yield-from.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -10122,7 +10122,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/yield.html</loc>
-  <lastmod>2026-12-17T11:11:31+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>
@@ -10177,7 +10177,7 @@
  </url>
  <url>
   <loc>https://php-dictionary.readthedocs.io/en/latest/index/zts.html</loc>
-  <lastmod>2026-12-17T16:51:37+00:00</lastmod>
+  <lastmod>2026-12-19T09:21:23+00:00</lastmod>
   <changefreq>monthly</changefreq>
  </url>
  <url>

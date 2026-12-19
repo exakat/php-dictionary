@@ -1256,7 +1256,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "__invoke",
@@ -1606,7 +1606,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "__sleep",
@@ -1891,50 +1891,6 @@
         "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
     },
     {
-        "id": "abi",
-        "name": "ABI (Application Binary Interface)",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/abi.html",
-        "aliases": [
-            "application-binary-interface"
-        ],
-        "description": "An ABI, or application binary interface, is the low-level contract between compiled pieces of code. It defines calling conventions, data layout and struct sizes, exported symbol names, and how values are passed between a caller and a callee. Code compiled against one ABI cannot be loaded safely against another.\n\nFor PHP extensions, the ABI depends on the PHP version, the build (thread-safe ZTS or non-thread-safe NTS, debug or release) and the platform. A compiled extension, such as one installed through PIE, must match the PHP build it loads into, or PHP will refuse to load it or crash.\n\nAn API, by contrast, is the source-level contract. Source code can keep compiling against an unchanged API while the ABI breaks, which is why extensions are rebuilt for each PHP version.",
-        "code": "",
-        "documentation": "https://en.wikipedia.org/wiki/Application_binary_interface",
-        "related": [
-            "zts",
-            "nts",
-            "extension",
-            "pie"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://en.wikipedia.org/wiki/Application_binary_interface"
-            }
-        ],
-        "tags": [
-            "architecture",
-            "build"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:03:11 +0000"
-    },
-    {
         "id": "abs",
         "name": "abs()",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/abs.html",
@@ -2198,7 +2154,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "abstract-class",
@@ -2499,7 +2455,7 @@
             "Codeception": "https://codeception.com/"
         },
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 14:42:43 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "accessibility",
@@ -3098,7 +3054,7 @@
             "Neuron AI": "https://www.neuron-ai.dev/"
         },
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 14:41:47 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "ajax",
@@ -3519,7 +3475,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 27 Aug 2026 05:39:30 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "alternative-syntax",
@@ -3800,7 +3756,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "anemic-domain-model",
@@ -4047,7 +4003,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:31:34 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "anonymous-class",
@@ -4305,7 +4261,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 11 Aug 2026 14:41:02 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "aot",
@@ -4414,7 +4370,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 27 Aug 2026 05:39:14 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "api",
@@ -5080,7 +5036,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "argument",
@@ -5439,7 +5395,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "array-callable",
@@ -5943,7 +5899,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "array_column",
@@ -6297,7 +6253,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "array_find",
@@ -6932,7 +6888,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 05:31:03 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "array_push",
@@ -7528,7 +7484,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "artifact",
@@ -7622,7 +7578,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "ascii",
@@ -8156,7 +8112,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sun, 20 Sep 2026 18:49:18 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "asymmetric-cryptography",
@@ -8209,7 +8165,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "asymmetric-property",
@@ -9175,7 +9131,7 @@
             "Intelephense": "https://intelephense.com/"
         },
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "autoload",
@@ -10355,7 +10311,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "base64",
@@ -10598,7 +10554,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:31:16 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "behavior",
@@ -11638,7 +11594,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "body",
@@ -12092,7 +12048,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 20 Aug 2026 08:09:52 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "branch",
@@ -12300,7 +12256,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "broken-access-control",
@@ -12351,7 +12307,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "brownfield",
@@ -13251,7 +13207,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 11 Sep 2026 14:14:43 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "calendar",
@@ -13460,7 +13416,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:05:19 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "callable",
@@ -13511,7 +13467,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "callback",
@@ -13770,7 +13726,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "canary-token",
@@ -13882,7 +13838,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 26 Aug 2026 04:23:49 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "canned-response",
@@ -13937,7 +13893,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "canonical",
@@ -14042,7 +13998,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 16 Jul 2026 08:34:57 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "captcha",
@@ -14313,7 +14269,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "case-sensitivity",
@@ -14487,7 +14443,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "catchable-fatal-error",
@@ -14645,7 +14601,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 08:30:18 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "centralization",
@@ -14917,7 +14873,7 @@
     },
     {
         "id": "change-data-capture",
-        "name": "Change Data Capture (CDC)",
+        "name": "Change Data Capture",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/change-data-capture.html",
         "aliases": [
             "CDC"
@@ -14972,7 +14928,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 20:57:51 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "channel",
@@ -15032,7 +14988,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 16:41:00 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "chaos-engineering",
@@ -15087,7 +15043,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 07 Sep 2026 09:11:29 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "character",
@@ -15252,7 +15208,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 14:31:02 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "child-class",
@@ -15508,54 +15464,6 @@
         "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
     },
     {
-        "id": "cisa",
-        "name": "CISA",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/cisa.html",
-        "aliases": [
-            "cybersecurity-and-infrastructure-security-agency",
-            "kev"
-        ],
-        "description": "CISA, the Cybersecurity and Infrastructure Security Agency, is the US federal agency responsible for cybersecurity and critical infrastructure protection. It publishes security advisories and guidance, and it runs the Known Exploited Vulnerabilities (KEV) catalogue, a list of CVEs confirmed to be actively exploited in the wild.\n\nA CVE added to the KEV catalogue is a signal that it should be patched first. US federal agencies are required to remediate KEV entries within set deadlines.",
-        "code": "",
-        "documentation": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "related": [
-            "cve",
-            "vulnerability",
-            "security"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "CISA",
-                "url": "https://www.cisa.gov/"
-            }
-        ],
-        "tags": [
-            "security"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 10:09:46 +0000"
-    },
-    {
         "id": "cite",
         "name": "Class Interface Trait Enumeration (CITE)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/cite.html",
@@ -15606,7 +15514,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 12 Sep 2026 08:05:24 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "clamp",
@@ -15739,7 +15647,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "class-alias",
@@ -16549,7 +16457,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 04 Sep 2026 09:39:51 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "clone",
@@ -16619,7 +16527,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "close-naming",
@@ -17037,7 +16945,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 28 Aug 2026 09:39:42 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "cms",
@@ -17098,7 +17006,7 @@
             "Sulu": "https://sulu.io/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:45:03 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "coalesce",
@@ -17332,7 +17240,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "code-formatter",
@@ -17530,7 +17438,7 @@
             "Rector": "https://getrector.com/"
         },
         "popularity": "",
-        "modified": "Mon, 21 Sep 2026 04:20:32 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "code-generator",
@@ -18052,7 +17960,7 @@
         },
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:44:55 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "cold-cache",
@@ -18434,7 +18342,7 @@
             "Apache Parquet": "https://parquet.apache.org/"
         },
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "comma",
@@ -19315,7 +19223,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "complexity",
@@ -19546,7 +19454,7 @@
         },
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:45:14 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "composer.json",
@@ -20660,7 +20568,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "constant",
@@ -20728,7 +20636,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "constant-case",
@@ -21195,7 +21103,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "container",
@@ -21472,7 +21380,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "contract",
@@ -21594,7 +21502,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "contribution",
@@ -23235,7 +23143,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 17 Aug 2026 09:38:31 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "csv-injection",
@@ -24171,7 +24079,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "data-lakehouse",
@@ -24442,11 +24350,7 @@
             "primary-key",
             "soft-delete",
             "stored-xss",
-            "surrogate-key",
-            "data-lake",
-            "flat-file",
-            "mpp-database",
-            "streaming-database"
+            "surrogate-key"
         ],
         "citations": [
             {
@@ -24472,7 +24376,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "database-commit",
@@ -24621,7 +24525,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 19 Aug 2026 08:26:00 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "datastructure",
@@ -24692,7 +24596,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 14 Aug 2026 07:52:36 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "date",
@@ -25804,7 +25708,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "declare-encoding",
@@ -25960,7 +25864,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "decoupling",
@@ -26282,7 +26186,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "default-parameter",
@@ -26581,7 +26485,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "defined",
@@ -27380,7 +27284,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 09:34:24 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "dereferencing",
@@ -28230,7 +28134,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "dirname",
@@ -29130,7 +29034,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "docblock",
@@ -30570,7 +30474,7 @@
         "name": "Data Structure",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/ds.html",
         "aliases": [],
-        "description": "Data Structures, is a PHP extension which provides efficient data structures, provided as an alternative to the array. It is available since PHP 7.\n\nIn particular, it provides the following structures: \n\n+ Collection\n+ Sequence\n+ Vector\n+ Deque\n+ Map\n+ Pair\n+ Set\n+ Stack\n+ Queue\n+ ``PriorityQueue``.",
+        "description": "Data Structures, is a PHP extension which provides efficient data structures, provided as an alternative to the array. It is available since PHP 7.\n\nIn particular, it provides the following structures: \n\n+ Collection\n+ Sequence\n+ Vector\n+ Deque\n+ Map\n+ Pair\n+ Set\n+ Stack\n+ Queue\n+ PriorityQueue.",
         "code": "<?php\n\n    $stack = [];\n    $stack[] = first;\n    $stack[] = second;\n    // same as array_push($stack, second);\n    \n    echo array_pop($stack); // Outputs: second\n\n?>",
         "documentation": "https://medium.com/@rtheunissen/efficient-data-structures-for-php-7-9dda7af674cd",
         "related": [
@@ -30616,14 +30520,14 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:08:31 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "dsn",
         "name": "Data Source Name (DSN)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/dsn.html",
         "aliases": [],
-        "description": "A ``DSN`` is a string that describes a database location and access. \n\nThe format of a DSN is usually specified by the target database. For example: \n\n+ MySQL: ``mysql:host=localhost;dbname=test``\n+ Oracle: ``oci:dbname=//localhost:1521/mydb``\n+ PostgreSQL: ``pgsql:host=localhost;port=5432;dbname=testdb;user=yes;password=mypass``\n+ SQLite: ``sqlite:/opt/databases/mydb.sq3``\n\nDSN is closely related to the PDO extension.",
+        "description": "A DSN is a string that describes a database location and access. \n\nThe format of a DSN is usually specified by the target database. For example: \n\n+ MySQL: 'mysql:host=localhost;dbname=test'\n+ Oracle: 'oci:dbname=//localhost:1521/mydb'\n+ PostgreSQL: 'pgsql:host=localhost;port=5432;dbname=testdb;user=bruce;password=mypass'\n+ SQLite: 'sqlite:/opt/databases/mydb.sq3'\n\nDSN is closely related to the PDO extension.",
         "code": "<?php\n\n    $dbh = new PDO('mysql:host=localhost;dbname=test', $user, $pass);\n\n?>",
         "documentation": "https://www.php.net/manual/en/pdo.connections.php",
         "related": [
@@ -30671,7 +30575,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:09:24 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "dto",
@@ -31378,7 +31282,7 @@
             "m_e",
             "euler"
         ],
-        "description": "The letter ``e``, or ``E``, plays several distinct roles:\n\n+ Floating number format: ``e`` is used as part of a float literal to denote a power of 10. ``1.5e3`` means ``1.5 \u00d7 10\u00b3 = 1500``, and ``7E-10`` means ``7 \u00d7 10\u207b\u00b9\u2070``. The letter is case-insensitive in this context. It is not an operator; it is part of the numeric syntax\n+ Exponential constant: ``M_E`` is a PHP predefined math constant equal to Euler's number ``e \u2248 2.718281828459045``. It is the base of the natural logarithm, and satisfies ``log(M_E) === 1``. The function ``exp(1)`` also returns this value, although floating-point rounding means ``exp(1) === M_E`` may evaluate to ``false``\n+ Euler constant: ``M_EULER`` is a distinct PHP constant, equal to the Euler constant ``\u03b3 \u2248 0.5772156649015329``. It is also called ``Euler``-``Mascheroni``, or gamma. It should not be confused with ``M_E``\n+ Error constant prefix: all PHP error level constants start with ``E_``: ``E_ERROR``, ``E_WARNING``, ``E_NOTICE``, ``E_DEPRECATED``, ``E_ALL``, and others. They are used with ``error_reporting()`` and combined with bitwise operators\n+ Escape sequence for escape character: in double-quoted strings and heredocs, ``\\e`` is the escape sequence for the ESC character, ASCII 27, ``0x1B``. It is used in ANSI terminal escape codes.\n",
+        "description": "The letter ``e``, or ``E``, plays several distinct roles:\n\n+ Floating number format: ``e`` is used as part of a float literal to denote a power of 10. ``1.5e3`` means ``1.5 \u00d7 10\u00b3 = 1500``, and ``7E-10`` means ``7 \u00d7 10\u207b\u00b9\u2070``. The letter is case-insensitive in this context. It is not an operator; it is part of the numeric syntax\n+ Exponential constant: ``M_E`` is a PHP predefined math constant equal to Euler's number ``e \u2248 2.718281828459045``. It is the base of the natural logarithm, and satisfies ``log(M_E) === 1``. The function ``exp(1)`` also returns this value, although floating-point rounding means ``exp(1) === M_E`` may evaluate to ``false``\n+ Euler constant: ``M_EULER`` is a distinct PHP constant, equal to the Euler constant ``\u03b3 \u2248 0.5772156649015329``. It is also called Euler-Mascheroni, or gamma. It should not be confused with ``M_E``\n+ Error constant prefix: all PHP error level constants start with ``E_``: ``E_ERROR``, ``E_WARNING``, ``E_NOTICE``, ``E_DEPRECATED``, ``E_ALL``, and others. They are used with ``error_reporting()`` and combined with bitwise operators\n+ Escape sequence for escape character: in double-quoted strings and heredocs, ``\\e`` is the escape sequence for the ESC character, ASCII 27, ``0x1B``. It is used in ANSI terminal escape codes.\n",
         "code": "<?php\n\n    // e in float scientific notation\n    $a = 1.5e3;   // 1500.0\n    $b = 7E-10;   // 0.0000000007\n    $c = 1e308;   // close to PHP_FLOAT_MAX\n\n    // M_E : Euler's number\n    echo M_E;             // 2.718281828459\n    echo exp(1);          // 2.718281828459\n    echo log(M_E);        // 1\n\n    // M_EULER : Euler-Mascheroni constant (different from M_E)\n    echo M_EULER;         // 0.57721566490153\n\n    // E_ error level constants\n    error_reporting(E_ALL);\n    error_reporting(E_ERROR | E_WARNING);\n\n    // \\e escape sequence : ESC character for ANSI terminal codes\n    echo \"\\e[31mRed text\\e[0m\\n\";\n\n?>",
         "documentation": "https://www.php.net/manual/en/language.types.float.php",
         "related": [
@@ -31423,7 +31327,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:09:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "each",
@@ -31470,7 +31374,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 16:41:00 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "early-binding",
@@ -31570,7 +31474,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "echo-tag",
@@ -31730,7 +31634,7 @@
             "edge",
             "compute-at-the-edge"
         ],
-        "description": "Edge computing, also called compute at the edge, is a distributed computing paradigm that processes data at or near the source: at the network edge, close to the user or device, rather than routing all computation to a centralised data centre. The goal is to reduce latency, bandwidth consumption, and round-trip time.\n\nIn web development, the edge typically refers to CDN Points of Presence, ``PoPs``, distributed globally. Logic executed at the edge runs within milliseconds of the end user, avoiding the latency of a transatlantic round trip to an origin server.\n\nPHP at the edge is an emerging area. Cloudflare Workers do not natively support PHP, but experimental projects explore WebAssembly-compiled PHP. FrankenPHP supports edge-style persistent workers. ``AWS Lambda@Edge`` runs serverless functions at ``CloudFront PoPs``, and ``Bref`` enables PHP on Lambda.\n\nCommon edge use cases: ``A/B testing``, personalisation headers, authentication token validation, geo-routing, bot detection, and serving cached responses without hitting the origin.",
+        "description": "Edge computing, also called compute at the edge, is a distributed computing paradigm that processes data at or near the source: at the network edge, close to the user or device, rather than routing all computation to a centralised data centre. The goal is to reduce latency, bandwidth consumption, and round-trip time.\n\nIn web development, the edge typically refers to CDN Points of Presence, PoPs, distributed globally. Logic executed at the edge runs within milliseconds of the end user, avoiding the latency of a transatlantic round trip to an origin server.\n\nPHP at the edge is an emerging area. Cloudflare Workers do not natively support PHP, but experimental projects explore WebAssembly-compiled PHP. FrankenPHP supports edge-style persistent workers. AWS Lambda@Edge runs serverless functions at CloudFront PoPs, and Bref enables PHP on Lambda.\n\nCommon edge use cases: ``A/B testing``, personalisation headers, authentication token validation, geo-routing, bot detection, and serving cached responses without hitting the origin.",
         "code": "<?php\n\n    // PHP on the edge via AWS Lambda@Edge (using Bref)\n    // Triggered at CloudFront request/response lifecycle\n    \n    return function (array $event): array {\n        $request = $event['Records'][0]['cf']['request'];\n        $headers = $request['headers'];\n    \n        // Geo-routing: redirect based on CloudFront-provided country header\n        $country = $headers['cloudfront-viewer-country'][0]['value'] ?? 'US';\n    \n        if ($country === 'DE') {\n            return [\n                'status'      => '302',\n                'statusDescription' => 'Found',\n                'headers'     => [\n                    'location' => [['key' => 'Location', 'value' => 'https://de.example.com' . $request['uri']]],\n                ],\n            ];\n        }\n    \n        return $request; // pass through to origin\n    };\n\n?>",
         "documentation": "https://en.wikipedia.org/wiki/Edge_computing",
         "related": [
@@ -31768,7 +31672,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:10:32 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "edge-triggered",
@@ -31777,7 +31681,7 @@
         "aliases": [
             "EPOLLET"
         ],
-        "description": "Edge-triggered is an I/O notification mode where the system notifies a watcher only when the stream transitions from not-ready to ready, rather than continuously while the condition holds.\n\nThis is the opposite of level-triggered mode: a level-triggered watcher fires on every poll cycle as long as data is available, while an edge-triggered watcher fires exactly once per new arrival. As a consequence, edge-triggered handlers must drain the buffer completely on each notification, or they risk never being notified about the remaining data.\n\nEdge-triggered mode reduces spurious wake-ups and is more efficient under high throughput, but it demands careful implementation. It maps to ``EPOLLET`` in the Linux ``epoll`` API and to ``EV_CLEAR`` in BSD ``kqueue``.\n\nIn the future version 8.6, the ``Io\\Poll`` API exposes edge-triggered behaviour through the ``Event::EdgeTriggered`` enum case, which can be combined with ``Event::Read`` or ``Event::Write`` when adding a watcher to a ``Context``.",
+        "description": "Edge-triggered is an I/O notification mode where the system notifies a watcher only when the stream transitions from not-ready to ready, rather than continuously while the condition holds.\n\nThis is the opposite of level-triggered mode: a level-triggered watcher fires on every poll cycle as long as data is available, while an edge-triggered watcher fires exactly once per new arrival. As a consequence, edge-triggered handlers must drain the buffer completely on each notification, or they risk never being notified about the remaining data.\n\nEdge-triggered mode reduces spurious wake-ups and is more efficient under high throughput, but it demands careful implementation. It maps to ``EPOLLET`` in the Linux epoll API and to ``EV_CLEAR`` in BSD kqueue.\n\nIn the future version 8.6, the ``Io\\Poll`` API exposes edge-triggered behaviour through the ``Event::EdgeTriggered`` enum case, which can be combined with ``Event::Read`` or ``Event::Write`` when adding a watcher to a ``Context``.",
         "code": "<?php\n\nuse Io\\Poll\\Context;\nuse Io\\Poll\\Event;\n\n$context = new Context();\n\n// Notify only on state transition, not continuously\n$context->add($stream, Event::Read | Event::EdgeTriggered, function ($handle) {\n    // Must read until fread() returns false or empty string\n    while ($chunk = fread($handle->stream, 8192)) {\n        echo $chunk;\n    }\n});\n\n$context->run();\n\n?>",
         "documentation": "https://man7.org/linux/man-pages/man7/epoll.7.html",
         "related": [
@@ -31816,7 +31720,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:11:00 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "effect-system",
@@ -31941,7 +31845,7 @@
         "name": "Elephpant",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/elephpant.html",
         "aliases": [],
-        "description": "The elephpant is the generic name for the unofficial logo of PHP. It was designed by ``Vincent Pontier``. \n\nLater, it was transformed into a cute plush toy by ``Damien Seguy``.\n\nThe name elePHPant is a neologism, and is characteristic of the PHP community. The extra P in the word elephant makes the name of PHP appear, while turning the word into a tongue-twister.",
+        "description": "The elephpant is the generic name for the unofficial logo of PHP. It was designed by Vincent Pontier. \n\nLater, it was transformed into a cute plush toy by Damien Seguy.\n\nThe name elePHPant is a neologism, and is characteristic of the PHP community. The extra P in the word elephant makes the name of PHP appear, while turning the word into a tongue-twister.",
         "code": "",
         "documentation": "https://www.elephpant.com/",
         "related": [
@@ -32005,7 +31909,7 @@
         },
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:11:38 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "ellipsis",
@@ -32313,7 +32217,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "empty-string",
@@ -32526,7 +32430,7 @@
         "name": "Encoding",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/encoding.html",
         "aliases": [],
-        "description": "Encoding is a generic term, and is used in different places:\n\n+ Text encoding, for manipulations with ``iconv`` or ``mbstring``\n+ Declare encoding, with the declare keyword\n+ HTTP encoding, for input and output operations\n\nText encoding is the process of converting characters into a specific format that can be stored, processed, or transmitted by computers. Different encodings represent characters as a series of bytes. The default encoding for text is UTF-8, which as the most general usage. Many other encoding exist.",
+        "description": "Encoding is a generic term, and is used in different places:\n\n+ Text encoding, for manipulations with iconv or mbstring\n+ Declare encoding, with the declare keyword\n+ HTTP encoding, for input and output operations\n\nText encoding is the process of converting characters into a specific format that can be stored, processed, or transmitted by computers. Different encodings represent characters as a series of bytes. The default encoding for text is UTF-8, which as the most general usage. Many other encoding exist.",
         "code": "",
         "documentation": "https://en.wikipedia.org/wiki/Character_encoding",
         "related": [
@@ -32558,10 +32462,7 @@
             "portability"
         ],
         "packagist": [],
-        "extensions": [
-            "iconv",
-            "mbstring"
-        ],
+        "extensions": [],
         "analyzers": [],
         "cobblers": [],
         "rule": "",
@@ -32573,7 +32474,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:11:58 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "encoding-text",
@@ -32638,7 +32539,7 @@
         "aliases": [
             "e2e"
         ],
-        "description": "End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective. End to end testing is simulating real user interactions through the actual user interface, hitting real servers and databases.\n\nEnd to end tests are critical to ensure a smooth experience for the user. They also require a duplication of the server environment, and they include the user's scope, that may have high variability. End to end tests should be covering the most critical paths, not hundreds, as they're slow and fragile.",
+        "description": "End to end tests are integration tests that cover the entire application, so it checks that it works correctly from the user's perspective. End to end testing is simulating real user interactions through the actual UI, hitting real servers and databases.\n\nEnd to end tests are critical to ensure a smooth experience for the user. They also require a duplication of the server environment, and they include the user's scope, that may have high variability. E2E tests should be covering the most critical paths, not hundreds, as they're slow and fragile.\n",
         "code": "",
         "documentation": "https://en.wikipedia.org/wiki/Integration_testing",
         "related": [
@@ -32674,7 +32575,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:12:26 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "engine",
@@ -32888,7 +32789,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "enum-case",
@@ -33003,7 +32904,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:12:34 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "environment",
@@ -33252,7 +33153,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:04:06 +0000"
+        "modified": "Sat, 19 Dec 2026 09:21:03 +0000"
     },
     {
         "id": "error",
@@ -33311,7 +33212,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "error-handler",
@@ -33984,11 +33885,7 @@
             "foreign-key",
             "pipeline",
             "silent",
-            "validation",
-            "data-lake",
-            "data-lakehouse",
-            "data-warehouse",
-            "mpp-database"
+            "validation"
         ],
         "citations": [
             {
@@ -34025,7 +33922,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "eval",
@@ -34084,7 +33981,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "event-driven",
@@ -34201,7 +34098,7 @@
             "Revolt": "https://revolt.run/"
         },
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "event-replay",
@@ -34364,7 +34261,7 @@
             "EventStoreDB": "https://www.eventstore.com/"
         },
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "event-storming",
@@ -34613,7 +34510,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "exception-chain",
@@ -34710,7 +34607,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "excimer",
@@ -35309,7 +35206,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "explanation",
@@ -35802,7 +35699,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "extension",
@@ -35826,11 +35723,7 @@
             "readline",
             "filter",
             "gettext",
-            "mysqli",
-            "abi",
-            "inline-assembly",
-            "installation",
-            "keymap"
+            "mysqli"
         ],
         "citations": [
             {
@@ -35873,7 +35766,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "extension-method",
@@ -37163,7 +37056,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "fgetc",
@@ -37408,7 +37301,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 15 Jun 2026 11:03:58 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "file",
@@ -37975,7 +37868,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "final-class-constant",
@@ -38075,7 +37968,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "finfo",
@@ -38286,7 +38179,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 08:33:47 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "firewall",
@@ -38988,7 +38881,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "footgun",
@@ -39169,7 +39062,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "foreach",
@@ -39238,7 +39131,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "foreign-key",
@@ -39686,7 +39579,7 @@
             "October CMS": "https://octobercms.com/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:50:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "fread",
@@ -40236,7 +40129,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "function-subscripting",
@@ -40535,7 +40428,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 26 Aug 2026 10:02:51 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "fuzzing",
@@ -40852,7 +40745,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 11 Aug 2026 08:40:35 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "generative-engine-optimization",
@@ -41026,7 +40919,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "geoip",
@@ -41080,7 +40973,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 15:00:24 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "geolocation",
@@ -41935,7 +41828,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "global-code",
@@ -42392,7 +42285,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "gradual-type-checking",
@@ -42913,7 +42806,7 @@
             "AMPHP": "https://amphp.org/"
         },
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "grpc",
@@ -44289,7 +44182,7 @@
     },
     {
         "id": "hmac",
-        "name": "Hash-based Message Autentication Code (HMAC)",
+        "name": "HMAC",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/hmac.html",
         "aliases": [
             "hash-based-message-authentication-code"
@@ -44340,7 +44233,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:00:33 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "hoisting",
@@ -45509,7 +45402,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "http-headers",
@@ -46151,7 +46044,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "identical",
@@ -46581,7 +46474,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "iffectation",
@@ -46668,7 +46561,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "image",
@@ -46725,7 +46618,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 09:35:29 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "image-injection",
@@ -46786,7 +46679,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 05:31:03 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "imagick",
@@ -46841,7 +46734,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 14 Aug 2026 07:52:09 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "imagickexception",
@@ -46936,11 +46829,11 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sun, 16 Aug 2026 07:46:06 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "imap",
-        "name": "Internet Message Access Protocol (IMAP)",
+        "name": "IMAP",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/imap.html",
         "aliases": [],
         "description": "``IMAP``, for Internet Message Access Protocol, is a PHP extension that provides functions to connect to mail servers over IMAP, POP3, and NNTP, list and search mailboxes, fetch message headers and bodies, and manage flags such as read, deleted, or flagged.\n\nThe extension is built on the c-client library. A connection is opened with ``imap_open()`` against a mailbox specification that includes the server, port, and protocol, for example ``{imap.example.com:993/imap/ssl}INBOX``. Once connected, functions such as ``imap_search()``, ``imap_fetchbody()``, and ``imap_headerinfo()`` are used to read mail, while ``imap_mail_move()`` and ``imap_delete()`` manage messages.\n\nThe IMAP extension has been removed from the PHP core distribution as of PHP 8.4 and moved to PECL, reflecting both its declining use, most projects now talk to mail providers over an HTTP API, and the fact that the underlying c-client library is largely unmaintained. Projects that still need IMAP access on PHP 8.4+ must install the PECL package explicitly or switch to a pure-PHP IMAP client library.",
@@ -46985,7 +46878,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:00:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "immutable",
@@ -47195,7 +47088,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "implicit",
@@ -47564,7 +47457,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "include_path",
@@ -47917,7 +47810,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "index-array",
@@ -48082,7 +47975,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "indirect-reference-map",
@@ -48933,7 +48826,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 07:47:14 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "instance",
@@ -49051,7 +48944,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "insteadof",
@@ -49102,7 +48995,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "instruction",
@@ -49437,7 +49330,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "intermediate-representation",
@@ -49492,7 +49385,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "internals",
@@ -50299,7 +50192,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "is_a",
@@ -50884,7 +50777,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:07 +0000"
     },
     {
         "id": "iterable",
@@ -51329,17 +51222,17 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "jpg",
-        "name": "Joint Photographic Experts Group (JPEG)",
+        "name": "JPEG",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/jpg.html",
         "aliases": [
             "jpeg"
         ],
         "description": "JPEG, the Joint Photographic Experts Group, is a lossy image compression format widely used for photographs and complex images. It is identified by the file extensions ``.jpg`` and ``.jpeg``.\n\nJPEG compression reduces file size by discarding some image data, making it suitable for photographs but less ideal for images with sharp edges or text.\n\nPHP's GD extension handles JPEG images with functions such as ``imagecreatefromjpeg()``, ``imagejpeg()``, and ``imagecolorat()``. ``imagejpeg()`` accepts an optional quality parameter from 0 to 100.",
-        "code": "<?php\n\n    $image = imagecreatefromjpeg('input.jpg');\n    \n    // Resize or manipulate...\n    \n    imagejpeg($image, 'output.jpg', 85); // Save at quality 85\n    imagedestroy($image);\n\n?>",
+        "code": "<?php\n\n$image = imagecreatefromjpeg('input.jpg');\n\n// Resize or manipulate...\n\nimagejpeg($image, 'output.jpg', 85); // Save at quality 85\nimagedestroy($image);\n\n?>",
         "documentation": "https://www.php.net/manual/en/function.imagejpeg.php",
         "related": [
             "gif",
@@ -51387,7 +51280,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:03:46 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "json",
@@ -51477,7 +51370,7 @@
     },
     {
         "id": "json-ld",
-        "name": "JSON for Linking Data (JSON-LD)",
+        "name": "JSON-LD",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/json-ld.html",
         "aliases": [
             "jsonld"
@@ -51530,7 +51423,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:01:22 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "json_decode",
@@ -52057,7 +51950,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "keyword",
@@ -52108,7 +52001,7 @@
     },
     {
         "id": "kiss",
-        "name": "Keep It Simple, Stupid (KISS)",
+        "name": "KISS",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/kiss.html",
         "aliases": [],
         "description": "KISS stands for ``Keep It Simple, Stupid``. It is a design principle that emphasizes the importance of simplicity in system design, development, and problem-solving. The idea is to avoid unnecessary complexity, which can lead to confusion, errors, and inefficiency.",
@@ -52157,7 +52050,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:01:37 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "kubernetes",
@@ -52473,7 +52366,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 07 Sep 2026 08:38:21 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "late-static-binding",
@@ -52593,7 +52486,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "latin1",
@@ -53205,7 +53098,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "legacy",
@@ -53664,7 +53557,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "licence",
@@ -53821,7 +53714,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 15 Jun 2026 11:03:59 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "line-feed",
@@ -54100,7 +53993,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 05:55:53 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "liskov",
@@ -54207,7 +54100,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "list-comprehension",
@@ -54479,7 +54372,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "load-balancer",
@@ -54643,54 +54536,6 @@
         "brand": "",
         "popularity": "",
         "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
-    },
-    {
-        "id": "local-first",
-        "name": "Local-First",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/local-first.html",
-        "aliases": [
-            "local-first-software",
-            "offline-first"
-        ],
-        "description": "Local-first is a software design where the user's device holds the primary copy of the data and the application works on it directly, with no server round-trip needed for reads and writes. A server is used to sync changes between devices when it is available, rather than being the single source of truth. The application keeps working offline, and edits made on several devices are merged afterwards.\n\nKey properties:\n\n+ Reads and writes hit local storage first, so the interface responds without waiting for the network.\n+ The data stays usable offline and survives a server outage.\n+ Changes made on different devices are merged by a sync engine. Conflict-free replicated data types (CRDTs) or explicit conflict rules handle the cases where two devices edit the same record.\n+ The user keeps more control over their data, since a copy lives on their own device.\n\nIn a PHP project, the server side is usually a sync endpoint that stores and relays changes between devices, while the local store lives in the browser (IndexedDB, OPFS) or in a desktop app (SQLite). PHP does not run on the device itself, so a PHP-only stack cannot be local-first on its own.\n\nContrast with a server-first (or cloud-first) design, where the server holds the source of truth and the client is a thin view that needs a connection to work.",
-        "code": "",
-        "documentation": "https://www.inkandswitch.com/essay/local-first/",
-        "related": [
-            "offline-first",
-            "architecture"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://www.inkandswitch.com/essay/local-first/"
-            },
-            {
-                "@type": "CreativeWork",
-                "name": "Local-first software: You own your data, in spite of the cloud",
-                "url": "https://www.inkandswitch.com/essay/local-first/"
-            }
-        ],
-        "tags": [
-            "architecture",
-            "sync"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 10:05:51 +0000"
     },
     {
         "id": "local-variable",
@@ -55259,7 +55104,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 12 Aug 2026 04:18:41 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "lossy",
@@ -55314,7 +55159,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 12 Aug 2026 04:19:17 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "lsp",
@@ -55359,7 +55204,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "lvalue",
@@ -55407,7 +55252,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "machine-learning",
@@ -55520,7 +55365,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "magento",
@@ -55572,7 +55417,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "magic",
@@ -55733,7 +55578,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "magic-hash",
@@ -55785,7 +55630,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "magic-in-the-code",
@@ -56328,7 +56173,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "man-in-the-middle",
@@ -56759,7 +56604,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "math",
@@ -56825,7 +56670,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "max_execution_time",
@@ -57228,7 +57073,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "md5",
@@ -59818,7 +59663,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 14 Jul 2026 05:35:21 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "monitoring",
@@ -59841,11 +59686,7 @@
             "qos",
             "reliability",
             "sla",
-            "percentile",
-            "canary-token",
-            "distributed-tracing",
-            "nines",
-            "resilience"
+            "percentile"
         ],
         "citations": [
             {
@@ -59882,7 +59723,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "monkey-patch",
@@ -61077,7 +60918,7 @@
             "MariaDB": "https://mariadb.org/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:54:49 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "mysqli",
@@ -61626,7 +61467,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "namespace-alias",
@@ -62044,7 +61885,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "nativephp",
@@ -62559,7 +62400,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "new-in-initializer",
@@ -63544,49 +63385,6 @@
         "brand": "",
         "popularity": "",
         "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
-    },
-    {
-        "id": "nts",
-        "name": "NTS (Non-Thread-Safe)",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/nts.html",
-        "aliases": [
-            "non-thread-safe"
-        ],
-        "description": "NTS, for Non-Thread-Safe, is a build of PHP compiled without the thread-safety layer. It assumes that one request runs in one process or one thread at a time, so it keeps its interpreter state in plain global variables. It is the usual build for the CLI, for PHP-FPM and for prefork Apache.\n\nKey points:\n\n+ The default build when --enable-zts is not given; reported as PHP_ZTS = 0 in the PHP_ZTS constant.\n+ Slightly faster and lighter than a ZTS build, since it has no thread-safety layer.\n+ Extensions must be built for NTS to load into an NTS PHP.\n+ An extension compiled for NTS cannot be loaded into a ZTS build, and the reverse also applies.\n\nThe opposite build is ZTS (Zend Thread Safety), used by threaded servers such as Apache worker and event MPMs, or FrankenPHP.",
-        "code": "<?php\n\n    // Check at runtime which build is running.\n    var_dump(PHP_ZTS);  // int(0) on an NTS build, int(1) on a ZTS build\n",
-        "documentation": "",
-        "related": [
-            "zts",
-            "thread",
-            "abi"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "What is thread safe or non-thread safe in PHP ?",
-                "url": "https://www.geeksforgeeks.org/php/what-is-thread-safe-or-non-thread-safe-in-php/"
-            }
-        ],
-        "tags": [
-            "architecture",
-            "build"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:05:42 +0000"
     },
     {
         "id": "null",
@@ -65148,7 +64946,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "offset",
@@ -66117,7 +65915,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "openswoole",
@@ -66200,6 +65998,7 @@
         ],
         "tags": [
             "extension",
+            "acronym",
             "distributed-systems"
         ],
         "packagist": [
@@ -66222,7 +66021,7 @@
             "tideways": "https://tideways.com/"
         },
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:01:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "operand",
@@ -67536,10 +67335,10 @@
     },
     {
         "id": "owasp",
-        "name": "Open Web Application Security Project (OWASP)",
+        "name": "OWASP",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/owasp.html",
         "aliases": [],
-        "description": "OWASP stands for ``Open Web Application Security Project``. It is an organization that educates people to design, code and maintain secure applications.\n\nOWASP is famous for the TOP 10: a list of the top 10 threats to web applications. It is updated every three years.",
+        "description": "OWASP stands for Open Web Application Security Project. It is an organization that educates people to design, code and maintain secure applications.\n\nOWASP is famous for the TOP 10: a list of the top 10 threats to web applications. It is updated every three years.",
         "code": "",
         "documentation": "https://owasp.org/",
         "related": [
@@ -67586,7 +67385,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:02:08 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "p2p",
@@ -67941,7 +67740,7 @@
             "Composer": "https://getcomposer.org/"
         },
         "popularity": "",
-        "modified": "Fri, 18 Sep 2026 04:55:46 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pagination",
@@ -68051,7 +67850,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 21 Aug 2026 07:18:03 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "paradigm",
@@ -68803,7 +68602,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "partial-application",
@@ -69658,7 +69457,8 @@
         ],
         "tags": [
             "extension",
-            "testing"
+            "testing",
+            "acronym"
         ],
         "packagist": [],
         "extensions": [
@@ -69677,7 +69477,7 @@
             "PHPUnit": "https://phpunit.de/"
         },
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:02:22 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pcre",
@@ -69722,13 +69522,13 @@
     },
     {
         "id": "pdf",
-        "name": "Portable Document Format (PDF)",
+        "name": "PDF",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/pdf.html",
         "aliases": [
             "portable-document-format"
         ],
-        "description": "PDF, ``Portable Document Format``, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.\n\nPHP does not include a built-in PDF extension in its standard library. Several libraries are available: ``TCPDF`` and ``FPDF`` generate PDFs from scratch using PHP code; ``mPDF`` converts HTML/CSS to PDF; and ``Dompdf`` also renders HTML to PDF.\n\nFor reading or manipulating existing PDFs, ``smalot/pdfparser`` extracts text and metadata, and tools like ``pdftk`` can be called via ``exec()``.\n\nThe ``libharu`` extension provides a binding to the Haru Free PDF Library.",
-        "code": "<?php\n\n    // Using Dompdf to generate a PDF from HTML\n    use Dompdf\\Dompdf;\n    \n    $dompdf = new Dompdf();\n    $dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');\n    $dompdf->setPaper('A4', 'portrait');\n    $dompdf->render();\n    \n    // Output to browser\n    $dompdf->stream('document.pdf', ['Attachment' => false]);\n\n?>",
+        "description": "PDF, Portable Document Format, is a file format developed by Adobe that presents documents independently of software, hardware, or operating system. It is widely used for reports, invoices, contracts, and other print-ready documents.\n\nPHP does not include a built-in PDF extension in its standard library. Several libraries are available: ``TCPDF`` and ``FPDF`` generate PDFs from scratch using PHP code; ``mPDF`` converts HTML/CSS to PDF; and ``Dompdf`` also renders HTML to PDF.\n\nFor reading or manipulating existing PDFs, ``smalot/pdfparser`` extracts text and metadata, and tools like ``pdftk`` can be called via ``exec()``.\n\nThe ``libharu`` extension provides a binding to the Haru Free PDF Library.",
+        "code": "<?php\n\n// Using Dompdf to generate a PDF from HTML\nuse Dompdf\\Dompdf;\n\n$dompdf = new Dompdf();\n$dompdf->loadHtml('<h1>Hello, PDF!</h1><p>Generated by PHP.</p>');\n$dompdf->setPaper('A4', 'portrait');\n$dompdf->render();\n\n// Output to browser\n$dompdf->stream('document.pdf', ['Attachment' => false]);\n\n?>",
         "documentation": "https://en.wikipedia.org/wiki/PDF",
         "related": [
             "image",
@@ -69776,7 +69576,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:03:42 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pdo",
@@ -69922,10 +69722,10 @@
     },
     {
         "id": "pear",
-        "name": "PHP Extension and Application Repository (PEAR)",
+        "name": "PEAR",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/pear.html",
         "aliases": [],
-        "description": "PEAR stands for ``PHP Extension and Application Repository``. It was a framework and distribution system for reusable PHP components, libraries, and software packages. PEAR provides a structured and standardized way to package and distribute PHP code, making it easier for developers to share and reuse code across projects. \n\nNowadays, PEAR is not much used anymore and is replaced by composer.",
+        "description": "PEAR stands for 'PHP Extension and Application Repository'. It was a framework and distribution system for reusable PHP components, libraries, and software packages. PEAR provides a structured and standardized way to package and distribute PHP code, making it easier for developers to share and reuse code across projects. \n\nNowadays, PEAR is not much used anymore and is replaced by composer.",
         "code": "",
         "documentation": "http://pear.php.net/",
         "related": [
@@ -69965,7 +69765,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:03:02 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pecl",
@@ -70358,7 +70158,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 15 Jun 2026 11:03:59 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "phantom-type",
@@ -71494,7 +71294,7 @@
     },
     {
         "id": "php-rfc",
-        "name": "PHP Request for comments (PHP RFC)",
+        "name": "PHP RFC",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/php-rfc.html",
         "aliases": [
             "change-proposal"
@@ -71539,7 +71339,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:03:35 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "php-runtime",
@@ -72084,7 +71884,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "phpdoc",
@@ -72413,7 +72213,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pipe",
@@ -72765,7 +72565,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 10 Sep 2026 20:18:51 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pointer",
@@ -72920,7 +72720,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "polling",
@@ -73362,7 +73162,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 19 Aug 2026 07:53:13 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "ports-and-adapters",
@@ -74326,7 +74126,7 @@
     },
     {
         "id": "primary-key",
-        "name": "Primary Key (PK)",
+        "name": "Primary Key",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/primary-key.html",
         "aliases": [
             "PK"
@@ -74375,7 +74175,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:04:22 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "primitive-obsession",
@@ -74467,7 +74267,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "print_r",
@@ -74683,7 +74483,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "prng",
@@ -75533,7 +75333,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "protobuf",
@@ -75570,6 +75370,7 @@
         ],
         "tags": [
             "extension",
+            "acronym",
             "serialization"
         ],
         "packagist": [
@@ -75589,7 +75390,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:04:36 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "protocol",
@@ -76132,7 +75933,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "pubsub",
@@ -76254,7 +76055,7 @@
     },
     {
         "id": "pwa",
-        "name": "Progressive Web App (PWA)",
+        "name": "Progressive Web App",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/pwa.html",
         "aliases": [
             "progressive-web-app"
@@ -76307,7 +76108,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:04:53 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "qos",
@@ -76639,7 +76440,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 02 Sep 2026 15:08:50 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "quic",
@@ -76671,6 +76472,7 @@
             }
         ],
         "tags": [
+            "acronym",
             "protocol"
         ],
         "packagist": [],
@@ -76688,7 +76490,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:05:07 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "quine",
@@ -76858,7 +76660,7 @@
     },
     {
         "id": "raci",
-        "name": "RACI Model (RACI)",
+        "name": "RACI Model",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/raci.html",
         "aliases": [],
         "description": "RACI model is an accountability model, which lists\n\n+ Responsible: who completes the task.\n+ Accountable: who validates the correct completion of the deliverable\n+ Consulted: who provides expert advice on the situation\n+ Informed: who is kept informed, though does not participate directly\n\nOther responsibility models exist.\n",
@@ -76898,7 +76700,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:05:26 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "rag",
@@ -77782,7 +77584,7 @@
             "Apache Kafka": "https://kafka.apache.org/"
         },
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:44 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "reactphp",
@@ -77915,7 +77717,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 08 Aug 2026 08:10:54 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "readable",
@@ -78078,7 +77880,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "readonly",
@@ -78142,7 +77944,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "real",
@@ -78837,7 +78639,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 17 Aug 2026 09:22:45 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "refactoring",
@@ -80643,7 +80445,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "responsability",
@@ -81037,7 +80839,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "return-carriage",
@@ -81388,7 +81190,7 @@
     },
     {
         "id": "rfc",
-        "name": "Request For Comments (RFC)",
+        "name": "RFC",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/rfc.html",
         "aliases": [],
         "description": "The RFC acronym has several usage:\n\n+ Request For Comments\n+ Request For Change\n\nRFC is often a short for PHP rfc. There are also more general RFC, like for FTP, SMTP or DNS.",
@@ -81436,7 +81238,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:05:40 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "rfchange",
@@ -81524,7 +81326,7 @@
     },
     {
         "id": "rgb",
-        "name": "Red Green Blue (RGB)",
+        "name": "RGB",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/rgb.html",
         "aliases": [
             "rgb-color-model"
@@ -81575,7 +81377,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:05:58 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "rich-domain-model",
@@ -82025,7 +81827,7 @@
     },
     {
         "id": "rsa",
-        "name": "RSA (RSA)",
+        "name": "RSA",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/rsa.html",
         "aliases": [],
         "description": "RSA is the Rivest\u2013Shamir\u2013Adleman algorithm, a widely used method of encryption in the field of cryptography.\n\nRSA is a public-key cryptosystem, with a public key, shared with everyone, and a private key, kept secret.",
@@ -82066,7 +81868,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:06:11 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "rubber-ducking",
@@ -83422,11 +83224,7 @@
             "c2-framework",
             "csp",
             "exif",
-            "wrapper-file",
-            "canary-token",
-            "cisa",
-            "egress-filtering",
-            "firewall"
+            "wrapper-file"
         ],
         "citations": [
             {
@@ -83473,7 +83271,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "seekableiterator",
@@ -84317,7 +84115,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 19 Aug 2026 08:26:08 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "serde",
@@ -85341,7 +85139,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Wed, 19 Aug 2026 08:26:08 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "set_error_handler",
@@ -87927,136 +87725,6 @@
         "modified": "Fri, 11 Sep 2026 09:43:18 +0000"
     },
     {
-        "id": "soft-dependency",
-        "name": "Soft Dependency",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/soft-dependency.html",
-        "aliases": [
-            "optional-dependency",
-            "suggested-package"
-        ],
-        "description": "A soft dependency is a package that a project can use but does not need to run. In composer.json it is listed under suggest rather than require, so Composer does not install it by default. The code that uses it must check for the package at runtime, for example with class_exists(), function_exists() or extension_loaded(), and behave sensibly when it is missing.\n\nA hard dependency is listed under require, and Composer always installs it.",
-        "code": "<?php\n\n    // composer.json: \"suggest\": { \"ext-redis\": \"Enables the Redis cache backend\" }\n\n    if (extension_loaded('redis')) {\n        $cache = new RedisCache();\n    } else {\n        $cache = new FileCache();  // fallback when the soft dependency is absent\n    }\n",
-        "documentation": "https://getcomposer.org/doc/04-schema.md#suggest",
-        "related": [
-            "composer",
-            "dependency"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://getcomposer.org/doc/04-schema.md#suggest"
-            }
-        ],
-        "tags": [
-            "architecture",
-            "composer"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:06:19 +0000"
-    },
-    {
-        "id": "soft-error",
-        "name": "Soft Error",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/soft-error.html",
-        "aliases": [
-            "non-fatal-error"
-        ],
-        "description": "A soft error is a problem that PHP reports but does not stop on. Execution continues after it, so the script may still produce a result, possibly a wrong one. Soft errors are ``E_WARNING``, ``E_NOTICE`` and ``E_DEPRECATED``, and they are shown or logged according to error_reporting and display_errors.\n\nA hard error, such as a fatal error, stops the script on the spot.\n\nA soft error can be turned into a hard one, for example with ``set_error_handler()`` that throws an ``ErrorException``.",
-        "code": "<?php\n\n    set_error_handler(function (int $severity, string $message, string $file, int $line): bool {\n        throw new ErrorException($message, 0, $severity, $file, $line);  // soft error becomes hard\n    });\n\n    $x = [] ;\n    echo $x['missing'];  // E_WARNING, now an ErrorException\n",
-        "documentation": "https://www.php.net/manual/en/errorfunc.constants.php",
-        "related": [
-            "error",
-            "fatal-error",
-            "set_error_handler",
-            "error_reporting"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://www.php.net/manual/en/errorfunc.constants.php"
-            }
-        ],
-        "tags": [
-            "errors",
-            "soft"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:04:37 +0000"
-    },
-    {
-        "id": "soft-link",
-        "name": "Soft Link",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/soft-link.html",
-        "aliases": [
-            "symlink",
-            "symbolic-link"
-        ],
-        "description": "A soft link, also called a symbolic link or symlink, is a filesystem entry that holds a path to another file or directory rather than the data itself. In PHP it is created with symlink(target, link) and read with readlink(). If the target is moved, renamed or removed, the link is left pointing at nothing, a dangling link.\n\nKey points:\n\n+ Can point across filesystems and to directories.\n+ Breaks when its target moves or is deleted; file_exists() returns false on a dangling link.\n+ Contrast with a hard link, created with link(), which points to the same file data and keeps working after the original name is removed. A hard link cannot cross filesystems or point to a directory.",
-        "code": "<?php\n\n    symlink('/srv/app/releases/42', '/srv/app/current');  // soft link\n    echo readlink('/srv/app/current');                    // /srv/app/releases/42\n\n    link('/srv/app/file.txt', '/srv/app/file-hard.txt');  // hard link\n",
-        "documentation": "https://www.php.net/manual/en/function.symlink.php",
-        "related": [
-            "filesystem",
-            "soft-delete"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "Documentation",
-                "url": "https://www.php.net/manual/en/function.symlink.php"
-            }
-        ],
-        "tags": [
-            "filesystem",
-            "soft"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:06:48 +0000"
-    },
-    {
         "id": "software-transactional-memory",
         "name": "Software Transactional Memory (STM)",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/software-transactional-memory.html",
@@ -90068,7 +89736,7 @@
     },
     {
         "id": "ssh2",
-        "name": "Secure Shell 2 (SSH2)",
+        "name": "SSH2",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/ssh2.html",
         "aliases": [],
         "description": "``ssh2`` is a PIE extension, built on ``libssh2``, that provides functions to open SSH connections from PHP and use them to execute remote commands, transfer files over ``SFTP`` or ``SCP``, forward ports, and manage host authentication.\n\nA connection is opened with ``ssh2_connect()``, then authenticated with one of several methods: password, public key, or keyboard-interactive, via ``ssh2_auth_password()`` or ``ssh2_auth_pubkey_file()``. Once authenticated, the extension exposes a stream for running remote shell commands with ``ssh2_exec()``, and separate stream wrappers for SFTP file operations through ``ssh2_sftp()``.\n\nThe extension has historically had inconsistent packaging across distributions and PHP versions, which pushed many projects toward the pure-PHP ``phpseclib`` library instead, since it requires no compiled extension and works identically across environments.",
@@ -90117,7 +89785,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:06:57 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "ssl",
@@ -90168,7 +89836,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "sso",
@@ -90864,7 +90532,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "static-call",
@@ -94210,7 +93878,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "switch-case",
@@ -94363,7 +94031,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 28 Aug 2026 10:28:23 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "symbolic-analysis",
@@ -94863,7 +94531,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Thu, 13 Aug 2026 06:37:01 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "tarpit",
@@ -95419,7 +95087,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "template-metaprogramming",
@@ -95879,7 +95547,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "test-driven-development",
@@ -95996,7 +95664,7 @@
     },
     {
         "id": "test-impact-analysis",
-        "name": "Test Impact Analysis (TIA)",
+        "name": "Test Impact Analysis",
         "url": "https://php-dictionary.readthedocs.io/en/latest/index/test-impact-analysis.html",
         "aliases": [
             "TIA"
@@ -96045,7 +95713,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:07:08 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "test-pyramid",
@@ -96405,7 +96073,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "thread",
@@ -96423,12 +96091,7 @@
             "channel",
             "concurrency",
             "green-thread",
-            "mutex",
-            "ipc",
-            "nts",
-            "sem",
-            "worker",
-            "zts"
+            "mutex"
         ],
         "citations": [
             {
@@ -96472,7 +96135,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "three-dots",
@@ -96639,7 +96302,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "throwable",
@@ -96690,7 +96353,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "tick",
@@ -97234,7 +96897,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "toml",
@@ -97439,7 +97102,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 11:27:45 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "trailing-comma",
@@ -97577,7 +97240,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "transaction",
@@ -98244,7 +97907,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "ttl",
@@ -99013,11 +98676,7 @@
             "monomorphization",
             "generics",
             "performance",
-            "type-checking",
-            "erased-types",
-            "higher-kinded-type",
-            "reified-type",
-            "type-parametricity"
+            "type-checking"
         ],
         "citations": [
             {
@@ -99055,7 +98714,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "type-inference",
@@ -99284,11 +98943,7 @@
             "type-system",
             "polymorphism",
             "docblock",
-            "sca",
-            "erased-types",
-            "gradual-typing",
-            "phpstan",
-            "psalm"
+            "sca"
         ],
         "citations": [
             {
@@ -99321,7 +98976,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 17 Nov 2026 21:07:10 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "type-system",
@@ -100136,7 +99791,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "unexpectedvalueexception",
@@ -100790,7 +100445,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "unspecified-behavior",
@@ -100976,7 +100631,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 01 Sep 2026 06:03:07 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "upload",
@@ -101388,7 +101043,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "use-alias",
@@ -102234,7 +101889,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "var_dump",
@@ -103043,7 +102698,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "vertical-scaling",
@@ -103644,11 +103299,7 @@
             "attack-surface",
             "csp",
             "ctf",
-            "ssrf",
-            "c2-framework",
-            "cisa",
-            "hash-table-attack",
-            "xss-payload"
+            "ssrf"
         ],
         "citations": [
             {
@@ -103685,7 +103336,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:04:39 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "w3c",
@@ -104101,7 +103752,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "web",
@@ -104779,7 +104430,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "whitebox",
@@ -105201,7 +104852,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Fri, 07 Aug 2026 09:57:32 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "workflow",
@@ -105402,7 +105053,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "wrapper-file",
@@ -106008,7 +105659,7 @@
             "tideways": "https://tideways.com/"
         },
         "popularity": "",
-        "modified": "Thu, 17 Sep 2026 09:13:49 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "xml",
@@ -106500,7 +106151,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Mon, 15 Jun 2026 11:03:59 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "yield",
@@ -106553,7 +106204,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "yield-from",
@@ -106607,7 +106258,7 @@
         "author": "",
         "brand": "",
         "popularity": "",
-        "modified": "Tue, 10 Nov 2026 15:14:48 +0000"
+        "modified": "Thu, 17 Dec 2026 18:09:08 +0000"
     },
     {
         "id": "yield-generator",
@@ -107190,51 +106841,6 @@
         "brand": "",
         "popularity": "",
         "modified": "Sat, 29 Aug 2026 07:37:37 +0000"
-    },
-    {
-        "id": "zts",
-        "name": "ZTS (Zend Thread Safety)",
-        "url": "https://php-dictionary.readthedocs.io/en/latest/index/zts.html",
-        "aliases": [
-            "thread-safe",
-            "zend-thread-safety"
-        ],
-        "description": "ZTS, for Zend Thread Safety, is a build of PHP compiled with the thread-safety layer (TSRM, Thread Safe Resource Manager). Each thread gets its own copy of the global interpreter state, so several threads can run PHP code inside one process. The ZTS build is needed by threaded servers and runtimes such as Apache worker and event MPMs, or FrankenPHP.\n\nKey points:\n\n+ Built with --enable-zts; the build is reported by PHP_ZTS in phpinfo() and by the constant PHP_ZTS.\n+ Extensions must be built for ZTS to load into a ZTS PHP, and their global state has to be handled per thread.\n+ A ZTS build is slightly slower and uses more memory than an NTS build, because of the thread-safety layer.\n+ An extension compiled for ZTS cannot be loaded into an NTS build, and the reverse also applies.\n\nThe opposite build is NTS (non-thread-safe), used by the CLI, PHP-FPM and prefork Apache.",
-        "code": "<?php\n\n    // Check at runtime which build is running.\n    var_dump(PHP_ZTS);  // int(1) on a ZTS build, int(0) on an NTS build\n",
-        "documentation": "",
-        "related": [
-            "nts",
-            "thread",
-            "multithreading",
-            "abi"
-        ],
-        "citations": [
-            {
-                "@type": "CreativeWork",
-                "name": "What is thread safe or non-thread safe in PHP ?",
-                "url": "https://www.geeksforgeeks.org/php/what-is-thread-safe-or-non-thread-safe-in-php/"
-            }
-        ],
-        "tags": [
-            "architecture",
-            "build"
-        ],
-        "packagist": [],
-        "extensions": [],
-        "analyzers": [],
-        "cobblers": [],
-        "rule": "",
-        "phpVersionSince": "",
-        "phpVersionUntil": "",
-        "phpVersionDeprecated": "",
-        "phpErrors": [
-            ""
-        ],
-        "changedBehavior": "",
-        "author": "",
-        "brand": "",
-        "popularity": "",
-        "modified": "Sat, 21 Nov 2026 15:05:52 +0000"
     },
     {
         "id": "zval",
